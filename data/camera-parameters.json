@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "target_application": "Apple iTunes 10.7.0.21 (32-bit x86, Windows)",
+    "source_module": "C:\\Program Files (x86)\\iTunes\\iTunes.dll (ImageBase 0x10000000)",
+    "coordinate_system": {
+      "handedness": "left_handed (Direct3D 9 / D3DXMatrixLookAtLH & D3DXMatrixPerspectiveFovLH)",
+      "matrix_convention": "row_vector_pre_multiply (v_clip = v_local * M_world * M_view * M_proj)",
+      "screen_axes_after_double_negation": "+X right, +Y down (CoreGraphics/Win32 top-left origin), +Z into screen",
+      "world_xy_mapping": "x_world = ((x_px - 0.5) / view_w) * 2.0 - 1.0; y_world = 1.0 - ((y_px - 0.5) / view_h) * 2.0",
+      "world_z_mapping": "z_world = 1.0 + (z_units * 19.0) / z_max"
+    },
+    "runtime_verification_status": "pending_live_apitrace_and_renderdoc_cross_check"
+  },
+  "parameters": [
+    {
+      "name": "fov_y_radians",
+      "value": -0.8726646304130554,
+      "unit": "radians",
+      "description": "Vertical field of view passed to D3DXMatrixPerspectiveFovLH (-50.0 degrees; negative sign pairs with up=(0,-1,0) in LookAtLH to preserve +X right, +Y down).",
+      "evidence_source": "iTunes.dll @ 0x10077b0a (rdata 0x1116427c)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow perspective modes (flags bit 0 = 1)"
+    },
+    {
+      "name": "fov_y_degrees_magnitude",
+      "value": 50.0,
+      "unit": "degrees",
+      "description": "Magnitude of vertical field of view (|fovy| = 50.0 deg).",
+      "evidence_source": "mathematically_derived from -0.8726646304130554 rad * 180 / pi",
+      "extraction_method": "mathematically_derived",
+      "confidence": "high",
+      "uncertainty": 1e-6,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow perspective modes"
+    },
+    {
+      "name": "near_plane",
+      "value": 0.9999989867210388,
+      "unit": "world_units",
+      "description": "Near clipping plane zn (~1.0 - 1e-6) passed to D3DXMatrixPerspectiveFovLH.",
+      "evidence_source": "iTunes.dll @ 0x10077aea (rdata 0x11164278)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow perspective modes"
+    },
+    {
+      "name": "far_plane",
+      "value": 20.0,
+      "unit": "world_units",
+      "description": "Far clipping plane zf passed to D3DXMatrixPerspectiveFovLH.",
+      "evidence_source": "iTunes.dll @ 0x10077add (rdata 0x110cccb4)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow perspective modes"
+    },
+    {
+      "name": "z_max_units",
+      "value": 1000,
+      "unit": "coverflow_z_units",
+      "description": "Denominator z_max in z_world = 1.0 + (z_units * 19.0) / z_max.",
+      "evidence_source": "iTunes.dll @ 0x105cce91 (mov [edi+0x74c], 0x3e8) and 0x10076c30",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "CoverFlowView initialization"
+    },
+    {
+      "name": "camera_eye_y_offset_percent",
+      "value": 12,
+      "unit": "percent_of_viewport_height",
+      "description": "Camera eye vertical offset above viewport center: eye_y_px = H * (50 - 12) / 100 = 0.38 * H (eye_y_world ~= -0.24).",
+      "evidence_source": "iTunes.dll @ 0x105c8324 ([edi+0x718]=0xc) and 0x105cd8e2..0x105cd999",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Standard and fullscreen Cover Flow"
+    },
+    {
+      "name": "camera_target_y_delta_percent",
+      "value": 0,
+      "unit": "percent_of_viewport_height",
+      "description": "Relative vertical pitch offset between camera eye and target (0% => horizontal level camera, zero pitch, no vertical keystoning).",
+      "evidence_source": "iTunes.dll @ 0x105c832e ([edi+0x71c]=0) and 0x105cd942..0x105cd976",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Standard and fullscreen Cover Flow"
+    },
+    {
+      "name": "camera_eye_z_world",
+      "value": 0.0,
+      "unit": "world_units",
+      "description": "Camera eye Z in world space: z_world(0) - 1.0 = 0.0.",
+      "evidence_source": "iTunes.dll @ 0x105c8334 ([edi+0x720]=0) and 0x10077778..0x10077786",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Standard and fullscreen Cover Flow"
+    },
+    {
+      "name": "camera_target_z_world",
+      "value": 1.0,
+      "unit": "world_units",
+      "description": "Camera look-at target Z in world space: z_world(0) = 1.0.",
+      "evidence_source": "iTunes.dll @ 0x105cd93e (at_z=0) and 0x100777ea..0x100777f9",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Standard and fullscreen Cover Flow"
+    },
+    {
+      "name": "camera_up_vector",
+      "value": [0.0, -1.0, 0.0],
+      "unit": "unit_vector",
+      "description": "Camera up vector passed to D3DXMatrixLookAtLH.",
+      "evidence_source": "iTunes.dll @ 0x100777fd..0x1007780d",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    }
+  ]
+}

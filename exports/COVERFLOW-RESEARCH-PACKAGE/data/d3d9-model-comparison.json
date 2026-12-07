@@ -1,0 +1,67 @@
+{
+  "evidence_classification": "directly_measured",
+  "projection_view_checks": [
+    {
+      "viewport": [
+        1129,
+        400
+      ],
+      "projection_max_abs_err": 5.228100328213969e-07,
+      "view_max_abs_err": 9.999999994736442e-08
+    },
+    {
+      "viewport": [
+        809,
+        400
+      ],
+      "projection_max_abs_err": 5.228100328213969e-07,
+      "view_max_abs_err": 9.999999994736442e-08
+    }
+  ],
+  "stationary_world_transform_checks": [
+    {
+      "label": "1129x400_frame0",
+      "frame_index": 0,
+      "viewport": [
+        1129,
+        400
+      ],
+      "best_avail_h": 335,
+      "chrome_bottom_offset_px": 65,
+      "live_cover_count": 9,
+      "max_angle_err_deg": 7.105427357601002e-15,
+      "max_tx_err_world": 4.4369580987080326e-07,
+      "max_tz_err_world": 6.157746432755573e-07
+    },
+    {
+      "label": "1129x400_frame100",
+      "frame_index": 100,
+      "viewport": [
+        1129,
+        400
+      ],
+      "best_avail_h": 324,
+      "chrome_bottom_offset_px": 76,
+      "live_cover_count": 9,
+      "max_angle_err_deg": 7.105427357601002e-15,
+      "max_tx_err_world": 5.340412485566048e-07,
+      "max_tz_err_world": 4.1197023348260586e-07
+    },
+    {
+      "label": "809x400_frame450",
+      "frame_index": 450,
+      "viewport": [
+        809,
+        400
+      ],
+      "best_avail_h": 324,
+      "chrome_bottom_offset_px": 76,
+      "live_cover_count": 17,
+      "max_angle_err_deg": 7.105427357601002e-15,
+      "max_tx_err_world": 4.308477714598524e-07,
+      "max_tz_err_world": 6.27291847798972e-07
+    }
+  ],
+  "total_frames_parsed": 505,
+  "animated_midflight_frames": 130
+}

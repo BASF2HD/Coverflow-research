@@ -1,0 +1,50 @@
+{
+  "platform": "Windows 11 (x64)",
+  "hardware": {
+    "architecture": "x86-64",
+    "gpu_class": "Integrated Direct3D 9 / Vulkan 1.4 GPU"
+  },
+  "display": {
+    "primary_resolution": [
+      1920,
+      1080
+    ],
+    "system_dpi": 96,
+    "scale_percent": 100
+  },
+  "system_graphics_dlls": {
+    "d3d9.dll": {
+      "system32_64bit": true,
+      "syswow64_32bit": true
+    },
+    "d3d11.dll": {
+      "system32_64bit": true,
+      "syswow64_32bit": true
+    },
+    "d3d12.dll": {
+      "system32_64bit": true,
+      "syswow64_32bit": true
+    },
+    "dxgi.dll": {
+      "system32_64bit": true,
+      "syswow64_32bit": true
+    },
+    "vulkan-1.dll": {
+      "system32_64bit": true,
+      "syswow64_32bit": true
+    },
+    "opengl32.dll": {
+      "system32_64bit": true,
+      "syswow64_32bit": true
+    }
+  },
+  "vulkaninfo": {
+    "vulkaninfo_on_path": true,
+    "api_version": "1.4",
+    "device_type": "PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU",
+    "conformance_version": "1.4.0.0",
+    "note": "Host-specific device UUIDs, driver UUIDs, PCI device IDs, and local instance layers redacted for public release."
+  },
+  "itunes_target_architecture": "x86 (32-bit, PE32) running on WOW64",
+  "renderdoc_compatibility_note": "RenderDoc does NOT natively capture Direct3D 9 / 9Ex. Host supports Vulkan 1.4 (both 64-bit and 32-bit vulkan-1.dll) and Direct3D 11/12. Recommended capture stack on this host: (1) Direct 32-bit apitrace on native D3D9/9Ex; (2) 32-bit DXVK (d3d9.dll -> Vulkan) + RenderDoc, or 32-bit dgVoodoo2 (d3d9.dll -> D3D11) + RenderDoc in an isolated non-destructive launch setup."
+}

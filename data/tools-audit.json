@@ -1,0 +1,72 @@
+{
+  "python_environments": {
+    "<SYSTEM_PYTHON_3.14>": {
+      "version": "3.14.3",
+      "packages": {
+        "numpy": false,
+        "scipy": false,
+        "cv2": false,
+        "matplotlib": false,
+        "sympy": false,
+        "PIL": true,
+        "pefile": false,
+        "capstone": false,
+        "lief": false,
+        "psutil": false,
+        "win32api": false,
+        "frida": false,
+        "mss": false,
+        "pyautogui": false
+      }
+    },
+    "<USER_LOCAL_APPDATA>\\Programs\\Python\\Python311\\python.exe": {
+      "version": "3.11.9",
+      "packages": {
+        "numpy": false,
+        "scipy": false,
+        "cv2": false,
+        "matplotlib": false,
+        "sympy": false,
+        "PIL": false,
+        "pefile": false,
+        "capstone": false,
+        "lief": false,
+        "psutil": false,
+        "win32api": false,
+        "frida": false,
+        "mss": false,
+        "pyautogui": false
+      }
+    }
+  },
+  "cli_on_path": {
+    "ffmpeg": "<WINGET_PACKAGES>\\Gyan.FFmpeg\\bin\\ffmpeg.exe",
+    "ffprobe": "<WINGET_PACKAGES>\\Gyan.FFmpeg\\bin\\ffprobe.exe",
+    "ghidra": null,
+    "analyzeHeadless": null,
+    "apitrace": null,
+    "qapitrace": null,
+    "x64dbg": null,
+    "x32dbg": null,
+    "windbg": null,
+    "cdb": null,
+    "dumpbin": null,
+    "llvm-objdump": null,
+    "objdump": null,
+    "strings": null,
+    "listdlls": null,
+    "procexp": null,
+    "procmon": null,
+    "renderdoccmd": null,
+    "qrenderdoc": null,
+    "git": "C:\\Program Files\\Git\\cmd\\git.EXE",
+    "node": "C:\\Program Files\\nodejs\\node.EXE",
+    "npm": "C:\\Program Files\\nodejs\\npm.CMD",
+    "cl": null,
+    "g++": null,
+    "clang++": null,
+    "cmake": null,
+    "java": null
+  },
+  "common_locations": {}
+}

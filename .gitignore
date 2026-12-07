@@ -1,0 +1,48 @@
+# Local/private research artifacts (proprietary binaries, raw graphics traces, captures, personal data)
+private-research/
+*.trace
+*.trc
+*.rdc
+*.asm
+*.dmp
+*.pdb
+*.exe
+*.dll
+*.dylib
+*.so
+*.qtr
+*.itl
+*.xml
+!data/**/*.xml
+*.mp3
+*.m4a
+*.wav
+*.aac
+*.mp4
+*.mkv
+*.avi
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Node / JS
+node_modules/
+dist/
+
+# C++ / Build
+build/
+*.obj
+*.o
+*.lib
+*.a
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

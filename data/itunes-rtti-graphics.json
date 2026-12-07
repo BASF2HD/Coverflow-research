@@ -1,0 +1,4233 @@
+[
+  {
+    "rtti_name": ".?AVBonjourDiscoverDelegate@@",
+    "td_va": "0x1132afcc",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x110e4a0c",
+        "num_methods": 4,
+        "methods": [
+          "0x1000b400",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x101c0060"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVMultistateAnimation@@",
+    "td_va": "0x1132c0dc",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x110ef0b4",
+        "num_methods": 1,
+        "methods": [
+          "0x100b6100"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$ITCOMCoClass@ViTunesVisualCollectionCOM@@$E?IID_IITVisualCollection@@3U_GUID@@B$1?GUID_NULL@@3U3@B@@",
+    "td_va": "0x1132eec8",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$ISupportErrorInfoImpl@$1?IID_IITVisualCollection@@3U_GUID@@B@ATL@@",
+    "td_va": "0x1132ef40",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AUIITVisualCollection@@",
+    "td_va": "0x1132ef94",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$IDispatchImpl@UIITVisualCollection@@$1?IID_IITVisualCollection@@3U_GUID@@B$1?LIBID_iTunesLib@@3U3@B$00$0N@VCComTypeInfoHolder@ATL@@@ATL@@",
+    "td_va": "0x1132efb8",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AViTunesVisualCollectionCOM@@",
+    "td_va": "0x1132f050",
+    "vftables": [
+      {
+        "offset": 4,
+        "vftable_va": "0x110fb924",
+        "num_methods": 4,
+        "methods": [
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x101d6a50"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x110fb8f4",
+        "num_methods": 11,
+        "methods": [
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x101e6fa0",
+          "0x101d6960",
+          "0x101d69c0",
+          "0x101d69f0",
+          "0x101f7440",
+          "0x101f74a0",
+          "0x101f75c0",
+          "0x101f76e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$CComObject@ViTunesVisualCollectionCOM@@@ATL@@",
+    "td_va": "0x1132f078",
+    "vftables": [
+      {
+        "offset": 8,
+        "vftable_va": "0x110f8de8",
+        "num_methods": 1,
+        "methods": [
+          "0x101d9e80"
+        ]
+      },
+      {
+        "offset": 4,
+        "vftable_va": "0x110f8dd4",
+        "num_methods": 4,
+        "methods": [
+          "0x101d9d70",
+          "0x101d9ea0",
+          "0x101d9e30",
+          "0x101d6a50"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x110f8da4",
+        "num_methods": 11,
+        "methods": [
+          "0x101d9440",
+          "0x101d9380",
+          "0x101d9460",
+          "0x101e6fa0",
+          "0x101d6960",
+          "0x101d69c0",
+          "0x101d69f0",
+          "0x101f7440",
+          "0x101f74a0",
+          "0x101f75c0",
+          "0x101f76e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$ITCOMCoClass@ViTunesVisualCOM@@$E?IID_IITVisual@@3U_GUID@@B$1?GUID_NULL@@3U3@B@@",
+    "td_va": "0x1132f0b8",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$ISupportErrorInfoImpl@$1?IID_IITVisual@@3U_GUID@@B@ATL@@",
+    "td_va": "0x1132f118",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AUIITVisual@@",
+    "td_va": "0x1132f160",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$IDispatchImpl@UIITVisual@@$1?IID_IITVisual@@3U_GUID@@B$1?LIBID_iTunesLib@@3U3@B$00$0N@VCComTypeInfoHolder@ATL@@@ATL@@",
+    "td_va": "0x1132f178",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AViTunesVisualCOM@@",
+    "td_va": "0x1132f1fc",
+    "vftables": [
+      {
+        "offset": 4,
+        "vftable_va": "0x110fb8e0",
+        "num_methods": 4,
+        "methods": [
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x101d6910"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x110fb8bc",
+        "num_methods": 8,
+        "methods": [
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x101e6fa0",
+          "0x101d6820",
+          "0x101d6880",
+          "0x101d68b0",
+          "0x101f7360"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$CComObject@ViTunesVisualCOM@@@ATL@@",
+    "td_va": "0x1132f21c",
+    "vftables": [
+      {
+        "offset": 8,
+        "vftable_va": "0x110f8d9c",
+        "num_methods": 1,
+        "methods": [
+          "0x101d9e20"
+        ]
+      },
+      {
+        "offset": 4,
+        "vftable_va": "0x110f8d88",
+        "num_methods": 4,
+        "methods": [
+          "0x101d9f50",
+          "0x101d9ea0",
+          "0x101d9e30",
+          "0x101d6910"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x110f8d64",
+        "num_methods": 8,
+        "methods": [
+          "0x101d95f0",
+          "0x101d9380",
+          "0x101d9460",
+          "0x101e6fa0",
+          "0x101d6820",
+          "0x101d6880",
+          "0x101d68b0",
+          "0x101f7360"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$CComObject@V?$iTunesEnumCOM@ViTunesVisualCollectionCOM@@UIITVisual@@@@@ATL@@",
+    "td_va": "0x11332c50",
+    "vftables": [
+      {
+        "offset": 4,
+        "vftable_va": "0x110fb980",
+        "num_methods": 1,
+        "methods": [
+          "0x101f7ae0"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x110fb960",
+        "num_methods": 7,
+        "methods": [
+          "0x101e1080",
+          "0x101ea2b0",
+          "0x101e75d0",
+          "0x101e7750",
+          "0x101ea420",
+          "0x101ea410",
+          "0x101f78a0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$iTunesEnumCOM@ViTunesVisualCollectionCOM@@UIITVisual@@@@",
+    "td_va": "0x11332cb0",
+    "vftables": [
+      {
+        "offset": 4,
+        "vftable_va": "0x110fb958",
+        "num_methods": 1,
+        "methods": [
+          "0x101f7af0"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x110fb938",
+        "num_methods": 7,
+        "methods": [
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x101e7750",
+          "0x101ea420",
+          "0x101ea410",
+          "0x101f78a0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AU?$IsSelectedAddressGetter@UDulcimerAdobeAlbumRecord@@@@",
+    "td_va": "0x11338ea0",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11109584",
+        "num_methods": 2,
+        "methods": [
+          "0x1038a540",
+          "0x1038a5a0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AU?$IsSelectedAddressGetter@UDulcimerFolderAlbumRecord@@@@",
+    "td_va": "0x11338ee8",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11109578",
+        "num_methods": 2,
+        "methods": [
+          "0x1038a530",
+          "0x1038a5a0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVPlayerHandler@@",
+    "td_va": "0x1133b768",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11138b8c",
+        "num_methods": 103,
+        "methods": [
+          "0x105d32b0",
+          "0x1068d7b0",
+          "0x108300a0",
+          "0x108340a0",
+          "0x108170a0",
+          "0x108170b0",
+          "0x10846bf0",
+          "0x10032610",
+          "0x108170c0",
+          "0x1082cb50",
+          "0x10658830",
+          "0x1082cb60",
+          "0x106cd1b0",
+          "0x10658830",
+          "0x10658830",
+          "0x10924620",
+          "0x1082cc40",
+          "0x1082cb90",
+          "0x1082cc30",
+          "0x1082cc20",
+          "0x1082cc20",
+          "0x1082cb80",
+          "0x1082cb90",
+          "0x1082cc20",
+          "0x1082cb90",
+          "0x1082cb90",
+          "0x1082cc20",
+          "0x1082cc20",
+          "0x10830e70",
+          "0x1082cba0",
+          "0x1082cb90",
+          "0x1082cb90",
+          "0x1082cbf0",
+          "0x1082cb90",
+          "0x1082cc40",
+          "0x1082cc20",
+          "0x10658830",
+          "0x1082cbc0",
+          "0x10658830",
+          "0x1082cbd0",
+          "0x1082cc20",
+          "0x1081ea60",
+          "0x1082cc30",
+          "0x101c0060",
+          "0x1082cc20",
+          "0x106cd1b0",
+          "0x1082cbe0",
+          "0x1082cbe0",
+          "0x1082cbe0",
+          "0x1082cc20",
+          "0x1082cbe0",
+          "0x1082cc20",
+          "0x1082cb90",
+          "0x1082cb90",
+          "0x1082cbf0",
+          "0x1082cc40",
+          "0x1082cc00",
+          "0x1082cc10",
+          "0x1082cc40",
+          "0x1082cc20",
+          "0x1082cb90",
+          "0x1068d7b0",
+          "0x10658830",
+          "0x1082cc20",
+          "0x1082cc00",
+          "0x1082cb80",
+          "0x1082cc20",
+          "0x1082cc20",
+          "0x1082cc20",
+          "0x10831260",
+          "0x108319e0",
+          "0x1082cb90",
+          "0x10872a20",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x1082cc20",
+          "0x1082cc20",
+          "0x1068d7b0",
+          "0x1082cc20",
+          "0x1082cc30",
+          "0x1082cc40",
+          "0x1082cb90",
+          "0x1082cc40",
+          "0x1082cc20",
+          "0x10658830",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x108a33d0",
+          "0x105c7dd0",
+          "0x1082cc50",
+          "0x108a5df0",
+          "0x1068d7b0",
+          "0x10882440",
+          "0x101c0060",
+          "0x10830100",
+          "0x1082cc70",
+          "0x1082fff0",
+          "0x10830030",
+          "0x10830050",
+          "0x1084a210",
+          "0x1082fd00",
+          "0x108a33d0",
+          "0x10831740"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVCloudPlayerHandler@@",
+    "td_va": "0x1133b784",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x111386fc",
+        "num_methods": 120,
+        "methods": [
+          "0x1081c160",
+          "0x1068d7b0",
+          "0x108300a0",
+          "0x108340a0",
+          "0x108170a0",
+          "0x108170b0",
+          "0x10846bf0",
+          "0x10032610",
+          "0x108170c0",
+          "0x1082d8a0",
+          "0x1084a210",
+          "0x10924620",
+          "0x10817190",
+          "0x10658830",
+          "0x1084a210",
+          "0x1082cc90",
+          "0x1082d8e0",
+          "0x1082cb90",
+          "0x1082d930",
+          "0x1082cc20",
+          "0x1082cc20",
+          "0x1082d960",
+          "0x1082d990",
+          "0x1082d9c0",
+          "0x1082d9f0",
+          "0x1082da20",
+          "0x1082da50",
+          "0x1082da80",
+          "0x10830e70",
+          "0x1082dab0",
+          "0x1082dae0",
+          "0x1082db10",
+          "0x1081cc60",
+          "0x1082db80",
+          "0x1082dbb0",
+          "0x1082dbe0",
+          "0x1084a210",
+          "0x1081cbd0",
+          "0x1081cc00",
+          "0x1082dc90",
+          "0x1082dcf0",
+          "0x1081f450",
+          "0x1081f500",
+          "0x1082dd10",
+          "0x1081cdc0",
+          "0x106cd1b0",
+          "0x1082dd60",
+          "0x1082dda0",
+          "0x1082ddc0",
+          "0x1082dde0",
+          "0x1082dd80",
+          "0x1081cc20",
+          "0x1082de40",
+          "0x1082de70",
+          "0x1082dec0",
+          "0x1082df10",
+          "0x1082df40",
+          "0x1081ce50",
+          "0x1082dfd0",
+          "0x1082e010",
+          "0x1082e040",
+          "0x1082dcb0",
+          "0x1081cd90",
+          "0x1082dcd0",
+          "0x1082e070",
+          "0x1082e0a0",
+          "0x1082e0d0",
+          "0x1082e130",
+          "0x1082e150",
+          "0x10831260",
+          "0x108319e0",
+          "0x1082e100",
+          "0x1081cab0",
+          "0x1081cb20",
+          "0x1081cb40",
+          "0x1082e230",
+          "0x1082e250",
+          "0x1082e270",
+          "0x1082e290",
+          "0x1082e2b0",
+          "0x1082e2e0",
+          "0x1082e300",
+          "0x1082e320",
+          "0x1082e340",
+          "0x1082e360",
+          "0x1082e380",
+          "0x1082e3a0",
+          "0x1082e3c0",
+          "0x1082e3e0",
+          "0x1082e430",
+          "0x1082e470",
+          "0x1082e4a0",
+          "0x1082e4c0",
+          "0x1082e500",
+          "0x10830100",
+          "0x1082e530",
+          "0x1082fff0",
+          "0x10830030",
+          "0x10830050",
+          "0x1081cce0",
+          "0x1082fd00",
+          "0x1082fdb0",
+          "0x10831740",
+          "0x1081c250",
+          "0x108170d0",
+          "0x108171a0",
+          "0x108171c0",
+          "0x108171e0",
+          "0x1081c370",
+          "0x1081c550",
+          "0x1081c5a0",
+          "0x1081c420",
+          "0x108171f0",
+          "0x1081ce70",
+          "0x1081c290",
+          "0x1081cae0",
+          "0x1081cb60",
+          "0x1081cba0",
+          "0x1081c670",
+          "0x1081c690"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVITShAlbumGroupsAdapter@@",
+    "td_va": "0x1133fb6c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x111185dc",
+        "num_methods": 31,
+        "methods": [
+          "0x10574d60",
+          "0x10574d70",
+          "0x10574de0",
+          "0x10574e60",
+          "0x10574e90",
+          "0x10574ec0",
+          "0x10574f40",
+          "0x10574f90",
+          "0x10575060",
+          "0x105750b0",
+          "0x10575100",
+          "0x10575160",
+          "0x105751c0",
+          "0x10575290",
+          "0x105752e0",
+          "0x10575330",
+          "0x10575370",
+          "0x105753d0",
+          "0x10575400",
+          "0x10575450",
+          "0x105754c0",
+          "0x105754f0",
+          "0x10575580",
+          "0x105755d0",
+          "0x10575660",
+          "0x105756b0",
+          "0x10575720",
+          "0x10575770",
+          "0x105757b0",
+          "0x10575800",
+          "0x10575840"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVITShHomeSharingVerifyResponse@@",
+    "td_va": "0x1134002c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1111a2bc",
+        "num_methods": 20,
+        "methods": [
+          "0x1058ba70",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x10599d00",
+          "0x10869ba0",
+          "0x10846be0",
+          "0x100e96a0",
+          "0x1059a8f0",
+          "0x1033b3b0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x1059a670",
+          "0x10658830",
+          "0x1059a3f0",
+          "0x1059a420",
+          "0x1059a7b0",
+          "0x1059b920",
+          "0x1059ba40",
+          "0x105866d0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVITShHomeSharingStartReverseCopyResponse@@",
+    "td_va": "0x11340538",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1111aa14",
+        "num_methods": 20,
+        "methods": [
+          "0x1058ba70",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x10599d00",
+          "0x10869ba0",
+          "0x10846be0",
+          "0x100e96a0",
+          "0x1059a8f0",
+          "0x1033b3b0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x1059a670",
+          "0x10658830",
+          "0x1059a3f0",
+          "0x1059a420",
+          "0x1059a7b0",
+          "0x1059b920",
+          "0x1059ba40",
+          "0x105866d0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl1@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind2@U?$_Callable_pmf@Q8HomeSharing@@AEXK@ZV1@$0A@@tr1@std@@PAVHomeSharing@@V?$_Ph@$00@23@@23@@tr1@std@@$0A@@tr1@std@@XKV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x11340fb0",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1111c8e4",
+        "num_methods": 6,
+        "methods": [
+          "0x105ab970",
+          "0x101aba30",
+          "0x105ab9b0",
+          "0x1072bb50",
+          "0x101abae0",
+          "0x1057dfb0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl2@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8HomeSharing@@AEXPAVITShAssetDownloaderProgressInfo@@K@ZV1@$0A@@tr1@std@@PAVHomeSharing@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@$0A@@tr1@std@@XPAVITShAssetDownloaderProgressInfo@@KV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x11341090",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1111c8c8",
+        "num_methods": 6,
+        "methods": [
+          "0x105ab920",
+          "0x1047fd70",
+          "0x105ab960",
+          "0x1072bb50",
+          "0x105ab870",
+          "0x1057dfb0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVHomeSharing@@",
+    "td_va": "0x113411c4",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1111c8c0",
+        "num_methods": 1,
+        "methods": [
+          "0x105a8a00"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8HomeSharing@@AEXPAVITShAssetDownloaderProgressInfo@@K@ZV1@$0A@@tr1@std@@PAVHomeSharing@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@",
+    "td_va": "0x11341230",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind2@U?$_Callable_pmf@Q8HomeSharing@@AEXK@ZV1@$0A@@tr1@std@@PAVHomeSharing@@V?$_Ph@$00@23@@23@@tr1@std@@",
+    "td_va": "0x11341300",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AVHomeSharingAssetDownloader@@",
+    "td_va": "0x11341398",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1111c988",
+        "num_methods": 7,
+        "methods": [
+          "0x105aba10",
+          "0x1084a210",
+          "0x105abb50",
+          "0x105abde0",
+          "0x105ac0b0",
+          "0x105abbc0",
+          "0x105abc90"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl2@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8HomeSharingController@@AEXPAVITControl@@K@ZV1@$0A@@tr1@std@@PAVHomeSharingController@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@$0A@@tr1@std@@XPAVITControl@@KV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x113413c8",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1111ca64",
+        "num_methods": 6,
+        "methods": [
+          "0x105ad760",
+          "0x1067eda0",
+          "0x105ad790",
+          "0x1072bb50",
+          "0x10901000",
+          "0x106480e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVHomeSharingController@@",
+    "td_va": "0x11341550",
+    "vftables": [
+      {
+        "offset": 80,
+        "vftable_va": "0x1111ca40",
+        "num_methods": 8,
+        "methods": [
+          "0x105ad7c0",
+          "0x1061b950",
+          "0x105acf00",
+          "0x105aced0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x10919160"
+        ]
+      },
+      {
+        "offset": 68,
+        "vftable_va": "0x1111ca1c",
+        "num_methods": 8,
+        "methods": [
+          "0x105ad7a0",
+          "0x1067d010",
+          "0x1061b950",
+          "0x1067d020",
+          "0x1067d0b0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108a5930"
+        ]
+      },
+      {
+        "offset": 40,
+        "vftable_va": "0x1111ca10",
+        "num_methods": 2,
+        "methods": [
+          "0x105ad7b0",
+          "0x109189a0"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x1111c9c4",
+        "num_methods": 18,
+        "methods": [
+          "0x105ac330",
+          "0x109189c0",
+          "0x105ad5a0",
+          "0x1067c9f0",
+          "0x105ac4e0",
+          "0x1077bfc0",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x108afcc0",
+          "0x108a33d0",
+          "0x106b6e00",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x1067cfb0",
+          "0x106b6e00",
+          "0x105ac490"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8HomeSharingController@@AEXPAVITControl@@K@ZV1@$0A@@tr1@std@@PAVHomeSharingController@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@",
+    "td_va": "0x11341590",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AVCoverFlowViewController@@",
+    "td_va": "0x11341e40",
+    "vftables": [
+      {
+        "offset": 240,
+        "vftable_va": "0x1111e3b8",
+        "num_methods": 6,
+        "methods": [
+          "0x105d4890",
+          "0x1059f2c0",
+          "0x1059f2c0",
+          "0x1059f2c0",
+          "0x108a33d0",
+          "0x101c0060"
+        ]
+      },
+      {
+        "offset": 236,
+        "vftable_va": "0x1111e3ac",
+        "num_methods": 2,
+        "methods": [
+          "0x105d48d0",
+          "0x105d4090"
+        ]
+      },
+      {
+        "offset": 232,
+        "vftable_va": "0x1111e390",
+        "num_methods": 6,
+        "methods": [
+          "0x105d48c0",
+          "0x1033b3b0",
+          "0x101c0060",
+          "0x101c0060",
+          "0x108afcc0",
+          "0x108a33d0"
+        ]
+      },
+      {
+        "offset": 40,
+        "vftable_va": "0x1111e384",
+        "num_methods": 2,
+        "methods": [
+          "0x105d48b0",
+          "0x109189a0"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x1111e18c",
+        "num_methods": 120,
+        "methods": [
+          "0x105d3640",
+          "0x109189c0",
+          "0x1068d7b0",
+          "0x105d3880",
+          "0x106b6e00",
+          "0x1077bfc0",
+          "0x10915cb0",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x108afcc0",
+          "0x108a33d0",
+          "0x106b6e00",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x105d4830",
+          "0x10897840",
+          "0x10897970",
+          "0x108975d0",
+          "0x10897990",
+          "0x1011bd70",
+          "0x10032630",
+          "0x10658830",
+          "0x1084a210",
+          "0x10658830",
+          "0x10658830",
+          "0x10658830",
+          "0x105d46d0",
+          "0x106cd1b0",
+          "0x10658830",
+          "0x10658830",
+          "0x10658830",
+          "0x10658830",
+          "0x1084a210",
+          "0x105d3ca0",
+          "0x105d3dd0",
+          "0x106cd1b0",
+          "0x105c7d80",
+          "0x1084a210",
+          "0x1084a210",
+          "0x105d4140",
+          "0x105c7dc0",
+          "0x1084a210",
+          "0x105d3f60",
+          "0x105d3c00",
+          "0x10897670",
+          "0x105d3c20",
+          "0x105d3c50",
+          "0x105c7dd0",
+          "0x10658830",
+          "0x1082cc50",
+          "0x10881420",
+          "0x105d4830",
+          "0x1068d7b0",
+          "0x105d4120",
+          "0x1084a210",
+          "0x106b6e00",
+          "0x108a33d0",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x108975c0",
+          "0x105c7df0",
+          "0x108977c0",
+          "0x108977f0",
+          "0x10897810",
+          "0x105c7e00",
+          "0x105c7e10",
+          "0x1060a0b0",
+          "0x10658830",
+          "0x105c7e20",
+          "0x101c0060",
+          "0x10658830",
+          "0x105c7e30",
+          "0x10658830",
+          "0x106cd1b0",
+          "0x10658830",
+          "0x106b6e00",
+          "0x1084a210",
+          "0x10658830",
+          "0x10658830",
+          "0x10658830",
+          "0x108a33d0",
+          "0x105d4000",
+          "0x108a33d0",
+          "0x101c0060",
+          "0x1061b950",
+          "0x105d3fb0",
+          "0x106cd1b0",
+          "0x106cd1b0",
+          "0x106cd1b0",
+          "0x10658830",
+          "0x106b6e00",
+          "0x106cd1b0",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x108a33d0",
+          "0x101c0060",
+          "0x101c0060",
+          "0x106b6e00",
+          "0x1068d7b0",
+          "0x10609fe0",
+          "0x105c7e50",
+          "0x108a33d0",
+          "0x106b6e00",
+          "0x1060a0d0",
+          "0x1060a380",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108946b0",
+          "0x106b6e00",
+          "0x1060a340",
+          "0x1060a470",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x106b6e00",
+          "0x105d3fd0",
+          "0x105d4020",
+          "0x105d4060",
+          "0x105d4070"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVIT3DHelperView@@",
+    "td_va": "0x11341e68",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x111413a4",
+        "num_methods": 120,
+        "methods": [
+          "0x10897ce0",
+          "0x10658830",
+          "0x108a8c50",
+          "0x109162e0",
+          "0x10915ff0",
+          "0x109163f0",
+          "0x108a33d0",
+          "0x10478480",
+          "0x108a58b0",
+          "0x108a58d0",
+          "0x100fea00",
+          "0x100fea00",
+          "0x108a5990",
+          "0x10916070",
+          "0x108a5940",
+          "0x1061b950",
+          "0x108a5a00",
+          "0x10882440",
+          "0x108a5a60",
+          "0x108a5b50",
+          "0x108a5b60",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x1033b3b0",
+          "0x1061b950",
+          "0x108a5c40",
+          "0x108a5cf0",
+          "0x108a5da0",
+          "0x1008fe10",
+          "0x1008fe10",
+          "0x108a5db0",
+          "0x10872a20",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x1061b950",
+          "0x105f20e0",
+          "0x1061b950",
+          "0x108946b0",
+          "0x10916100",
+          "0x10916150",
+          "0x10916110",
+          "0x108a5930",
+          "0x108a5a70",
+          "0x109162c0",
+          "0x108a5930",
+          "0x1061b950",
+          "0x100fea00",
+          "0x1033b3b0",
+          "0x108a5a90",
+          "0x108a5df0",
+          "0x108a5a60",
+          "0x108a5af0",
+          "0x108a5a60",
+          "0x108a5a60",
+          "0x101159e0",
+          "0x1061b950",
+          "0x1061b950",
+          "0x108946b0",
+          "0x108a88a0",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108946b0",
+          "0x108946b0",
+          "0x1061b950",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x1061b950",
+          "0x108a5ba0",
+          "0x108a5c20",
+          "0x108a5c20",
+          "0x108946b0",
+          "0x1033b3b0",
+          "0x1033b3b0",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5900",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a88b0",
+          "0x101c0060",
+          "0x108a89b0",
+          "0x109077b0",
+          "0x10908180",
+          "0x10908280",
+          "0x109082a0",
+          "0x1090b0e0",
+          "0x1090b110",
+          "0x1090b140",
+          "0x10908e00",
+          "0x1090b410",
+          "0x1090dc60",
+          "0x1090f4a0",
+          "0x1090f4e0",
+          "0x1090f520",
+          "0x101c0060",
+          "0x10478500",
+          "0x109102f0",
+          "0x1090b830",
+          "0x1090b870",
+          "0x1090b8c0",
+          "0x1090c0f0",
+          "0x1090c200",
+          "0x10913a70",
+          "0x10913aa0",
+          "0x10913ad0",
+          "0x10913b00",
+          "0x10913b20",
+          "0x10915ee0",
+          "0x10915f50",
+          "0x1090cb50"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVCoverFlowView@@",
+    "td_va": "0x11341e88",
+    "vftables": [
+      {
+        "offset": 1680,
+        "vftable_va": "0x1111e16c",
+        "num_methods": 6,
+        "methods": [
+          "0x105d48a0",
+          "0x105caf50",
+          "0x105cae70",
+          "0x105caed0",
+          "0x105cae30",
+          "0x101c0060"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x1111dda4",
+        "num_methods": 120,
+        "methods": [
+          "0x105cce10",
+          "0x10658830",
+          "0x108a8c50",
+          "0x109162e0",
+          "0x10915ff0",
+          "0x109163f0",
+          "0x108a33d0",
+          "0x10478480",
+          "0x108a58b0",
+          "0x108a58d0",
+          "0x100fea00",
+          "0x100fea00",
+          "0x108a5990",
+          "0x10916070",
+          "0x108a5940",
+          "0x1061b950",
+          "0x108a5a00",
+          "0x10882440",
+          "0x108a5a60",
+          "0x108a5b50",
+          "0x108a5b60",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x1033b3b0",
+          "0x1061b950",
+          "0x108a5c40",
+          "0x108a5cf0",
+          "0x108a5da0",
+          "0x1008fe10",
+          "0x1008fe10",
+          "0x108a5db0",
+          "0x10872a20",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x1061b950",
+          "0x105f20e0",
+          "0x1061b950",
+          "0x108946b0",
+          "0x10916100",
+          "0x10916150",
+          "0x10916110",
+          "0x108a5930",
+          "0x108a5a70",
+          "0x109162c0",
+          "0x108a5930",
+          "0x1061b950",
+          "0x100fea00",
+          "0x1033b3b0",
+          "0x108a5a90",
+          "0x108a5df0",
+          "0x108a5a60",
+          "0x108a5af0",
+          "0x108a5a60",
+          "0x108a5a60",
+          "0x101159e0",
+          "0x1061b950",
+          "0x1061b950",
+          "0x108946b0",
+          "0x108a88a0",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108946b0",
+          "0x108946b0",
+          "0x1061b950",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x1061b950",
+          "0x108a5ba0",
+          "0x108a5c20",
+          "0x108a5c20",
+          "0x108946b0",
+          "0x1033b3b0",
+          "0x1033b3b0",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5900",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a88b0",
+          "0x101c0060",
+          "0x108a89b0",
+          "0x109077b0",
+          "0x10908180",
+          "0x10908280",
+          "0x109082a0",
+          "0x1090b0e0",
+          "0x1090b110",
+          "0x1090b140",
+          "0x10908e00",
+          "0x1090b410",
+          "0x1090dc60",
+          "0x10919160",
+          "0x105ce910",
+          "0x105ce960",
+          "0x101c0060",
+          "0x10478500",
+          "0x109102f0",
+          "0x1090b830",
+          "0x1090b870",
+          "0x1090b8c0",
+          "0x1090c0f0",
+          "0x1090c200",
+          "0x10913a70",
+          "0x10913aa0",
+          "0x10913ad0",
+          "0x10913b00",
+          "0x10913b20",
+          "0x10915ee0",
+          "0x10915f50",
+          "0x105d2c00"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVCoverFlowViewSavedState@@",
+    "td_va": "0x11341f0c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1111e3d4",
+        "num_methods": 5,
+        "methods": [
+          "0x105d32b0",
+          "0x10032610",
+          "0x105d32f0",
+          "0x105dbae0",
+          "0x105d32d0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVArtworkAlbumList@@",
+    "td_va": "0x113425c4",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1111ed20",
+        "num_methods": 10,
+        "methods": [
+          "0x105dc3a0",
+          "0x105dc720",
+          "0x105dc740",
+          "0x105dc950",
+          "0x105dca80",
+          "0x105dc660",
+          "0x105dca40",
+          "0x105dc720",
+          "0x105dc780",
+          "0x105dc610"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVVisualizerView@@",
+    "td_va": "0x1134756c",
+    "vftables": [
+      {
+        "offset": 1664,
+        "vftable_va": "0x11128d28",
+        "num_methods": 4,
+        "methods": [
+          "0x10697e40",
+          "0x10697590",
+          "0x10697680",
+          "0x106976a0"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x111289c4",
+        "num_methods": 120,
+        "methods": [
+          "0x10697420",
+          "0x10658830",
+          "0x108a8c50",
+          "0x109162e0",
+          "0x10915ff0",
+          "0x109163f0",
+          "0x108a33d0",
+          "0x10478480",
+          "0x108a58b0",
+          "0x108a58d0",
+          "0x100fea00",
+          "0x100fea00",
+          "0x108a5990",
+          "0x10916070",
+          "0x108a5940",
+          "0x1061b950",
+          "0x108a5a00",
+          "0x10882440",
+          "0x108a5a60",
+          "0x108a5b50",
+          "0x108a5b60",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x1033b3b0",
+          "0x1061b950",
+          "0x108a5c40",
+          "0x108a5cf0",
+          "0x108a5da0",
+          "0x1008fe10",
+          "0x1008fe10",
+          "0x108a5db0",
+          "0x10872a20",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x1061b950",
+          "0x105f20e0",
+          "0x1061b950",
+          "0x108946b0",
+          "0x10916100",
+          "0x10916150",
+          "0x10916110",
+          "0x108a5930",
+          "0x108a5a70",
+          "0x109162c0",
+          "0x108a5930",
+          "0x1061b950",
+          "0x100fea00",
+          "0x1033b3b0",
+          "0x108a5a90",
+          "0x108a5df0",
+          "0x108a5a60",
+          "0x108a5af0",
+          "0x108a5a60",
+          "0x108a5a60",
+          "0x101159e0",
+          "0x1061b950",
+          "0x1061b950",
+          "0x108946b0",
+          "0x108a88a0",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108946b0",
+          "0x108946b0",
+          "0x1061b950",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x1061b950",
+          "0x108a5ba0",
+          "0x108a5c20",
+          "0x108a5c20",
+          "0x108946b0",
+          "0x1033b3b0",
+          "0x1033b3b0",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5900",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a88b0",
+          "0x101c0060",
+          "0x108a89b0",
+          "0x109077b0",
+          "0x10908180",
+          "0x10908280",
+          "0x109082a0",
+          "0x1090b0e0",
+          "0x1090b110",
+          "0x1090b140",
+          "0x10908e00",
+          "0x1090b410",
+          "0x1090dc60",
+          "0x10919160",
+          "0x1090f4e0",
+          "0x1090f520",
+          "0x101c0060",
+          "0x10478500",
+          "0x109102f0",
+          "0x1090b830",
+          "0x1090b870",
+          "0x1090b8c0",
+          "0x1090c0f0",
+          "0x1090c200",
+          "0x10913a70",
+          "0x10913aa0",
+          "0x10913ad0",
+          "0x10913b00",
+          "0x10913b20",
+          "0x10915ee0",
+          "0x10915f50",
+          "0x1090cb50"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVVisualizerDelegate@@",
+    "td_va": "0x1134758c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x111289b0",
+        "num_methods": 4,
+        "methods": [
+          "0x10697330",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl2@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8TouchConfigController@@AEXPAVITAnimation@@H@ZV1@$0A@@tr1@std@@PAVTouchConfigController@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@$0A@@tr1@std@@XPAVITAnimation@@HV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x113478e8",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11129e58",
+        "num_methods": 6,
+        "methods": [
+          "0x106af700",
+          "0x1067eda0",
+          "0x106af730",
+          "0x1072bb50",
+          "0x106af310",
+          "0x106480e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVTouchDeviceSpringboardPagesView@@",
+    "td_va": "0x11347af0",
+    "vftables": [
+      {
+        "offset": 1752,
+        "vftable_va": "0x11129e1c",
+        "num_methods": 7,
+        "methods": [
+          "0x10699140",
+          "0x108d1e80",
+          "0x108d1ea0",
+          "0x108d1ec0",
+          "0x10698ec0",
+          "0x106b6e00",
+          "0x108d71c0"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x11129a74",
+        "num_methods": 120,
+        "methods": [
+          "0x108cfb70",
+          "0x1084a210",
+          "0x108a8c50",
+          "0x109162e0",
+          "0x10915ff0",
+          "0x109163f0",
+          "0x108d6d10",
+          "0x10478480",
+          "0x108a58b0",
+          "0x108a58d0",
+          "0x100fea00",
+          "0x100fea00",
+          "0x108a5990",
+          "0x10916070",
+          "0x108a5940",
+          "0x1061b950",
+          "0x108a5a00",
+          "0x10882440",
+          "0x108a5a60",
+          "0x108a5b50",
+          "0x108a5b60",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x1033b3b0",
+          "0x1061b950",
+          "0x108a5c40",
+          "0x108a5cf0",
+          "0x108a5da0",
+          "0x1008fe10",
+          "0x1008fe10",
+          "0x108a5db0",
+          "0x10872a20",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x1061b950",
+          "0x105f20e0",
+          "0x1061b950",
+          "0x108946b0",
+          "0x10916100",
+          "0x10916150",
+          "0x10916110",
+          "0x108a5930",
+          "0x108a5a70",
+          "0x109162c0",
+          "0x108a5930",
+          "0x1061b950",
+          "0x100fea00",
+          "0x1033b3b0",
+          "0x108a5a90",
+          "0x108a5df0",
+          "0x108a5a60",
+          "0x108a5af0",
+          "0x108a5a60",
+          "0x108a5a60",
+          "0x101159e0",
+          "0x1061b950",
+          "0x1061b950",
+          "0x108946b0",
+          "0x108a88a0",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108946b0",
+          "0x108946b0",
+          "0x1061b950",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x101159e0",
+          "0x108a5ba0",
+          "0x108c0960",
+          "0x108c0b70",
+          "0x108c0ab0",
+          "0x1033b3b0",
+          "0x1033b3b0",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5900",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a88b0",
+          "0x108d6ce0",
+          "0x108a89b0",
+          "0x109077b0",
+          "0x10908180",
+          "0x10908280",
+          "0x109082a0",
+          "0x1090b0e0",
+          "0x1090b110",
+          "0x108d1d80",
+          "0x10908e00",
+          "0x1090b410",
+          "0x1090dc60",
+          "0x108beb20",
+          "0x108d1cb0",
+          "0x108d1d60",
+          "0x101c0060",
+          "0x108f3600",
+          "0x109102f0",
+          "0x1090b830",
+          "0x1090b870",
+          "0x1090b8c0",
+          "0x1090c0f0",
+          "0x1090c200",
+          "0x10913a70",
+          "0x10913aa0",
+          "0x10913ad0",
+          "0x10913b00",
+          "0x10913b20",
+          "0x10915ee0",
+          "0x10915f50",
+          "0x1090cb50"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl_base2@XPAVITAnimation@@H@tr1@std@@",
+    "td_va": "0x11347b9c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112958c",
+        "num_methods": 6,
+        "methods": [
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x106af310",
+          "0x10ded7ce"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8TouchConfigController@@AEXPAVITAnimation@@H@ZV1@$0A@@tr1@std@@PAVTouchConfigController@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@",
+    "td_va": "0x11347c60",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AVVisualizer@@",
+    "td_va": "0x11347e6c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112b794",
+        "num_methods": 18,
+        "methods": [
+          "0x106f4d40",
+          "0x106f5050",
+          "0x106f52a0",
+          "0x106b6e00",
+          "0x101c0060",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x101c0060",
+          "0x106b6e00",
+          "0x106f52c0",
+          "0x106cd1b0",
+          "0x106b6e00",
+          "0x106cd1b0",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x106b6e00"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVEQVisualizer@@",
+    "td_va": "0x11347e88",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112b3f4",
+        "num_methods": 18,
+        "methods": [
+          "0x106b6e80",
+          "0x1033b3b0",
+          "0x106b7930",
+          "0x106b6e00",
+          "0x101c0060",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x101c0060",
+          "0x106b6e00",
+          "0x106b7760",
+          "0x106b7780",
+          "0x106b78b0",
+          "0x106cd1b0",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x106b6e00"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVExternalVisualizer@@",
+    "td_va": "0x11347ea4",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112b444",
+        "num_methods": 18,
+        "methods": [
+          "0x106b80f0",
+          "0x106b8310",
+          "0x106b8180",
+          "0x106b81c0",
+          "0x106b8200",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x106b9050",
+          "0x106b8700",
+          "0x106b8270",
+          "0x106b8290",
+          "0x106b8450",
+          "0x106b8490",
+          "0x106b84e0",
+          "0x106b8550",
+          "0x106b85b0",
+          "0x106b85f0",
+          "0x106b86b0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVLegacyVisualizer@@",
+    "td_va": "0x11347ec8",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112b494",
+        "num_methods": 18,
+        "methods": [
+          "0x106b8920",
+          "0x106f5050",
+          "0x106b8bc0",
+          "0x106b8e40",
+          "0x101c0060",
+          "0x106b8e50",
+          "0x106b8f50",
+          "0x106b9050",
+          "0x106b8700",
+          "0x106b90a0",
+          "0x106cd1b0",
+          "0x106b90b0",
+          "0x106cd1b0",
+          "0x106b9100",
+          "0x106b9110",
+          "0x106b9120",
+          "0x106b6e00",
+          "0x106b9130"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVMagnetosphereVisualizer@@",
+    "td_va": "0x11347ee8",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112b504",
+        "num_methods": 18,
+        "methods": [
+          "0x106b98a0",
+          "0x106f5050",
+          "0x106b9c50",
+          "0x106b6e00",
+          "0x106b9ee0",
+          "0x106b9fe0",
+          "0x108a5df0",
+          "0x101c0060",
+          "0x106b6e00",
+          "0x106f52c0",
+          "0x106b99e0",
+          "0x106b9be0",
+          "0x106cd1b0",
+          "0x106b9dd0",
+          "0x106b9e40",
+          "0x106b9ea0",
+          "0x106b6e00",
+          "0x106b6e00"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVIRenderer@@",
+    "td_va": "0x11347f4c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112b594",
+        "num_methods": 38,
+        "methods": [
+          "0x106ca930",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x106ca920",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x106ca960",
+          "0x106cd1b0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVRendererD3D@@",
+    "td_va": "0x11347f64",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112b634",
+        "num_methods": 39,
+        "methods": [
+          "0x106cb0b0",
+          "0x106cb4f0",
+          "0x106cb5a0",
+          "0x106cb660",
+          "0x106cb690",
+          "0x106cb6d0",
+          "0x106cb700",
+          "0x106cb7c0",
+          "0x106cb9e0",
+          "0x106cba90",
+          "0x106cbb10",
+          "0x106cbb60",
+          "0x106cbbb0",
+          "0x106cbbf0",
+          "0x106cbd20",
+          "0x106cbd70",
+          "0x106cbdc0",
+          "0x106cbdf0",
+          "0x106cc340",
+          "0x106cc430",
+          "0x106cbf20",
+          "0x106cc180",
+          "0x106cc220",
+          "0x106cccd0",
+          "0x106cce70",
+          "0x106ccf20",
+          "0x106ccfc0",
+          "0x106cc2c0",
+          "0x106cd080",
+          "0x106cc2f0",
+          "0x106cb400",
+          "0x106ca920",
+          "0x106cb230",
+          "0x106cb2f0",
+          "0x106cb3f0",
+          "0x106cd1b0",
+          "0x106ca960",
+          "0x106cae90",
+          "0x106cae80"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl4@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind5@U?$_Callable_pmf@Q8VisualsArtworkLoader@@AEXKPAX00@ZV1@$0A@@tr1@std@@PAVVisualsArtworkLoader@@V?$_Ph@$00@23@V?$_Ph@$01@23@V?$_Ph@$02@23@V?$_Ph@$03@23@@23@@tr1@std@@$0A@@tr1@std@@XKPAXPAXPAXV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x11347fc0",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112b6f8",
+        "num_methods": 6,
+        "methods": [
+          "0x106cf7b0",
+          "0x1047fd70",
+          "0x106cf800",
+          "0x1072bb50",
+          "0x106cf810",
+          "0x1057dfb0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVVisualsArtworkLoader@@",
+    "td_va": "0x113480e8",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112b6ec",
+        "num_methods": 2,
+        "methods": [
+          "0x106cf1a0",
+          "0x106cf660"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind5@U?$_Callable_pmf@Q8VisualsArtworkLoader@@AEXKPAX00@ZV1@$0A@@tr1@std@@PAVVisualsArtworkLoader@@V?$_Ph@$00@23@V?$_Ph@$01@23@V?$_Ph@$02@23@V?$_Ph@$03@23@@23@@tr1@std@@",
+    "td_va": "0x11348110",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AVTForceVisualizer@@",
+    "td_va": "0x113481e8",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112b744",
+        "num_methods": 18,
+        "methods": [
+          "0x106f4730",
+          "0x106f5050",
+          "0x106f4b30",
+          "0x106b6e00",
+          "0x106f2440",
+          "0x106f2480",
+          "0x108a5df0",
+          "0x101c0060",
+          "0x106b6e00",
+          "0x106f52c0",
+          "0x106f47f0",
+          "0x106f48b0",
+          "0x106cd1b0",
+          "0x106f4950",
+          "0x106f49f0",
+          "0x106f4a70",
+          "0x106f4910",
+          "0x106f4b00"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl2@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8BrowserWindow@@AEXPAVITAnimation@@H@ZV1@$0A@@tr1@std@@PAVBrowserWindow@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@$0A@@tr1@std@@XPAVITAnimation@@HV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x11348b18",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112bfbc",
+        "num_methods": 6,
+        "methods": [
+          "0x1072bad0",
+          "0x1067eda0",
+          "0x1072bb00",
+          "0x1072bb50",
+          "0x106af310",
+          "0x106480e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8BrowserWindow@@AEXPAVITAnimation@@H@ZV1@$0A@@tr1@std@@PAVBrowserWindow@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@",
+    "td_va": "0x11348f50",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$_Impl2@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8BrowserLCDPlayer@@AEXPAVITControl@@K@ZV1@$0A@@tr1@std@@PAVBrowserLCDPlayer@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@$0A@@tr1@std@@XPAVITControl@@KV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x1134a0a0",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112dca4",
+        "num_methods": 6,
+        "methods": [
+          "0x1076f830",
+          "0x1067eda0",
+          "0x1076f860",
+          "0x1072bb50",
+          "0x10901000",
+          "0x106480e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl1@U?$_Callable_obj@V?$binder1st@V?$mem_fun1_t@XVBrowserLCDPlayer@@V?$RefPtr@VITTimer@@@IT@@@std@@@std@@$0A@@tr1@std@@XV?$RefPtr@VITTimer@@@IT@@V?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x1134a1b8",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112dc88",
+        "num_methods": 6,
+        "methods": [
+          "0x1076f7e0",
+          "0x108d7110",
+          "0x1076f820",
+          "0x1072bb50",
+          "0x108eeff0",
+          "0x106480e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl1@U?$_Callable_obj@V?$binder1st@V?$mem_fun1_t@XVBrowserLCDVisual@@V?$RefPtr@VITTimer@@@IT@@@std@@@std@@$0A@@tr1@std@@XV?$RefPtr@VITTimer@@@IT@@V?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x1134a278",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112dc6c",
+        "num_methods": 6,
+        "methods": [
+          "0x1076f790",
+          "0x108d7110",
+          "0x1076f7d0",
+          "0x1072bb50",
+          "0x108eeff0",
+          "0x106480e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVBrowserLCDVisual@@",
+    "td_va": "0x1134a468",
+    "vftables": [
+      {
+        "offset": 40,
+        "vftable_va": "0x1112db40",
+        "num_methods": 2,
+        "methods": [
+          "0x1076f8a0",
+          "0x109189a0"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x1112dacc",
+        "num_methods": 28,
+        "methods": [
+          "0x1076d5d0",
+          "0x109189c0",
+          "0x1068d7b0",
+          "0x1076d9b0",
+          "0x106b6e00",
+          "0x1077bfc0",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x108afcc0",
+          "0x108a33d0",
+          "0x106b6e00",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x1082cbc0",
+          "0x10769bf0",
+          "0x1076d690",
+          "0x106b6e00",
+          "0x1076d6d0",
+          "0x10658830",
+          "0x1076d700",
+          "0x1076d750",
+          "0x106b6e00",
+          "0x1076d770",
+          "0x1076d940",
+          "0x1076d830",
+          "0x1076d900"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVBrowserLCDPlayer@@",
+    "td_va": "0x1134a488",
+    "vftables": [
+      {
+        "offset": 76,
+        "vftable_va": "0x1112dab0",
+        "num_methods": 5,
+        "methods": [
+          "0x1076f880",
+          "0x1076e010",
+          "0x1076e020",
+          "0x1076e060",
+          "0x106615b0"
+        ]
+      },
+      {
+        "offset": 40,
+        "vftable_va": "0x1112daa4",
+        "num_methods": 2,
+        "methods": [
+          "0x1076f870",
+          "0x109189a0"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x1112da2c",
+        "num_methods": 29,
+        "methods": [
+          "0x1076dba0",
+          "0x109189c0",
+          "0x1068d7b0",
+          "0x1076e220",
+          "0x1076e2e0",
+          "0x1077bfc0",
+          "0x1076e4a0",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x108afcc0",
+          "0x108a33d0",
+          "0x106b6e00",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x1084a210",
+          "0x10769bf0",
+          "0x1076dd10",
+          "0x106b6e00",
+          "0x1076dd50",
+          "0x10658830",
+          "0x1076dd80",
+          "0x1076ddd0",
+          "0x106b6e00",
+          "0x1076ddf0",
+          "0x106b6e00",
+          "0x1076deb0",
+          "0x1076df90",
+          "0x1076e170"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVLCDVisualView@@",
+    "td_va": "0x1134a4ec",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112ef14",
+        "num_methods": 120,
+        "methods": [
+          "0x10776070",
+          "0x10658830",
+          "0x108a8c50",
+          "0x109162e0",
+          "0x10915ff0",
+          "0x109163f0",
+          "0x108a33d0",
+          "0x10478480",
+          "0x108a58b0",
+          "0x107749c0",
+          "0x100fea00",
+          "0x100fea00",
+          "0x108a5990",
+          "0x10916070",
+          "0x10776370",
+          "0x1061b950",
+          "0x108a5a00",
+          "0x10882440",
+          "0x108a5a60",
+          "0x108a5b50",
+          "0x108a5b60",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x1033b3b0",
+          "0x1061b950",
+          "0x108a5c40",
+          "0x108a5cf0",
+          "0x108a5da0",
+          "0x1008fe10",
+          "0x1008fe10",
+          "0x108a5db0",
+          "0x10872a20",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x1061b950",
+          "0x105f20e0",
+          "0x1061b950",
+          "0x108946b0",
+          "0x10916100",
+          "0x10916150",
+          "0x10916110",
+          "0x108a5930",
+          "0x108a5a70",
+          "0x109162c0",
+          "0x108a5930",
+          "0x1061b950",
+          "0x100fea00",
+          "0x1033b3b0",
+          "0x108a5a90",
+          "0x108a5df0",
+          "0x108a5a60",
+          "0x108a5af0",
+          "0x108a5a60",
+          "0x108a5a60",
+          "0x101159e0",
+          "0x1061b950",
+          "0x1061b950",
+          "0x108946b0",
+          "0x108a88a0",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108946b0",
+          "0x108946b0",
+          "0x1061b950",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x1061b950",
+          "0x108a5ba0",
+          "0x108a5c20",
+          "0x108a5c20",
+          "0x108946b0",
+          "0x1033b3b0",
+          "0x1033b3b0",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5900",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a88b0",
+          "0x101c0060",
+          "0x108a89b0",
+          "0x109077b0",
+          "0x10908180",
+          "0x10908280",
+          "0x109082a0",
+          "0x1090b0e0",
+          "0x1090b110",
+          "0x1090b140",
+          "0x10908e00",
+          "0x1090b410",
+          "0x1090dc60",
+          "0x1090f4a0",
+          "0x1090f4e0",
+          "0x1090f520",
+          "0x101c0060",
+          "0x10478500",
+          "0x109102f0",
+          "0x1090b830",
+          "0x1090b870",
+          "0x1090b8c0",
+          "0x1090c0f0",
+          "0x1090c200",
+          "0x10913a70",
+          "0x10913aa0",
+          "0x10913ad0",
+          "0x10913b00",
+          "0x10913b20",
+          "0x10915ee0",
+          "0x10915f50",
+          "0x1090cb50"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$binder1st@V?$mem_fun1_t@XVBrowserLCDVisual@@V?$RefPtr@VITTimer@@@IT@@@std@@@std@@",
+    "td_va": "0x1134a638",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$binder1st@V?$mem_fun1_t@XVBrowserLCDPlayer@@V?$RefPtr@VITTimer@@@IT@@@std@@@std@@",
+    "td_va": "0x1134a698",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8BrowserLCDPlayer@@AEXPAVITControl@@K@ZV1@$0A@@tr1@std@@PAVBrowserLCDPlayer@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@",
+    "td_va": "0x1134a6f8",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$_Impl2@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8LCDPlayerView@@AE?AVITValue@@PAVITControl@@V2@@ZV1@$0A@@tr1@std@@PAVLCDPlayerView@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@$0A@@tr1@std@@VITValue@@PAVITControl@@V4@V?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x1134a7d8",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112e400",
+        "num_methods": 6,
+        "methods": [
+          "0x10771f20",
+          "0x10771f60",
+          "0x10772000",
+          "0x1072bb50",
+          "0x1073d260",
+          "0x1057dfb0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl2@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8LCDPlayerView@@AEXPAVITControl@@K@ZV1@$0A@@tr1@std@@PAVLCDPlayerView@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@$0A@@tr1@std@@XPAVITControl@@KV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x1134a900",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112e3e4",
+        "num_methods": 6,
+        "methods": [
+          "0x10771ed0",
+          "0x1047fd70",
+          "0x10771f10",
+          "0x1072bb50",
+          "0x10901000",
+          "0x1057dfb0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVLCDPlayerView@@",
+    "td_va": "0x1134aa0c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1112e084",
+        "num_methods": 120,
+        "methods": [
+          "0x10770340",
+          "0x10658830",
+          "0x108a8c50",
+          "0x109162e0",
+          "0x10915ff0",
+          "0x109163f0",
+          "0x108a33d0",
+          "0x10478480",
+          "0x108a58b0",
+          "0x108a58d0",
+          "0x100fea00",
+          "0x100fea00",
+          "0x108a5990",
+          "0x10916070",
+          "0x108a5940",
+          "0x1061b950",
+          "0x108a5a00",
+          "0x10882440",
+          "0x108a5a60",
+          "0x108a5b50",
+          "0x108a5b60",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x1033b3b0",
+          "0x1061b950",
+          "0x108a5c40",
+          "0x108a5cf0",
+          "0x108a5da0",
+          "0x1008fe10",
+          "0x1008fe10",
+          "0x108a5db0",
+          "0x10872a20",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x1061b950",
+          "0x105f20e0",
+          "0x1061b950",
+          "0x108946b0",
+          "0x10916100",
+          "0x10916150",
+          "0x10916110",
+          "0x108a5930",
+          "0x108a5a70",
+          "0x109162c0",
+          "0x108a5930",
+          "0x1061b950",
+          "0x100fea00",
+          "0x1033b3b0",
+          "0x108a5a90",
+          "0x108a5df0",
+          "0x108a5a60",
+          "0x108a5af0",
+          "0x108a5a60",
+          "0x108a5a60",
+          "0x101159e0",
+          "0x1061b950",
+          "0x1061b950",
+          "0x108946b0",
+          "0x108a88a0",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108946b0",
+          "0x108946b0",
+          "0x1061b950",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x1061b950",
+          "0x108a5ba0",
+          "0x108a5c20",
+          "0x108a5c20",
+          "0x108946b0",
+          "0x1033b3b0",
+          "0x1033b3b0",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5900",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a88b0",
+          "0x101c0060",
+          "0x108a89b0",
+          "0x109077b0",
+          "0x10908180",
+          "0x10908280",
+          "0x109082a0",
+          "0x1090b0e0",
+          "0x1090b110",
+          "0x1090b140",
+          "0x10908e00",
+          "0x1090b410",
+          "0x1090dc60",
+          "0x1090f4a0",
+          "0x1090f4e0",
+          "0x1090f520",
+          "0x101c0060",
+          "0x10478500",
+          "0x109102f0",
+          "0x1090b830",
+          "0x1090b870",
+          "0x1090b8c0",
+          "0x1090c0f0",
+          "0x1090c200",
+          "0x10913a70",
+          "0x10913aa0",
+          "0x10913ad0",
+          "0x10913b00",
+          "0x10913b20",
+          "0x10915ee0",
+          "0x10915f50",
+          "0x1090cb50"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8LCDPlayerView@@AEXPAVITControl@@K@ZV1@$0A@@tr1@std@@PAVLCDPlayerView@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@",
+    "td_va": "0x1134aa28",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8LCDPlayerView@@AE?AVITValue@@PAVITControl@@V2@@ZV1@$0A@@tr1@std@@PAVLCDPlayerView@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@",
+    "td_va": "0x1134aae0",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AVXMLMatrixView@@",
+    "td_va": "0x1134b904",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11130c64",
+        "num_methods": 120,
+        "methods": [
+          "0x1077da70",
+          "0x10658830",
+          "0x108a8c50",
+          "0x1033b3b0",
+          "0x1033b3b0",
+          "0x108a5930",
+          "0x108a33d0",
+          "0x10478480",
+          "0x108a58b0",
+          "0x108a9ac0",
+          "0x100fea00",
+          "0x100fea00",
+          "0x1078d120",
+          "0x108a59b0",
+          "0x108a5940",
+          "0x1061b950",
+          "0x108a5a00",
+          "0x10882440",
+          "0x108a5a60",
+          "0x108a5b50",
+          "0x108a5b60",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x1033b3b0",
+          "0x1061b950",
+          "0x108a5c40",
+          "0x108a5cf0",
+          "0x108a5da0",
+          "0x1008fe10",
+          "0x1008fe10",
+          "0x108a5db0",
+          "0x10872a20",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5de0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x1061b950",
+          "0x1061b950",
+          "0x1061b950",
+          "0x108946b0",
+          "0x1061b950",
+          "0x108a5930",
+          "0x108946b0",
+          "0x108a5930",
+          "0x108a5a70",
+          "0x100fea00",
+          "0x108a5930",
+          "0x1061b950",
+          "0x100fea00",
+          "0x1033b3b0",
+          "0x108a5a90",
+          "0x108a5df0",
+          "0x108a5a60",
+          "0x108a5af0",
+          "0x108a5a60",
+          "0x108a5a60",
+          "0x101159e0",
+          "0x1061b950",
+          "0x1061b950",
+          "0x108946b0",
+          "0x108a88a0",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108946b0",
+          "0x108946b0",
+          "0x1061b950",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x108a5df0",
+          "0x108afcc0",
+          "0x1061b950",
+          "0x108a5ba0",
+          "0x108a5c20",
+          "0x108a5c20",
+          "0x108946b0",
+          "0x1033b3b0",
+          "0x1033b3b0",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5900",
+          "0x108a5930",
+          "0x108a5930",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a5df0",
+          "0x108a88b0",
+          "0x101c0060",
+          "0x108a89b0",
+          "0x1078c350",
+          "0x1077dae0",
+          "0x10872a20",
+          "0x1077db40",
+          "0x10791200",
+          "0x10791210",
+          "0x1078ee10",
+          "0x106b6e00",
+          "0x1078ecc0",
+          "0x10794a60",
+          "0x1078f140",
+          "0x1077e8b0",
+          "0x107948a0",
+          "0x10797020",
+          "0x107917c0",
+          "0x107918a0",
+          "0x107918f0",
+          "0x10791360",
+          "0x1078eca0",
+          "0x10791120",
+          "0x10792f40",
+          "0x10793ca0",
+          "0x10794150",
+          "0x10794220",
+          "0x107942b0",
+          "0x10798a70",
+          "0x1084a210",
+          "0x10796450",
+          "0x10796460"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVGenericWebKitDelegateReflectorWin32@@",
+    "td_va": "0x1134c7d8",
+    "vftables": [
+      {
+        "offset": 48,
+        "vftable_va": "0x11135040",
+        "num_methods": 8,
+        "methods": [
+          "0x107a4490",
+          "0x107a2db0",
+          "0x107c16e0",
+          "0x1079eb50",
+          "0x107a2ca0",
+          "0x1079eb50",
+          "0x107a4e70",
+          "0x107a2da0"
+        ]
+      },
+      {
+        "offset": 40,
+        "vftable_va": "0x11134f34",
+        "num_methods": 66,
+        "methods": [
+          "0x1073e5e0",
+          "0x107c16f0",
+          "0x107a2d60",
+          "0x107a4e70",
+          "0x10033410",
+          "0x10033410",
+          "0x107a2940",
+          "0x107a2970",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e70",
+          "0x107a4da0",
+          "0x107a4da0",
+          "0x107a4e60",
+          "0x107a4e70",
+          "0x107a29a0",
+          "0x107a4da0",
+          "0x107a4e70",
+          "0x107a2c00",
+          "0x107a4e70",
+          "0x107a2c40",
+          "0x1079eb50",
+          "0x107a4e70",
+          "0x10033410",
+          "0x107a4e70",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e80",
+          "0x107a4e60",
+          "0x107a4e70",
+          "0x10033410",
+          "0x10033410",
+          "0x107a4e50",
+          "0x107a4e50",
+          "0x10033410",
+          "0x10033410",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e70",
+          "0x1079eb50",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e70",
+          "0x10033410",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4da0",
+          "0x107a4ea0",
+          "0x107a4eb0"
+        ]
+      },
+      {
+        "offset": 36,
+        "vftable_va": "0x11134edc",
+        "num_methods": 20,
+        "methods": [
+          "0x107a4db0",
+          "0x107c16c0",
+          "0x107c16a0",
+          "0x107a4e50",
+          "0x107a4e50",
+          "0x10033410",
+          "0x1079eb50",
+          "0x107a4e60",
+          "0x107a2910",
+          "0x107a4e60",
+          "0x1079eb50",
+          "0x107a4e70",
+          "0x10033410",
+          "0x107a4da0",
+          "0x107a4da0",
+          "0x107a4e50",
+          "0x10033410",
+          "0x107a4e60",
+          "0x10033410",
+          "0x107a2d50"
+        ]
+      },
+      {
+        "offset": 12,
+        "vftable_va": "0x11134ea0",
+        "num_methods": 13,
+        "methods": [
+          "0x107a4620",
+          "0x107c1710",
+          "0x107a2d70",
+          "0x107a4da0",
+          "0x107a2860",
+          "0x107a4d30",
+          "0x107a4da0",
+          "0x107a28d0",
+          "0x107a4da0",
+          "0x107a4e70",
+          "0x107a4da0",
+          "0x107a4e70",
+          "0x107a2d90"
+        ]
+      },
+      {
+        "offset": 4,
+        "vftable_va": "0x11134e80",
+        "num_methods": 7,
+        "methods": [
+          "0x1073e620",
+          "0x107a2d80",
+          "0x107c1690",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e60"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x11134e34",
+        "num_methods": 18,
+        "methods": [
+          "0x107a43d0",
+          "0x107a2590",
+          "0x107c12f0",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a25e0",
+          "0x107a4e60",
+          "0x107a4e70",
+          "0x107a4e70",
+          "0x107a25b0",
+          "0x107a2700",
+          "0x107a4e60",
+          "0x107a4470",
+          "0x107a4e60",
+          "0x107a4e60",
+          "0x107a4e70",
+          "0x107a2820",
+          "0x107a2460"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVPlayerFormatHandler@@",
+    "td_va": "0x1134e64c",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AVPassThruPlayerHandler@@",
+    "td_va": "0x1134e670",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11138d6c",
+        "num_methods": 106,
+        "methods": [
+          "0x1082d7c0",
+          "0x1081f360",
+          "0x108300a0",
+          "0x108340a0",
+          "0x108170a0",
+          "0x108170b0",
+          "0x10846bf0",
+          "0x10032610",
+          "0x108170c0",
+          "0x1082d8a0",
+          "0x1084a210",
+          "0x1082cc90",
+          "0x10817190",
+          "0x1084a210",
+          "0x1084a210",
+          "0x1082cc90",
+          "0x1082d8e0",
+          "0x1082d900",
+          "0x1082d930",
+          "0x1082cc20",
+          "0x1082cc20",
+          "0x1082d960",
+          "0x1082d990",
+          "0x1082d9c0",
+          "0x1082d9f0",
+          "0x1082da20",
+          "0x1082da50",
+          "0x1082da80",
+          "0x10830e70",
+          "0x1082dab0",
+          "0x1082dae0",
+          "0x1082db10",
+          "0x1082db40",
+          "0x1082db80",
+          "0x1082dbb0",
+          "0x1082dbe0",
+          "0x1082dc10",
+          "0x1082dc40",
+          "0x1082dc60",
+          "0x1082dc90",
+          "0x1082dcf0",
+          "0x1081f450",
+          "0x1081f500",
+          "0x1082dd10",
+          "0x1082dd30",
+          "0x106cd1b0",
+          "0x1082dd60",
+          "0x1082dda0",
+          "0x1082ddc0",
+          "0x1082dde0",
+          "0x1082dd80",
+          "0x1082de10",
+          "0x1082de40",
+          "0x1082de70",
+          "0x1082dec0",
+          "0x1082df10",
+          "0x1082df40",
+          "0x1082dfa0",
+          "0x1082dfd0",
+          "0x1082e010",
+          "0x1082e040",
+          "0x1082dcb0",
+          "0x10658830",
+          "0x1082dcd0",
+          "0x1082e070",
+          "0x1082e0a0",
+          "0x1082e0d0",
+          "0x1082e130",
+          "0x1082e150",
+          "0x10831260",
+          "0x108319e0",
+          "0x1082e100",
+          "0x1082e170",
+          "0x1082e1b0",
+          "0x1082e1f0",
+          "0x1082e230",
+          "0x1082e250",
+          "0x1082e270",
+          "0x1082e290",
+          "0x1082e2b0",
+          "0x1082e2e0",
+          "0x1082e300",
+          "0x1082e320",
+          "0x1082e340",
+          "0x1082e360",
+          "0x1082e380",
+          "0x1082e3a0",
+          "0x1082e3c0",
+          "0x1082e3e0",
+          "0x1082e430",
+          "0x1082e470",
+          "0x1082e4a0",
+          "0x1082e4c0",
+          "0x1082e500",
+          "0x10830100",
+          "0x1082e530",
+          "0x1082fff0",
+          "0x10830030",
+          "0x10830050",
+          "0x1084a210",
+          "0x1082fd00",
+          "0x1082fdb0",
+          "0x10831740",
+          "0x1082d7b0",
+          "0x108170d0",
+          "0x108171a0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl4@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind5@U?$_Callable_pmf@Q8PlayerMessageReceiver@@AEXKPAX00@ZV1@$0A@@tr1@std@@PAVPlayerMessageReceiver@@V?$_Ph@$00@23@V?$_Ph@$01@23@V?$_Ph@$02@23@V?$_Ph@$03@23@@23@@tr1@std@@$0A@@tr1@std@@XKPAXPAXPAXV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x1134e748",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11138ae4",
+        "num_methods": 6,
+        "methods": [
+          "0x1082cae0",
+          "0x1047fd70",
+          "0x1082cb30",
+          "0x1072bb50",
+          "0x106cf810",
+          "0x1057dfb0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVPlayerMessageReceiver@@",
+    "td_va": "0x1134e874",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11138a94",
+        "num_methods": 19,
+        "methods": [
+          "0x1082c780",
+          "0x10846be0",
+          "0x1082c870",
+          "0x1082c7e0",
+          "0x1082c890",
+          "0x1082c8d0",
+          "0x1082c8e0",
+          "0x108946b0",
+          "0x106b6e00",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108946b0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x106b6e00",
+          "0x108a33d0",
+          "0x108946b0",
+          "0x1082ca10"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVPlayerQueueElement@@",
+    "td_va": "0x1134e898",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11138a8c",
+        "num_methods": 1,
+        "methods": [
+          "0x108204e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind5@U?$_Callable_pmf@Q8PlayerMessageReceiver@@AEXKPAX00@ZV1@$0A@@tr1@std@@PAVPlayerMessageReceiver@@V?$_Ph@$00@23@V?$_Ph@$01@23@V?$_Ph@$02@23@V?$_Ph@$03@23@@23@@tr1@std@@",
+    "td_va": "0x1134e8c0",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AVPlayerPluginHandler@@",
+    "td_va": "0x1134e99c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11138f1c",
+        "num_methods": 106,
+        "methods": [
+          "0x1082e830",
+          "0x1068d7b0",
+          "0x108300a0",
+          "0x108340a0",
+          "0x108170a0",
+          "0x108170b0",
+          "0x10846bf0",
+          "0x10032610",
+          "0x108170c0",
+          "0x1082cb50",
+          "0x10658830",
+          "0x1082cb60",
+          "0x106cd1b0",
+          "0x10658830",
+          "0x10658830",
+          "0x10924620",
+          "0x1082e8e0",
+          "0x1082e9c0",
+          "0x1082e9f0",
+          "0x1082ea20",
+          "0x1082ea40",
+          "0x1082ea70",
+          "0x1082eab0",
+          "0x1082eae0",
+          "0x1082eb10",
+          "0x1082eb40",
+          "0x1082eb70",
+          "0x1082eba0",
+          "0x10830e70",
+          "0x1082ebc0",
+          "0x1082ec80",
+          "0x1082ecb0",
+          "0x1082ed80",
+          "0x1082edc0",
+          "0x1082edf0",
+          "0x1082cc20",
+          "0x10658830",
+          "0x1082cbc0",
+          "0x10658830",
+          "0x1082cbd0",
+          "0x1082f7a0",
+          "0x1082f6c0",
+          "0x1082f770",
+          "0x101c0060",
+          "0x1082ee70",
+          "0x1082fc70",
+          "0x1082ef30",
+          "0x1082f040",
+          "0x1082f0b0",
+          "0x1082f120",
+          "0x1082efd0",
+          "0x1082f1a0",
+          "0x1082f1d0",
+          "0x1082f200",
+          "0x1082f2a0",
+          "0x1082f360",
+          "0x1082f3f0",
+          "0x1082f4c0",
+          "0x1082f5f0",
+          "0x1085a550",
+          "0x1082f620",
+          "0x1082fb60",
+          "0x10658830",
+          "0x1082fbf0",
+          "0x1082f7c0",
+          "0x1082f8b0",
+          "0x1082cc20",
+          "0x1082fa70",
+          "0x1082faf0",
+          "0x10831260",
+          "0x108319e0",
+          "0x1082f970",
+          "0x10872a20",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x1082cc20",
+          "0x1082cc20",
+          "0x1068d7b0",
+          "0x1082cc20",
+          "0x1082cc30",
+          "0x1082cc40",
+          "0x1082cb90",
+          "0x1082cc40",
+          "0x1082cc20",
+          "0x10658830",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x108a33d0",
+          "0x105c7dd0",
+          "0x1082cc50",
+          "0x108a5df0",
+          "0x1068d7b0",
+          "0x10882440",
+          "0x101c0060",
+          "0x10830100",
+          "0x1082cc70",
+          "0x1082fff0",
+          "0x10830030",
+          "0x10830050",
+          "0x1084a210",
+          "0x1082fd00",
+          "0x108a33d0",
+          "0x10831740",
+          "0x1082f790",
+          "0x1082e880",
+          "0x1082e8c0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVPlayerHandlerList@@",
+    "td_va": "0x1134e9c0",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11138d2c",
+        "num_methods": 14,
+        "methods": [
+          "0x1082ce40",
+          "0x1082cf90",
+          "0x1082d110",
+          "0x1082d1c0",
+          "0x1082d370",
+          "0x1082d410",
+          "0x10846ca0",
+          "0x10846ce0",
+          "0x1082ccc0",
+          "0x1082d560",
+          "0x1082d5b0",
+          "0x1082d600",
+          "0x1082cf30",
+          "0x1082d1e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl1@U?$_Callable_obj@V?$binder1st@V?$mem_fun1_t@XVTrackPlayer@@V?$RefPtr@VITTimer@@@IT@@@std@@@std@@$0A@@tr1@std@@XV?$RefPtr@VITTimer@@@IT@@V?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x1134e9e0",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x111392a0",
+        "num_methods": 6,
+        "methods": [
+          "0x108362b0",
+          "0x108d7110",
+          "0x108362f0",
+          "0x1072bb50",
+          "0x108eeff0",
+          "0x106480e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVTrackPlayer@@",
+    "td_va": "0x1134ea9c",
+    "vftables": [
+      {
+        "offset": 4,
+        "vftable_va": "0x11139294",
+        "num_methods": 2,
+        "methods": [
+          "0x10836300",
+          "0x10836240"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x111391ec",
+        "num_methods": 41,
+        "methods": [
+          "0x10834230",
+          "0x10834500",
+          "0x10835220",
+          "0x10835250",
+          "0x108352c0",
+          "0x10835400",
+          "0x10835450",
+          "0x10835bf0",
+          "0x10835c10",
+          "0x10834090",
+          "0x10835c30",
+          "0x108354c0",
+          "0x10835550",
+          "0x108357b0",
+          "0x108359d0",
+          "0x10835ab0",
+          "0x10835af0",
+          "0x10835a80",
+          "0x10835cd0",
+          "0x10835d00",
+          "0x10835de0",
+          "0x10835bb0",
+          "0x10835b50",
+          "0x10835b80",
+          "0x10835e70",
+          "0x10835ea0",
+          "0x10835ed0",
+          "0x10834070",
+          "0x10834080",
+          "0x10835490",
+          "0x10834090",
+          "0x108354a0",
+          "0x108340a0",
+          "0x108340b0",
+          "0x10869ba0",
+          "0x108340c0",
+          "0x108340f0",
+          "0x10834100",
+          "0x10834110",
+          "0x10835270",
+          "0x10834120"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVITTrackPlayer@@",
+    "td_va": "0x1134eab8",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11139144",
+        "num_methods": 41,
+        "methods": [
+          "0x10834050",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10658830",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10658830",
+          "0x106b6e00",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x108a33d0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$binder1st@V?$mem_fun1_t@XVTrackPlayer@@V?$RefPtr@VITTimer@@@IT@@@std@@@std@@",
+    "td_va": "0x1134ead8",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AVITCALayer@@",
+    "td_va": "0x1134ee48",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1113aae4",
+        "num_methods": 27,
+        "methods": [
+          "0x10867770",
+          "0x10867c20",
+          "0x10867d80",
+          "0x10867e70",
+          "0x10867ed0",
+          "0x10115a70",
+          "0x10867a60",
+          "0x108679d0",
+          "0x1083c0f0",
+          "0x10868050",
+          "0x108680b0",
+          "0x10867f20",
+          "0x10867f70",
+          "0x10867fb0",
+          "0x10867fe0",
+          "0x10868000",
+          "0x1083c100",
+          "0x10868020",
+          "0x10868030",
+          "0x10868100",
+          "0x108681d0",
+          "0x108682a0",
+          "0x108682a0",
+          "0x10867820",
+          "0x108678c0",
+          "0x10846be0",
+          "0x10867c00"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVCoreMediaLayer@@",
+    "td_va": "0x1134ee60",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11139864",
+        "num_methods": 30,
+        "methods": [
+          "0x10843f30",
+          "0x10867c20",
+          "0x10867d80",
+          "0x10844140",
+          "0x10867ed0",
+          "0x10115a70",
+          "0x10867a60",
+          "0x108679d0",
+          "0x1083c0f0",
+          "0x10868050",
+          "0x108680b0",
+          "0x10867f20",
+          "0x10867f70",
+          "0x10867fb0",
+          "0x10867fe0",
+          "0x10868000",
+          "0x1083c100",
+          "0x10868020",
+          "0x10868030",
+          "0x10868100",
+          "0x108681d0",
+          "0x108682a0",
+          "0x108682a0",
+          "0x10867820",
+          "0x108678c0",
+          "0x10846be0",
+          "0x10867c00",
+          "0x10843fd0",
+          "0x108440b0",
+          "0x108441a0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVVideoPlayerHandler@@",
+    "td_va": "0x1134f02c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1113a7dc",
+        "num_methods": 106,
+        "methods": [
+          "0x10861a90",
+          "0x1081f360",
+          "0x108300a0",
+          "0x108340a0",
+          "0x108170a0",
+          "0x108170b0",
+          "0x10846bf0",
+          "0x10032610",
+          "0x108170c0",
+          "0x10861c80",
+          "0x1084a210",
+          "0x108618c0",
+          "0x108618f0",
+          "0x10658830",
+          "0x10658830",
+          "0x10924620",
+          "0x1082cc40",
+          "0x10861e90",
+          "0x10861ed0",
+          "0x10861f10",
+          "0x10861f50",
+          "0x1082cb80",
+          "0x1082cb90",
+          "0x1082cc20",
+          "0x1082cb90",
+          "0x1082cb90",
+          "0x1082cc20",
+          "0x10862290",
+          "0x10830e70",
+          "0x10861fc0",
+          "0x1082cb90",
+          "0x1082cb90",
+          "0x10861d80",
+          "0x10861e30",
+          "0x10861f90",
+          "0x10861e60",
+          "0x1084a210",
+          "0x108620b0",
+          "0x10862070",
+          "0x108620d0",
+          "0x1082cc20",
+          "0x1081f450",
+          "0x1081f500",
+          "0x10862710",
+          "0x108624f0",
+          "0x106cd1b0",
+          "0x10862490",
+          "0x108624b0",
+          "0x108624d0",
+          "0x1082cc20",
+          "0x1082cbe0",
+          "0x10861d40",
+          "0x1082cb90",
+          "0x10862550",
+          "0x10862450",
+          "0x10862690",
+          "0x10862640",
+          "0x108626f0",
+          "0x108626b0",
+          "0x108626d0",
+          "0x1082cb90",
+          "0x1068d7b0",
+          "0x10658830",
+          "0x1082cc20",
+          "0x10862180",
+          "0x10862250",
+          "0x108622c0",
+          "0x1082cc20",
+          "0x1082cc20",
+          "0x10831260",
+          "0x108319e0",
+          "0x1082cb90",
+          "0x10861cb0",
+          "0x10861cf0",
+          "0x10861d20",
+          "0x10862410",
+          "0x10862430",
+          "0x10861ff0",
+          "0x10862010",
+          "0x10862030",
+          "0x1082cc40",
+          "0x10862380",
+          "0x108625a0",
+          "0x10862620",
+          "0x108625c0",
+          "0x108625e0",
+          "0x10862600",
+          "0x108a33d0",
+          "0x108620f0",
+          "0x10862140",
+          "0x108623a0",
+          "0x108623e0",
+          "0x10862330",
+          "0x10862530",
+          "0x10830100",
+          "0x10862300",
+          "0x1082fff0",
+          "0x10830030",
+          "0x10830050",
+          "0x1084a210",
+          "0x1082fd00",
+          "0x1082fdb0",
+          "0x10831740",
+          "0x10861c30",
+          "0x10862940",
+          "0x1084bfd0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVITCALayerLayoutDelegate@@",
+    "td_va": "0x1134f19c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1113ab54",
+        "num_methods": 3,
+        "methods": [
+          "0x108660f0",
+          "0x108a33d0",
+          "0x101c0060"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVIT3DRendererDelegate@@",
+    "td_va": "0x1134f1c4",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1113ab64",
+        "num_methods": 2,
+        "methods": [
+          "0x10866120",
+          "0x10ded7ce"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl2@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8AppFullScreenHandler@@AEXPAVITAnimation@@H@ZV1@$0A@@tr1@std@@PAVAppFullScreenHandler@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@$0A@@tr1@std@@XPAVITAnimation@@HV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x1134f268",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1113b1b4",
+        "num_methods": 6,
+        "methods": [
+          "0x1086c560",
+          "0x1067eda0",
+          "0x1086c590",
+          "0x1072bb50",
+          "0x106af310",
+          "0x106480e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$InterpAnimation@M@@",
+    "td_va": "0x1134f618",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1113af90",
+        "num_methods": 5,
+        "methods": [
+          "0x1086bfa0",
+          "0x1086bd40",
+          "0x10916960",
+          "0x10869930",
+          "0x1086be00"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVITAnimation@@",
+    "td_va": "0x1134f63c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1113af78",
+        "num_methods": 5,
+        "methods": [
+          "0x10869ad0",
+          "0x10ded7ce",
+          "0x10ded7ce",
+          "0x10869930",
+          "0x10869a40"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8AppFullScreenHandler@@AEXPAVITAnimation@@H@ZV1@$0A@@tr1@std@@PAVAppFullScreenHandler@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@",
+    "td_va": "0x1134f7a8",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AVIT3DRenderingPostEffect@@",
+    "td_va": "0x11350148",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1113b6d8",
+        "num_methods": 3,
+        "methods": [
+          "0x1087e8a0",
+          "0x108a33d0",
+          "0x1087e930"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVPlayerHandlerDrawDelegate@@",
+    "td_va": "0x11350840",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1113ee54",
+        "num_methods": 11,
+        "methods": [
+          "0x1087f920",
+          "0x108afcc0",
+          "0x108946b0",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x10090d30",
+          "0x108946b0",
+          "0x101c0060",
+          "0x101c0060",
+          "0x1033b3b0",
+          "0x108a5df0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVITVisualizerViewController@@",
+    "td_va": "0x11350a40",
+    "vftables": [
+      {
+        "offset": 40,
+        "vftable_va": "0x11141398",
+        "num_methods": 2,
+        "methods": [
+          "0x10899240",
+          "0x109189a0"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x1114128c",
+        "num_methods": 66,
+        "methods": [
+          "0x10898270",
+          "0x109189c0",
+          "0x1068d7b0",
+          "0x10898390",
+          "0x106b6e00",
+          "0x1077bfc0",
+          "0x108984b0",
+          "0x10898510",
+          "0x106b6e00",
+          "0x108afcc0",
+          "0x108a33d0",
+          "0x106b6e00",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x10897840",
+          "0x10897970",
+          "0x108975d0",
+          "0x108946e0",
+          "0x1011bd70",
+          "0x10032630",
+          "0x10658830",
+          "0x1084a210",
+          "0x10658830",
+          "0x10658830",
+          "0x10658830",
+          "0x105f6690",
+          "0x101be350",
+          "0x10658830",
+          "0x10658830",
+          "0x10658830",
+          "0x10658830",
+          "0x10658830",
+          "0x10924620",
+          "0x10924620",
+          "0x106cd1b0",
+          "0x105c7d80",
+          "0x1084a210",
+          "0x1084a210",
+          "0x108985a0",
+          "0x105c7dc0",
+          "0x10658830",
+          "0x1068d7b0",
+          "0x1061b950",
+          "0x10898360",
+          "0x107a1b60",
+          "0x108976a0",
+          "0x105c7dd0",
+          "0x10658830",
+          "0x1082cc50",
+          "0x10881420",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x1084a210",
+          "0x106b6e00",
+          "0x10898580",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x108975c0",
+          "0x105c7df0",
+          "0x108977c0",
+          "0x108977f0",
+          "0x10897810",
+          "0x10898620",
+          "0x10898320"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVMiniPlayerWindowController@@",
+    "td_va": "0x11350ac8",
+    "vftables": [
+      {
+        "offset": 152,
+        "vftable_va": "0x1114012c",
+        "num_methods": 6,
+        "methods": [
+          "0x10894500",
+          "0x1059f2c0",
+          "0x1059f2c0",
+          "0x1059f2c0",
+          "0x108a33d0",
+          "0x101c0060"
+        ]
+      },
+      {
+        "offset": 96,
+        "vftable_va": "0x111400dc",
+        "num_methods": 19,
+        "methods": [
+          "0x10894570",
+          "0x10846be0",
+          "0x1082c870",
+          "0x1082c7e0",
+          "0x1082c890",
+          "0x1082c8d0",
+          "0x1082c8e0",
+          "0x108946b0",
+          "0x106b6e00",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108946b0",
+          "0x108915b0",
+          "0x108a33d0",
+          "0x106b6e00",
+          "0x108a33d0",
+          "0x108946b0",
+          "0x1082ca10"
+        ]
+      },
+      {
+        "offset": 92,
+        "vftable_va": "0x111400c0",
+        "num_methods": 6,
+        "methods": [
+          "0x10894540",
+          "0x1088eac0",
+          "0x1088eae0",
+          "0x1088eb00",
+          "0x1088eb10",
+          "0x10919160"
+        ]
+      },
+      {
+        "offset": 88,
+        "vftable_va": "0x111400a4",
+        "num_methods": 6,
+        "methods": [
+          "0x108944f0",
+          "0x1088e3e0",
+          "0x1088e470",
+          "0x101c0060",
+          "0x1088e490",
+          "0x108a33d0"
+        ]
+      },
+      {
+        "offset": 84,
+        "vftable_va": "0x1114006c",
+        "num_methods": 13,
+        "methods": [
+          "0x108944b0",
+          "0x1088d8e0",
+          "0x1088d930",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x10890e00",
+          "0x1068d7b0",
+          "0x1068d7c0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x101c0060"
+        ]
+      },
+      {
+        "offset": 44,
+        "vftable_va": "0x1114000c",
+        "num_methods": 23,
+        "methods": [
+          "0x10894600",
+          "0x1088eb40",
+          "0x1088d3e0",
+          "0x1088db00",
+          "0x1088daa0",
+          "0x10890ea0",
+          "0x1068d7b0",
+          "0x108a33d0",
+          "0x109249c0",
+          "0x109249c0",
+          "0x1068d7b0",
+          "0x1068d7b0",
+          "0x10924a70",
+          "0x1088f040",
+          "0x1068d7b0",
+          "0x10890d50",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x106b6e00",
+          "0x1088a8e0"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x1113fea4",
+        "num_methods": 88,
+        "methods": [
+          "0x1088a9b0",
+          "0x10864700",
+          "0x108971c0",
+          "0x108a33d0",
+          "0x10864670",
+          "0x10897210",
+          "0x108972f0",
+          "0x108946b0",
+          "0x10864680",
+          "0x10896e10",
+          "0x10896e30",
+          "0x10658830",
+          "0x10864690",
+          "0x10032610",
+          "0x106cd1b0",
+          "0x10897040",
+          "0x10897060",
+          "0x1088de30",
+          "0x1088de40",
+          "0x1088de60",
+          "0x10658830",
+          "0x1084a210",
+          "0x1084a210",
+          "0x108646a0",
+          "0x10896fe0",
+          "0x10897000",
+          "0x108646d0",
+          "0x1088a880",
+          "0x1088a890",
+          "0x10658830",
+          "0x1088a8a0",
+          "0x1088e4d0",
+          "0x10897420",
+          "0x1088a8c0",
+          "0x1088a8b0",
+          "0x1088e710",
+          "0x1088e860",
+          "0x1088e880",
+          "0x106b6e00",
+          "0x1089a4e0",
+          "0x1088a8f0",
+          "0x10920170",
+          "0x10896ed0",
+          "0x10890fc0",
+          "0x10897080",
+          "0x108971f0",
+          "0x101bf0f0",
+          "0x10897440",
+          "0x10896d90",
+          "0x10896df0",
+          "0x10896e50",
+          "0x10891a50",
+          "0x10897020",
+          "0x1088eb60",
+          "0x1088f050",
+          "0x1088ca10",
+          "0x1088dca0",
+          "0x10658830",
+          "0x1088d1c0",
+          "0x1088e590",
+          "0x1088e6a0",
+          "0x1088e8a0",
+          "0x1088e050",
+          "0x108afcc0",
+          "0x1088a920",
+          "0x1088de90",
+          "0x1088df60",
+          "0x1088f7c0",
+          "0x1088f7d0",
+          "0x1088fb00",
+          "0x1088fbd0",
+          "0x1088fc10",
+          "0x10890520",
+          "0x108903f0",
+          "0x1088ffe0",
+          "0x10890f70",
+          "0x108907e0",
+          "0x108906d0",
+          "0x108905d0",
+          "0x108907b0",
+          "0x10890700",
+          "0x10658830",
+          "0x10890bc0",
+          "0x1088e180",
+          "0x108913e0",
+          "0x108911e0",
+          "0x10891160",
+          "0x106cd1b0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl1@U?$_Callable_obj@V?$binder1st@V?$mem_fun1_t@XVIT3DHelperView@@V?$RefPtr@VITTimer@@@IT@@@std@@@std@@$0A@@tr1@std@@XV?$RefPtr@VITTimer@@@IT@@V?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x11350b98",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11141ac0",
+        "num_methods": 6,
+        "methods": [
+          "0x10899200",
+          "0x10533860",
+          "0x10899230",
+          "0x1072bb50",
+          "0x108eeff0",
+          "0x1057dfb0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$binder1st@V?$mem_fun1_t@XVIT3DHelperView@@V?$RefPtr@VITTimer@@@IT@@@std@@@std@@",
+    "td_va": "0x11351018",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$_Impl1@U?$_Callable_obj@V?$binder1st@V?$mem_fun1_t@XVAirPlayTrackPlayer@@V?$RefPtr@VITTimer@@@IT@@@std@@@std@@$0A@@tr1@std@@XV?$RefPtr@VITTimer@@@IT@@V?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x113516a8",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x111422a4",
+        "num_methods": 6,
+        "methods": [
+          "0x108a3ad0",
+          "0x108d7110",
+          "0x108a3b10",
+          "0x1072bb50",
+          "0x108eeff0",
+          "0x106480e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVAirPlayTrackPlayer@@",
+    "td_va": "0x11351768",
+    "vftables": [
+      {
+        "offset": 4,
+        "vftable_va": "0x1114227c",
+        "num_methods": 9,
+        "methods": [
+          "0x108a3b20",
+          "0x108a3350",
+          "0x108a33d0",
+          "0x108a33d0",
+          "0x101c0060",
+          "0x108a33d0",
+          "0x108a33e0",
+          "0x108a33d0",
+          "0x108a34f0"
+        ]
+      },
+      {
+        "offset": 0,
+        "vftable_va": "0x111421d4",
+        "num_methods": 41,
+        "methods": [
+          "0x108a2400",
+          "0x108a2500",
+          "0x108a2d30",
+          "0x108a2a40",
+          "0x108a29a0",
+          "0x108a2d30",
+          "0x108a2a90",
+          "0x10658830",
+          "0x10658830",
+          "0x10658830",
+          "0x108a2d30",
+          "0x108a2ad0",
+          "0x108a2b20",
+          "0x108a2b90",
+          "0x108a2c20",
+          "0x108a2cb0",
+          "0x108a2d10",
+          "0x1068d7b0",
+          "0x108a2da0",
+          "0x108a2d40",
+          "0x108a2d50",
+          "0x108a2da0",
+          "0x108a2da0",
+          "0x108a2d30",
+          "0x108a2d30",
+          "0x108a2d30",
+          "0x108a2da0",
+          "0x10658830",
+          "0x108a2340",
+          "0x106b6e00",
+          "0x10658830",
+          "0x106b6e00",
+          "0x10846be0",
+          "0x106cd1b0",
+          "0x106cd1b0",
+          "0x10924620",
+          "0x106cd1b0",
+          "0x106cd1b0",
+          "0x108a2350",
+          "0x108a2d60",
+          "0x108a33d0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$binder1st@V?$mem_fun1_t@XVAirPlayTrackPlayer@@V?$RefPtr@VITTimer@@@IT@@@std@@@std@@",
+    "td_va": "0x113517b8",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AVITAnimationContext@@",
+    "td_va": "0x1135186c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x11143024",
+        "num_methods": 1,
+        "methods": [
+          "0x108a92d0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AVITAnimator@@",
+    "td_va": "0x11351890",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1114301c",
+        "num_methods": 1,
+        "methods": [
+          "0x108a9730"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Impl2@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8ITGridView@@AEXPAVITAnimation@@H@ZV1@$0A@@tr1@std@@PAVITGridView@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@$0A@@tr1@std@@XPAVITAnimation@@HV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x11352ca0",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1114764c",
+        "num_methods": 6,
+        "methods": [
+          "0x108d7090",
+          "0x1067eda0",
+          "0x108d70c0",
+          "0x1072bb50",
+          "0x106af310",
+          "0x106480e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8ITGridView@@AEXPAVITAnimation@@H@ZV1@$0A@@tr1@std@@PAVITGridView@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@",
+    "td_va": "0x11352db0",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$_Impl2@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8ITScrollBar@@AEXPAVITAnimation@@H@ZV1@$0A@@tr1@std@@PAVITScrollBar@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@$0A@@tr1@std@@XPAVITAnimation@@HV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x113531f0",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1114b648",
+        "num_methods": 6,
+        "methods": [
+          "0x108eefb0",
+          "0x1067eda0",
+          "0x108eefe0",
+          "0x1072bb50",
+          "0x106af310",
+          "0x106480e0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8ITScrollBar@@AEXPAVITAnimation@@H@ZV1@$0A@@tr1@std@@PAVITScrollBar@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@",
+    "td_va": "0x11353440",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AV?$_Impl2@U?$_Callable_obj@V?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8ITView@@AEXPAVITAnimation@@H@ZV1@$0A@@tr1@std@@PAVITView@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@$0A@@tr1@std@@XPAVITAnimation@@HV?$allocator@H@3@@tr1@std@@",
+    "td_va": "0x11353cf8",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1114e814",
+        "num_methods": 6,
+        "methods": [
+          "0x10917f10",
+          "0x1047fd70",
+          "0x10917f50",
+          "0x1072bb50",
+          "0x106af310",
+          "0x1057dfb0"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$InterpAnimation@UCGRect@@@@",
+    "td_va": "0x113543e0",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1114e6e4",
+        "num_methods": 5,
+        "methods": [
+          "0x109170f0",
+          "0x10916850",
+          "0x10916960",
+          "0x10869930",
+          "0x10916970"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$InterpAnimation@UCGPoint@@@@",
+    "td_va": "0x1135440c",
+    "vftables": [
+      {
+        "offset": 0,
+        "vftable_va": "0x1114e6cc",
+        "num_methods": 5,
+        "methods": [
+          "0x109170d0",
+          "0x109165b0",
+          "0x10916960",
+          "0x10869930",
+          "0x10916680"
+        ]
+      }
+    ]
+  },
+  {
+    "rtti_name": ".?AV?$_Bind@U_Notforced@tr1@std@@V?$_Bind3@U?$_Callable_pmf@Q8ITView@@AEXPAVITAnimation@@H@ZV1@$0A@@tr1@std@@PAVITView@@V?$_Ph@$00@23@V?$_Ph@$01@23@@23@@tr1@std@@",
+    "td_va": "0x11354790",
+    "vftables": []
+  },
+  {
+    "rtti_name": ".?AVPlayerContext@@",
+    "td_va": "0x11354de4",
+    "vftables": []
+  }
+]

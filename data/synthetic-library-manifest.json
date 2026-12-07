@@ -1,0 +1,2099 @@
+{
+  "num_albums": 120,
+  "artwork_dimensions_px": [
+    512,
+    512
+  ],
+  "corner_fiducials_px": {
+    "top_left": {
+      "center_xy": [
+        28,
+        28
+      ],
+      "rgb": [
+        255,
+        40,
+        40
+      ]
+    },
+    "top_right": {
+      "center_xy": [
+        484,
+        28
+      ],
+      "rgb": [
+        40,
+        235,
+        40
+      ]
+    },
+    "bottom_left": {
+      "center_xy": [
+        28,
+        484
+      ],
+      "rgb": [
+        40,
+        120,
+        255
+      ]
+    },
+    "bottom_right": {
+      "center_xy": [
+        484,
+        484
+      ],
+      "rgb": [
+        255,
+        230,
+        30
+      ]
+    }
+  },
+  "center_crosshair_px": [
+    256,
+    256
+  ],
+  "albums": [
+    {
+      "index": 0,
+      "album_id": "CF-000",
+      "album_name": "CF_Album_000",
+      "artist_name": "CF_Artist_000",
+      "bg_rgb": [
+        91,
+        34,
+        34
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_000.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_000.mp3"
+    },
+    {
+      "index": 1,
+      "album_id": "CF-001",
+      "album_name": "CF_Album_001",
+      "artist_name": "CF_Artist_001",
+      "bg_rgb": [
+        27,
+        46,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_001.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_001.mp3"
+    },
+    {
+      "index": 2,
+      "album_id": "CF-002",
+      "album_name": "CF_Album_002",
+      "artist_name": "CF_Artist_002",
+      "bg_rgb": [
+        61,
+        91,
+        20
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_002.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_002.mp3"
+    },
+    {
+      "index": 3,
+      "album_id": "CF-003",
+      "album_name": "CF_Album_003",
+      "artist_name": "CF_Artist_003",
+      "bg_rgb": [
+        109,
+        41,
+        101
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_003.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_003.mp3"
+    },
+    {
+      "index": 4,
+      "album_id": "CF-004",
+      "album_name": "CF_Album_004",
+      "artist_name": "CF_Artist_004",
+      "bg_rgb": [
+        32,
+        109,
+        96
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_004.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_004.mp3"
+    },
+    {
+      "index": 5,
+      "album_id": "CF-005",
+      "album_name": "CF_Album_005",
+      "artist_name": "CF_Artist_005",
+      "bg_rgb": [
+        109,
+        70,
+        24
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_005.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_005.mp3"
+    },
+    {
+      "index": 6,
+      "album_id": "CF-006",
+      "album_name": "CF_Album_006",
+      "artist_name": "CF_Artist_006",
+      "bg_rgb": [
+        68,
+        48,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_006.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_006.mp3"
+    },
+    {
+      "index": 7,
+      "album_id": "CF-007",
+      "album_name": "CF_Album_007",
+      "artist_name": "CF_Artist_007",
+      "bg_rgb": [
+        42,
+        127,
+        38
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_007.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_007.mp3"
+    },
+    {
+      "index": 8,
+      "album_id": "CF-008",
+      "album_name": "CF_Album_008",
+      "artist_name": "CF_Artist_008",
+      "bg_rgb": [
+        127,
+        28,
+        61
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_008.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_008.mp3"
+    },
+    {
+      "index": 9,
+      "album_id": "CF-009",
+      "album_name": "CF_Album_009",
+      "artist_name": "CF_Artist_009",
+      "bg_rgb": [
+        34,
+        70,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_009.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_009.mp3"
+    },
+    {
+      "index": 10,
+      "album_id": "CF-010",
+      "album_name": "CF_Album_010",
+      "artist_name": "CF_Artist_010",
+      "bg_rgb": [
+        86,
+        91,
+        27
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_010.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_010.mp3"
+    },
+    {
+      "index": 11,
+      "album_id": "CF-011",
+      "album_name": "CF_Album_011",
+      "artist_name": "CF_Artist_011",
+      "bg_rgb": [
+        76,
+        20,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_011.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_011.mp3"
+    },
+    {
+      "index": 12,
+      "album_id": "CF-012",
+      "album_name": "CF_Album_012",
+      "artist_name": "CF_Artist_012",
+      "bg_rgb": [
+        41,
+        109,
+        75
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_012.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_012.mp3"
+    },
+    {
+      "index": 13,
+      "album_id": "CF-013",
+      "album_name": "CF_Album_013",
+      "artist_name": "CF_Artist_013",
+      "bg_rgb": [
+        109,
+        48,
+        32
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_013.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_013.mp3"
+    },
+    {
+      "index": 14,
+      "album_id": "CF-014",
+      "album_name": "CF_Album_014",
+      "artist_name": "CF_Artist_014",
+      "bg_rgb": [
+        24,
+        31,
+        109
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_014.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_014.mp3"
+    },
+    {
+      "index": 15,
+      "album_id": "CF-015",
+      "album_name": "CF_Album_015",
+      "artist_name": "CF_Artist_015",
+      "bg_rgb": [
+        78,
+        127,
+        48
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_015.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_015.mp3"
+    },
+    {
+      "index": 16,
+      "album_id": "CF-016",
+      "album_name": "CF_Album_016",
+      "artist_name": "CF_Artist_016",
+      "bg_rgb": [
+        127,
+        38,
+        97
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_016.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_016.mp3"
+    },
+    {
+      "index": 17,
+      "album_id": "CF-017",
+      "album_name": "CF_Album_017",
+      "artist_name": "CF_Artist_017",
+      "bg_rgb": [
+        28,
+        123,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_017.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_017.mp3"
+    },
+    {
+      "index": 18,
+      "album_id": "CF-018",
+      "album_name": "CF_Album_018",
+      "artist_name": "CF_Artist_018",
+      "bg_rgb": [
+        91,
+        77,
+        34
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_018.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_018.mp3"
+    },
+    {
+      "index": 19,
+      "album_id": "CF-019",
+      "album_name": "CF_Album_019",
+      "artist_name": "CF_Artist_019",
+      "bg_rgb": [
+        56,
+        27,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_019.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_019.mp3"
+    },
+    {
+      "index": 20,
+      "album_id": "CF-020",
+      "album_name": "CF_Album_020",
+      "artist_name": "CF_Artist_020",
+      "bg_rgb": [
+        20,
+        91,
+        31
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_020.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_020.mp3"
+    },
+    {
+      "index": 21,
+      "album_id": "CF-021",
+      "album_name": "CF_Album_021",
+      "artist_name": "CF_Artist_021",
+      "bg_rgb": [
+        109,
+        41,
+        50
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_021.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_021.mp3"
+    },
+    {
+      "index": 22,
+      "album_id": "CF-022",
+      "album_name": "CF_Album_022",
+      "artist_name": "CF_Artist_022",
+      "bg_rgb": [
+        32,
+        65,
+        109
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_022.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_022.mp3"
+    },
+    {
+      "index": 23,
+      "album_id": "CF-023",
+      "album_name": "CF_Album_023",
+      "artist_name": "CF_Artist_023",
+      "bg_rgb": [
+        84,
+        109,
+        24
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_023.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_023.mp3"
+    },
+    {
+      "index": 24,
+      "album_id": "CF-024",
+      "album_name": "CF_Album_024",
+      "artist_name": "CF_Artist_024",
+      "bg_rgb": [
+        127,
+        48,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_024.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_024.mp3"
+    },
+    {
+      "index": 25,
+      "album_id": "CF-025",
+      "album_name": "CF_Album_025",
+      "artist_name": "CF_Artist_025",
+      "bg_rgb": [
+        38,
+        127,
+        101
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_025.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_025.mp3"
+    },
+    {
+      "index": 26,
+      "album_id": "CF-026",
+      "album_name": "CF_Album_026",
+      "artist_name": "CF_Artist_026",
+      "bg_rgb": [
+        127,
+        69,
+        28
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_026.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_026.mp3"
+    },
+    {
+      "index": 27,
+      "album_id": "CF-027",
+      "album_name": "CF_Album_027",
+      "artist_name": "CF_Artist_027",
+      "bg_rgb": [
+        41,
+        34,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_027.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_027.mp3"
+    },
+    {
+      "index": 28,
+      "album_id": "CF-028",
+      "album_name": "CF_Album_028",
+      "artist_name": "CF_Artist_028",
+      "bg_rgb": [
+        38,
+        91,
+        27
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_028.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_028.mp3"
+    },
+    {
+      "index": 29,
+      "album_id": "CF-029",
+      "album_name": "CF_Album_029",
+      "artist_name": "CF_Artist_029",
+      "bg_rgb": [
+        91,
+        20,
+        53
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_029.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_029.mp3"
+    },
+    {
+      "index": 30,
+      "album_id": "CF-030",
+      "album_name": "CF_Album_030",
+      "artist_name": "CF_Artist_030",
+      "bg_rgb": [
+        41,
+        92,
+        109
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_030.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_030.mp3"
+    },
+    {
+      "index": 31,
+      "album_id": "CF-031",
+      "album_name": "CF_Album_031",
+      "artist_name": "CF_Artist_031",
+      "bg_rgb": [
+        109,
+        106,
+        32
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_031.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_031.mp3"
+    },
+    {
+      "index": 32,
+      "album_id": "CF-032",
+      "album_name": "CF_Album_032",
+      "artist_name": "CF_Artist_032",
+      "bg_rgb": [
+        80,
+        24,
+        109
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_032.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_032.mp3"
+    },
+    {
+      "index": 33,
+      "album_id": "CF-033",
+      "album_name": "CF_Album_033",
+      "artist_name": "CF_Artist_033",
+      "bg_rgb": [
+        48,
+        127,
+        77
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_033.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_033.mp3"
+    },
+    {
+      "index": 34,
+      "album_id": "CF-034",
+      "album_name": "CF_Album_034",
+      "artist_name": "CF_Artist_034",
+      "bg_rgb": [
+        127,
+        45,
+        38
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_034.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_034.mp3"
+    },
+    {
+      "index": 35,
+      "album_id": "CF-035",
+      "album_name": "CF_Album_035",
+      "artist_name": "CF_Artist_035",
+      "bg_rgb": [
+        28,
+        49,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_035.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_035.mp3"
+    },
+    {
+      "index": 36,
+      "album_id": "CF-036",
+      "album_name": "CF_Album_036",
+      "artist_name": "CF_Artist_036",
+      "bg_rgb": [
+        63,
+        91,
+        34
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_036.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_036.mp3"
+    },
+    {
+      "index": 37,
+      "album_id": "CF-037",
+      "album_name": "CF_Album_037",
+      "artist_name": "CF_Artist_037",
+      "bg_rgb": [
+        91,
+        27,
+        78
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_037.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_037.mp3"
+    },
+    {
+      "index": 38,
+      "album_id": "CF-038",
+      "album_name": "CF_Album_038",
+      "artist_name": "CF_Artist_038",
+      "bg_rgb": [
+        20,
+        91,
+        85
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_038.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_038.mp3"
+    },
+    {
+      "index": 39,
+      "album_id": "CF-039",
+      "album_name": "CF_Album_039",
+      "artist_name": "CF_Artist_039",
+      "bg_rgb": [
+        109,
+        83,
+        41
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_039.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_039.mp3"
+    },
+    {
+      "index": 40,
+      "album_id": "CF-040",
+      "album_name": "CF_Album_040",
+      "artist_name": "CF_Artist_040",
+      "bg_rgb": [
+        58,
+        32,
+        109
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_040.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_040.mp3"
+    },
+    {
+      "index": 41,
+      "album_id": "CF-041",
+      "album_name": "CF_Album_041",
+      "artist_name": "CF_Artist_041",
+      "bg_rgb": [
+        24,
+        109,
+        27
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_041.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_041.mp3"
+    },
+    {
+      "index": 42,
+      "album_id": "CF-042",
+      "album_name": "CF_Album_042",
+      "artist_name": "CF_Artist_042",
+      "bg_rgb": [
+        127,
+        48,
+        68
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_042.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_042.mp3"
+    },
+    {
+      "index": 43,
+      "album_id": "CF-043",
+      "album_name": "CF_Album_043",
+      "artist_name": "CF_Artist_043",
+      "bg_rgb": [
+        38,
+        87,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_043.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_043.mp3"
+    },
+    {
+      "index": 44,
+      "album_id": "CF-044",
+      "album_name": "CF_Album_044",
+      "artist_name": "CF_Artist_044",
+      "bg_rgb": [
+        111,
+        127,
+        28
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_044.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_044.mp3"
+    },
+    {
+      "index": 45,
+      "album_id": "CF-045",
+      "album_name": "CF_Album_045",
+      "artist_name": "CF_Artist_045",
+      "bg_rgb": [
+        84,
+        34,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_045.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_045.mp3"
+    },
+    {
+      "index": 46,
+      "album_id": "CF-046",
+      "album_name": "CF_Album_046",
+      "artist_name": "CF_Artist_046",
+      "bg_rgb": [
+        27,
+        91,
+        64
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_046.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_046.mp3"
+    },
+    {
+      "index": 47,
+      "album_id": "CF-047",
+      "album_name": "CF_Album_047",
+      "artist_name": "CF_Artist_047",
+      "bg_rgb": [
+        91,
+        40,
+        20
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_047.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_047.mp3"
+    },
+    {
+      "index": 48,
+      "album_id": "CF-048",
+      "album_name": "CF_Album_048",
+      "artist_name": "CF_Artist_048",
+      "bg_rgb": [
+        41,
+        42,
+        109
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_048.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_048.mp3"
+    },
+    {
+      "index": 49,
+      "album_id": "CF-049",
+      "album_name": "CF_Album_049",
+      "artist_name": "CF_Artist_049",
+      "bg_rgb": [
+        55,
+        109,
+        32
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_049.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_049.mp3"
+    },
+    {
+      "index": 50,
+      "album_id": "CF-050",
+      "album_name": "CF_Album_050",
+      "artist_name": "CF_Artist_050",
+      "bg_rgb": [
+        109,
+        24,
+        74
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_050.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_050.mp3"
+    },
+    {
+      "index": 51,
+      "album_id": "CF-051",
+      "album_name": "CF_Album_051",
+      "artist_name": "CF_Artist_051",
+      "bg_rgb": [
+        48,
+        118,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_051.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_051.mp3"
+    },
+    {
+      "index": 52,
+      "album_id": "CF-052",
+      "album_name": "CF_Album_052",
+      "artist_name": "CF_Artist_052",
+      "bg_rgb": [
+        127,
+        112,
+        38
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_052.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_052.mp3"
+    },
+    {
+      "index": 53,
+      "album_id": "CF-053",
+      "album_name": "CF_Album_053",
+      "artist_name": "CF_Artist_053",
+      "bg_rgb": [
+        81,
+        28,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_053.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_053.mp3"
+    },
+    {
+      "index": 54,
+      "album_id": "CF-054",
+      "album_name": "CF_Album_054",
+      "artist_name": "CF_Artist_054",
+      "bg_rgb": [
+        34,
+        91,
+        48
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_054.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_054.mp3"
+    },
+    {
+      "index": 55,
+      "album_id": "CF-055",
+      "album_name": "CF_Album_055",
+      "artist_name": "CF_Artist_055",
+      "bg_rgb": [
+        91,
+        27,
+        30
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_055.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_055.mp3"
+    },
+    {
+      "index": 56,
+      "album_id": "CF-056",
+      "album_name": "CF_Album_056",
+      "artist_name": "CF_Artist_056",
+      "bg_rgb": [
+        20,
+        44,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_056.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_056.mp3"
+    },
+    {
+      "index": 57,
+      "album_id": "CF-057",
+      "album_name": "CF_Album_057",
+      "artist_name": "CF_Artist_057",
+      "bg_rgb": [
+        84,
+        109,
+        41
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_057.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_057.mp3"
+    },
+    {
+      "index": 58,
+      "album_id": "CF-058",
+      "album_name": "CF_Album_058",
+      "artist_name": "CF_Artist_058",
+      "bg_rgb": [
+        109,
+        32,
+        103
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_058.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_058.mp3"
+    },
+    {
+      "index": 59,
+      "album_id": "CF-059",
+      "album_name": "CF_Album_059",
+      "artist_name": "CF_Artist_059",
+      "bg_rgb": [
+        24,
+        109,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_059.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_059.mp3"
+    },
+    {
+      "index": 60,
+      "album_id": "CF-060",
+      "album_name": "CF_Album_060",
+      "artist_name": "CF_Artist_060",
+      "bg_rgb": [
+        127,
+        87,
+        48
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_060.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_060.mp3"
+    },
+    {
+      "index": 61,
+      "album_id": "CF-061",
+      "album_name": "CF_Album_061",
+      "artist_name": "CF_Artist_061",
+      "bg_rgb": [
+        56,
+        38,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_061.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_061.mp3"
+    },
+    {
+      "index": 62,
+      "album_id": "CF-062",
+      "album_name": "CF_Album_062",
+      "artist_name": "CF_Artist_062",
+      "bg_rgb": [
+        37,
+        127,
+        28
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_062.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_062.mp3"
+    },
+    {
+      "index": 63,
+      "album_id": "CF-063",
+      "album_name": "CF_Album_063",
+      "artist_name": "CF_Artist_063",
+      "bg_rgb": [
+        91,
+        34,
+        56
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_063.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_063.mp3"
+    },
+    {
+      "index": 64,
+      "album_id": "CF-064",
+      "album_name": "CF_Album_064",
+      "artist_name": "CF_Artist_064",
+      "bg_rgb": [
+        27,
+        70,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_064.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_064.mp3"
+    },
+    {
+      "index": 65,
+      "album_id": "CF-065",
+      "album_name": "CF_Album_065",
+      "artist_name": "CF_Artist_065",
+      "bg_rgb": [
+        89,
+        91,
+        20
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_065.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_065.mp3"
+    },
+    {
+      "index": 66,
+      "album_id": "CF-066",
+      "album_name": "CF_Album_066",
+      "artist_name": "CF_Artist_066",
+      "bg_rgb": [
+        92,
+        41,
+        109
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_066.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_066.mp3"
+    },
+    {
+      "index": 67,
+      "album_id": "CF-067",
+      "album_name": "CF_Album_067",
+      "artist_name": "CF_Artist_067",
+      "bg_rgb": [
+        32,
+        109,
+        67
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_067.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_067.mp3"
+    },
+    {
+      "index": 68,
+      "album_id": "CF-068",
+      "album_name": "CF_Album_068",
+      "artist_name": "CF_Artist_068",
+      "bg_rgb": [
+        109,
+        37,
+        24
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_068.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_068.mp3"
+    },
+    {
+      "index": 69,
+      "album_id": "CF-069",
+      "album_name": "CF_Album_069",
+      "artist_name": "CF_Artist_069",
+      "bg_rgb": [
+        48,
+        59,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_069.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_069.mp3"
+    },
+    {
+      "index": 70,
+      "album_id": "CF-070",
+      "album_name": "CF_Album_070",
+      "artist_name": "CF_Artist_070",
+      "bg_rgb": [
+        76,
+        127,
+        38
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_070.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_070.mp3"
+    },
+    {
+      "index": 71,
+      "album_id": "CF-071",
+      "album_name": "CF_Album_071",
+      "artist_name": "CF_Artist_071",
+      "bg_rgb": [
+        127,
+        28,
+        99
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_071.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_071.mp3"
+    },
+    {
+      "index": 72,
+      "album_id": "CF-072",
+      "album_name": "CF_Album_072",
+      "artist_name": "CF_Artist_072",
+      "bg_rgb": [
+        34,
+        91,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_072.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_072.mp3"
+    },
+    {
+      "index": 73,
+      "album_id": "CF-073",
+      "album_name": "CF_Album_073",
+      "artist_name": "CF_Artist_073",
+      "bg_rgb": [
+        91,
+        72,
+        27
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_073.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_073.mp3"
+    },
+    {
+      "index": 74,
+      "album_id": "CF-074",
+      "album_name": "CF_Album_074",
+      "artist_name": "CF_Artist_074",
+      "bg_rgb": [
+        49,
+        20,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_074.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_074.mp3"
+    },
+    {
+      "index": 75,
+      "album_id": "CF-075",
+      "album_name": "CF_Album_075",
+      "artist_name": "CF_Artist_075",
+      "bg_rgb": [
+        41,
+        109,
+        49
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_075.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_075.mp3"
+    },
+    {
+      "index": 76,
+      "album_id": "CF-076",
+      "album_name": "CF_Album_076",
+      "artist_name": "CF_Artist_076",
+      "bg_rgb": [
+        109,
+        32,
+        46
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_076.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_076.mp3"
+    },
+    {
+      "index": 77,
+      "album_id": "CF-077",
+      "album_name": "CF_Album_077",
+      "artist_name": "CF_Artist_077",
+      "bg_rgb": [
+        24,
+        64,
+        109
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_077.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_077.mp3"
+    },
+    {
+      "index": 78,
+      "album_id": "CF-078",
+      "album_name": "CF_Album_078",
+      "artist_name": "CF_Artist_078",
+      "bg_rgb": [
+        108,
+        127,
+        48
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_078.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_078.mp3"
+    },
+    {
+      "index": 79,
+      "album_id": "CF-079",
+      "album_name": "CF_Album_079",
+      "artist_name": "CF_Artist_079",
+      "bg_rgb": [
+        122,
+        38,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_079.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_079.mp3"
+    },
+    {
+      "index": 80,
+      "album_id": "CF-080",
+      "album_name": "CF_Album_080",
+      "artist_name": "CF_Artist_080",
+      "bg_rgb": [
+        28,
+        127,
+        93
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_080.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_080.mp3"
+    },
+    {
+      "index": 81,
+      "album_id": "CF-081",
+      "album_name": "CF_Album_081",
+      "artist_name": "CF_Artist_081",
+      "bg_rgb": [
+        91,
+        55,
+        34
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_081.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_081.mp3"
+    },
+    {
+      "index": 82,
+      "album_id": "CF-082",
+      "album_name": "CF_Album_082",
+      "artist_name": "CF_Artist_082",
+      "bg_rgb": [
+        32,
+        27,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_082.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_082.mp3"
+    },
+    {
+      "index": 83,
+      "album_id": "CF-083",
+      "album_name": "CF_Album_083",
+      "artist_name": "CF_Artist_083",
+      "bg_rgb": [
+        35,
+        91,
+        20
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_083.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_083.mp3"
+    },
+    {
+      "index": 84,
+      "album_id": "CF-084",
+      "album_name": "CF_Album_084",
+      "artist_name": "CF_Artist_084",
+      "bg_rgb": [
+        109,
+        41,
+        76
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_084.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_084.mp3"
+    },
+    {
+      "index": 85,
+      "album_id": "CF-085",
+      "album_name": "CF_Album_085",
+      "artist_name": "CF_Artist_085",
+      "bg_rgb": [
+        32,
+        94,
+        109
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_085.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_085.mp3"
+    },
+    {
+      "index": 86,
+      "album_id": "CF-086",
+      "album_name": "CF_Album_086",
+      "artist_name": "CF_Artist_086",
+      "bg_rgb": [
+        109,
+        101,
+        24
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_086.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_086.mp3"
+    },
+    {
+      "index": 87,
+      "album_id": "CF-087",
+      "album_name": "CF_Album_087",
+      "artist_name": "CF_Artist_087",
+      "bg_rgb": [
+        96,
+        48,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_087.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_087.mp3"
+    },
+    {
+      "index": 88,
+      "album_id": "CF-088",
+      "album_name": "CF_Album_088",
+      "artist_name": "CF_Artist_088",
+      "bg_rgb": [
+        38,
+        127,
+        66
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_088.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_088.mp3"
+    },
+    {
+      "index": 89,
+      "album_id": "CF-089",
+      "album_name": "CF_Album_089",
+      "artist_name": "CF_Artist_089",
+      "bg_rgb": [
+        127,
+        31,
+        28
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_089.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_089.mp3"
+    },
+    {
+      "index": 90,
+      "album_id": "CF-090",
+      "album_name": "CF_Album_090",
+      "artist_name": "CF_Artist_090",
+      "bg_rgb": [
+        34,
+        49,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_090.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_090.mp3"
+    },
+    {
+      "index": 91,
+      "album_id": "CF-091",
+      "album_name": "CF_Album_091",
+      "artist_name": "CF_Artist_091",
+      "bg_rgb": [
+        63,
+        91,
+        27
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_091.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_091.mp3"
+    },
+    {
+      "index": 92,
+      "album_id": "CF-092",
+      "album_name": "CF_Album_092",
+      "artist_name": "CF_Artist_092",
+      "bg_rgb": [
+        91,
+        20,
+        80
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_092.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_092.mp3"
+    },
+    {
+      "index": 93,
+      "album_id": "CF-093",
+      "album_name": "CF_Album_093",
+      "artist_name": "CF_Artist_093",
+      "bg_rgb": [
+        41,
+        109,
+        100
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_093.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_093.mp3"
+    },
+    {
+      "index": 94,
+      "album_id": "CF-094",
+      "album_name": "CF_Album_094",
+      "artist_name": "CF_Artist_094",
+      "bg_rgb": [
+        109,
+        76,
+        32
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_094.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_094.mp3"
+    },
+    {
+      "index": 95,
+      "album_id": "CF-095",
+      "album_name": "CF_Album_095",
+      "artist_name": "CF_Artist_095",
+      "bg_rgb": [
+        48,
+        24,
+        109
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_095.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_095.mp3"
+    },
+    {
+      "index": 96,
+      "album_id": "CF-096",
+      "album_name": "CF_Album_096",
+      "artist_name": "CF_Artist_096",
+      "bg_rgb": [
+        49,
+        127,
+        48
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_096.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_096.mp3"
+    },
+    {
+      "index": 97,
+      "album_id": "CF-097",
+      "album_name": "CF_Album_097",
+      "artist_name": "CF_Artist_097",
+      "bg_rgb": [
+        127,
+        38,
+        65
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_097.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_097.mp3"
+    },
+    {
+      "index": 98,
+      "album_id": "CF-098",
+      "album_name": "CF_Album_098",
+      "artist_name": "CF_Artist_098",
+      "bg_rgb": [
+        28,
+        87,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_098.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_098.mp3"
+    },
+    {
+      "index": 99,
+      "album_id": "CF-099",
+      "album_name": "CF_Album_099",
+      "artist_name": "CF_Artist_099",
+      "bg_rgb": [
+        85,
+        91,
+        34
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_099.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_099.mp3"
+    },
+    {
+      "index": 100,
+      "album_id": "CF-100",
+      "album_name": "CF_Album_100",
+      "artist_name": "CF_Artist_100",
+      "bg_rgb": [
+        80,
+        27,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_100.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_100.mp3"
+    },
+    {
+      "index": 101,
+      "album_id": "CF-101",
+      "album_name": "CF_Album_101",
+      "artist_name": "CF_Artist_101",
+      "bg_rgb": [
+        20,
+        91,
+        58
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_101.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_101.mp3"
+    },
+    {
+      "index": 102,
+      "album_id": "CF-102",
+      "album_name": "CF_Album_102",
+      "artist_name": "CF_Artist_102",
+      "bg_rgb": [
+        109,
+        57,
+        41
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_102.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_102.mp3"
+    },
+    {
+      "index": 103,
+      "album_id": "CF-103",
+      "album_name": "CF_Album_103",
+      "artist_name": "CF_Artist_103",
+      "bg_rgb": [
+        32,
+        37,
+        109
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_103.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_103.mp3"
+    },
+    {
+      "index": 104,
+      "album_id": "CF-104",
+      "album_name": "CF_Album_104",
+      "artist_name": "CF_Artist_104",
+      "bg_rgb": [
+        53,
+        109,
+        24
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_104.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_104.mp3"
+    },
+    {
+      "index": 105,
+      "album_id": "CF-105",
+      "album_name": "CF_Album_105",
+      "artist_name": "CF_Artist_105",
+      "bg_rgb": [
+        127,
+        48,
+        98
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_105.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_105.mp3"
+    },
+    {
+      "index": 106,
+      "album_id": "CF-106",
+      "album_name": "CF_Album_106",
+      "artist_name": "CF_Artist_106",
+      "bg_rgb": [
+        38,
+        121,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_106.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_106.mp3"
+    },
+    {
+      "index": 107,
+      "album_id": "CF-107",
+      "album_name": "CF_Album_107",
+      "artist_name": "CF_Artist_107",
+      "bg_rgb": [
+        127,
+        105,
+        28
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_107.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_107.mp3"
+    },
+    {
+      "index": 108,
+      "album_id": "CF-108",
+      "album_name": "CF_Album_108",
+      "artist_name": "CF_Artist_108",
+      "bg_rgb": [
+        62,
+        34,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_108.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_108.mp3"
+    },
+    {
+      "index": 109,
+      "album_id": "CF-109",
+      "album_name": "CF_Album_109",
+      "artist_name": "CF_Artist_109",
+      "bg_rgb": [
+        27,
+        91,
+        40
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_109.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_109.mp3"
+    },
+    {
+      "index": 110,
+      "album_id": "CF-110",
+      "album_name": "CF_Album_110",
+      "artist_name": "CF_Artist_110",
+      "bg_rgb": [
+        91,
+        20,
+        27
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_110.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_110.mp3"
+    },
+    {
+      "index": 111,
+      "album_id": "CF-111",
+      "album_name": "CF_Album_111",
+      "artist_name": "CF_Artist_111",
+      "bg_rgb": [
+        41,
+        68,
+        109
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_111.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_111.mp3"
+    },
+    {
+      "index": 112,
+      "album_id": "CF-112",
+      "album_name": "CF_Album_112",
+      "artist_name": "CF_Artist_112",
+      "bg_rgb": [
+        85,
+        109,
+        32
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_112.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_112.mp3"
+    },
+    {
+      "index": 113,
+      "album_id": "CF-113",
+      "album_name": "CF_Album_113",
+      "artist_name": "CF_Artist_113",
+      "bg_rgb": [
+        109,
+        24,
+        107
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_113.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_113.mp3"
+    },
+    {
+      "index": 114,
+      "album_id": "CF-114",
+      "album_name": "CF_Album_114",
+      "artist_name": "CF_Artist_114",
+      "bg_rgb": [
+        48,
+        127,
+        106
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_114.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_114.mp3"
+    },
+    {
+      "index": 115,
+      "album_id": "CF-115",
+      "album_name": "CF_Album_115",
+      "artist_name": "CF_Artist_115",
+      "bg_rgb": [
+        127,
+        77,
+        38
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_115.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_115.mp3"
+    },
+    {
+      "index": 116,
+      "album_id": "CF-116",
+      "album_name": "CF_Album_116",
+      "artist_name": "CF_Artist_116",
+      "bg_rgb": [
+        43,
+        28,
+        127
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_116.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_116.mp3"
+    },
+    {
+      "index": 117,
+      "album_id": "CF-117",
+      "album_name": "CF_Album_117",
+      "artist_name": "CF_Artist_117",
+      "bg_rgb": [
+        42,
+        91,
+        34
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_117.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_117.mp3"
+    },
+    {
+      "index": 118,
+      "album_id": "CF-118",
+      "album_name": "CF_Album_118",
+      "artist_name": "CF_Artist_118",
+      "bg_rgb": [
+        91,
+        27,
+        55
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_118.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_118.mp3"
+    },
+    {
+      "index": 119,
+      "album_id": "CF-119",
+      "album_name": "CF_Album_119",
+      "artist_name": "CF_Artist_119",
+      "bg_rgb": [
+        20,
+        72,
+        91
+      ],
+      "artwork_size": [
+        512,
+        512
+      ],
+      "png_rel": "private-research\\test-library\\artwork\\CF_119.png",
+      "mp3_rel": "private-research\\test-library\\audio\\CF_Album_119.mp3"
+    }
+  ]
+}

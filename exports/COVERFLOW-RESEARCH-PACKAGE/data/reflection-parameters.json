@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "target_application": "Apple iTunes 10.7.0.21 (32-bit x86, Windows)",
+    "source_module": "C:\\Program Files (x86)\\iTunes\\iTunes.dll (0x105cde04..0x105cdfbb and 0x10078090)",
+    "runtime_verification_status": "pending_live_apitrace_and_renderdoc_cross_check"
+  },
+  "parameters": [
+    {
+      "name": "reflection_technique",
+      "value": "mirrored_textured_4vertex_quad_gouraud_gradient",
+      "unit": "rendering_method",
+      "description": "Separate D3DPT_TRIANGLESTRIP draw call (2 triangles, FVF 0x142 = XYZ|DIFFUSE|TEX1) reusing the exact same album texture with mirrored top vertices and per-vertex diffuse alpha/brightness gradient. No shaders or render-to-texture.",
+      "evidence_source": "iTunes.dll @ 0x105cde04..0x105cdfbb -> 0x10078090",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "reflection_gap_px",
+      "value": 0.0,
+      "unit": "pixels",
+      "description": "Zero vertical gap between bottom edge of artwork quad and top edge of reflection quad; shared bottom edge coordinates.",
+      "evidence_source": "iTunes.dll @ 0x105cde09..0x105cde7b (y_top_refl = 2*y_bottom - y_top)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "reflection_height_fraction",
+      "value": 1.0,
+      "unit": "fraction_of_cover_height",
+      "description": "Reflected quad spans 100% of the original cover height mirrored downward across the bottom edge.",
+      "evidence_source": "iTunes.dll @ 0x105cde09..0x105cde7b",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "reflection_seam_opacity",
+      "value": 0.4000000059604645,
+      "unit": "normalized_scalar_multiplied_by_cover_alpha",
+      "description": "Opacity/brightness at the shared bottom edge (top of reflection) = 0.40 * cover_alpha.",
+      "evidence_source": "iTunes.dll @ 0x105cde9b (rdata 0x11163ec0 = 0.4000000059604645)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "reflection_far_edge_opacity",
+      "value": 0.05000000074505806,
+      "unit": "normalized_scalar_multiplied_by_cover_alpha",
+      "description": "Opacity/brightness at the bottom edge of reflection = 0.05 * cover_alpha.",
+      "evidence_source": "iTunes.dll @ 0x105cde83 (rdata 0x11163758 = 0.05000000074505806)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "reflection_fade_function",
+      "value": "linear_gouraud_vertex_color_interpolation",
+      "unit": "interpolation_law",
+      "description": "Linear interpolation in screen/perspective-corrected vertex diffuse color from 0.40*cover_alpha at V=1 (seam) to 0.05*cover_alpha at V=0 (far bottom edge). On pure black background, vertex RGB is multiplied by brightness with alpha=1.0 (opaque darkening); on non-black background, an opaque background quad is drawn first followed by alpha-blended reflection.",
+      "evidence_source": "iTunes.dll @ 0x105cde7f..0x105cdf88 and 0x100784fe..0x10078587",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Black vs non-black Cover Flow background"
+    }
+  ]
+}

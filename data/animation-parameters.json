@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "target_application": "Apple iTunes 10.7.0.21 (32-bit x86, Windows)",
+    "source_module": "C:\\Program Files (x86)\\iTunes\\iTunes.dll (0x105c9b80, 0x105c9ec0, 0x105cc301, 0x105d1e90)",
+    "runtime_verification_status": "verified_against_130_live_d3d9_animated_frames_dual_rate_ratio_err_0.0004"
+  },
+  "parameters": [
+    {
+      "name": "animation_model_type",
+      "value": "dual_rate_framerate_independent_exponential_damping_per_cover",
+      "unit": "algorithm",
+      "description": "Angle ALWAYS damps with fast decay d_ang = 0.4^(15*dt_smooth) (tau ~= 72.8 ms); horizontal position (x) and depth (z) share smooth decay d_xz = 0.7^(15*dt_smooth) (tau ~= 186.9 ms) while |x - x_target| > 5.0 px, switching to 0.4^(15*dt_smooth) once |x - x_target| <= 5.0 px. Verified via x87 stack @ 0x105c9c21..0x105c9c84 and live D3D9 GPU frames 328..331 (measured r_ang=0.4646 vs r_z=0.7418).",
+      "evidence_source": "iTunes.dll @ 0x105c9b80..0x105c9d75 + live D3D9 apitrace frames 328..331",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow scroll/navigation animations (command type 3)"
+    },
+    {
+      "name": "animation_timer_interval_sec",
+      "value": 0.017,
+      "unit": "seconds",
+      "description": "Periodic animation timer interval (~58.82 Hz).",
+      "evidence_source": "iTunes.dll @ 0x105cc301 (rdata 0x11165b60 = 0.017)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "CoverFlowView timer creation"
+    },
+    {
+      "name": "dt_initial_sec",
+      "value": 0.033,
+      "unit": "seconds",
+      "description": "Initial smoothed frame delta-time seeded on the first frame of an animation command.",
+      "evidence_source": "iTunes.dll @ 0x105c9f2a (rdata 0x111664c8 = 0.033)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "First frame of queued animation command"
+    },
+    {
+      "name": "dt_smoothing_formula",
+      "value": "dt_smooth = (7.0 * dt_smooth + dt_raw) * 0.125",
+      "unit": "seconds",
+      "description": "8-sample exponential moving average filter applied to raw frame delta-time before damping.",
+      "evidence_source": "iTunes.dll @ 0x105c9f49..0x105c9f5d (7.0 and 0.125)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Subsequent frames of active animation"
+    },
+    {
+      "name": "time_rate_multiplier_hz",
+      "value": 15.0,
+      "unit": "Hz",
+      "description": "Exponent time multiplier in decay = base^(15.0 * dt_smooth).",
+      "evidence_source": "iTunes.dll @ 0x105c9ba5 (rdata 0x111638f8 = 15.0)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow slide animations"
+    },
+    {
+      "name": "decay_base_far",
+      "value": 0.699999988079071,
+      "unit": "dimensionless",
+      "description": "Exponential decay base when |x - x_target| > 5.0 px (slower, smoother glide; tau = -1 / (15 * ln(0.7)) ~= 0.1869 s).",
+      "evidence_source": "iTunes.dll @ 0x105c9c07 (rdata 0x11163f50 = 0.7f)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "|x - x_target| > 5.0 px"
+    },
+    {
+      "name": "decay_base_near",
+      "value": 0.4000000059604645,
+      "unit": "dimensionless",
+      "description": "Exponential decay base when |x - x_target| <= 5.0 px (faster final settle; tau = -1 / (15 * ln(0.4)) ~= 0.0728 s).",
+      "evidence_source": "iTunes.dll @ 0x105c9bba (rdata 0x11163ec0 = 0.4f)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "|x - x_target| <= 5.0 px"
+    },
+    {
+      "name": "regime_switch_threshold_px",
+      "value": 5.0,
+      "unit": "pixels",
+      "description": "Threshold on |x - x_target| switching decay base from 0.7 to 0.4.",
+      "evidence_source": "iTunes.dll @ 0x105c9bf1 (rdata 0x1108e2fc = 5.0f)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Per-cover exponential update"
+    },
+    {
+      "name": "settling_snap_threshold",
+      "value": 0.5,
+      "unit": "degrees_or_pixels_or_z_units",
+      "description": "When |angle - target| <= 0.5, |x - target| <= 0.5, and |z - target| <= 0.5, the cover snaps exactly to its target values.",
+      "evidence_source": "iTunes.dll @ 0x105c9c9a..0x105c9d0b (rdata 0x1108e1c8 = 0.5f)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Per-cover settling test"
+    },
+    {
+      "name": "in_flight_retargeting",
+      "value": "replace_targets_in_place_preserving_current_state",
+      "unit": "behavioral_rule",
+      "description": "When navigation input arrives while command type 3 is active, CoverFlowView updates target (angle, x, z) in-place without restarting or queuing sequential moves.",
+      "evidence_source": "iTunes.dll @ 0x105d20d6..0x105d2110",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Rapid consecutive keypresses, wheel scrolling, direction reversals"
+    }
+  ]
+}

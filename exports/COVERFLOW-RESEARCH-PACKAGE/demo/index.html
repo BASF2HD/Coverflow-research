@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoverFlow-Research — iTunes 10.7 Mathematical Reconstruction Viewer</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --panel: #141821;
+      --border: #252c3b;
+      --text: #e6ebf5;
+      --muted: #8b95aa;
+      --accent: #4c9aff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+    }
+    header {
+      padding: 8px 14px;
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      flex-wrap: wrap;
+    }
+    header .left-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    header .right-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    header .title { font-weight: 600; font-size: 14px; }
+    header .badge {
+      background: #1d2a42;
+      color: #8bc1ff;
+      border: 1px solid #2d4570;
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 11px;
+    }
+    header button,
+    .transport button {
+      background: #202736;
+      color: var(--text);
+      border: 1px solid #323c52;
+      border-radius: 4px;
+      padding: 5px 10px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    header button:hover,
+    .transport button:hover { background: #2a3347; }
+    header button.active,
+    .transport button.active { background: #264a80; border-color: var(--accent); }
+    main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      min-height: 0;
+    }
+    main.panel-hidden {
+      grid-template-columns: 1fr;
+    }
+    main.panel-hidden aside {
+      display: none;
+    }
+    .stage-wrap {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      min-height: 0;
+      background: #000;
+    }
+    .canvas-container {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      background: #000;
+      overflow: hidden;
+    }
+    canvas#cfCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: pointer;
+      touch-action: none;
+    }
+    img#refOverlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+      pointer-events: none;
+      opacity: 0;
+      display: none;
+    }
+    .transport {
+      background: var(--panel);
+      border-top: 1px solid var(--border);
+      padding: 9px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .transport input[type="range"] { accent-color: var(--accent); }
+    .timeline-wrap {
+      height: 82px;
+      background: #0e1118;
+      border-top: 1px solid var(--border);
+      padding: 5px 12px;
+    }
+    .timeline-wrap.hidden {
+      display: none;
+    }
+    .timeline-wrap canvas { width: 100%; height: 100%; display: block; }
+    aside {
+      background: var(--panel);
+      border-left: 1px solid var(--border);
+      overflow-y: auto;
+      padding: 12px;
+      font-size: 12px;
+    }
+    aside h3 {
+      margin: 12px 0 6px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+    }
+    aside h3:first-child { margin-top: 0; }
+    .kv {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 4px 8px;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 11px;
+    }
+    .kv .k { color: var(--muted); }
+    .kv .v { color: #d4e4ff; text-align: right; }
+    .control-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 6px 0;
+    }
+    .control-row label { color: var(--muted); cursor: pointer; }
+    .slot-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 10.5px;
+      margin-top: 4px;
+    }
+    .slot-table th, .slot-table td {
+      padding: 2px 4px;
+      text-align: right;
+      border-bottom: 1px solid #1e2432;
+    }
+    .slot-table th { color: var(--muted); font-weight: 500; }
+    .slot-table tr.center-row td { color: #7cc0ff; font-weight: 600; }
+    .z-less { color: #6ee7b7; font-weight: 600; }
+    .z-alw { color: #8b95aa; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="left-group">
+      <span class="title">CoverFlow-Research Interactive Reconstruction Viewer</span>
+      <span class="badge" id="modeBadge">iTunes 10.7 Exact Math + D3DCMP_LESS Z-Buffer</span>
+    </div>
+    <div class="right-group">
+      <span>Keys: ← / → / Home / End / Space / . / H (Panel) &nbsp;|&nbsp; Trackpad: 2-Finger Left/Right</span>
+      <button id="btnToggleTimeline" title="Toggle Angle Timeline">Hide Timeline</button>
+      <button id="btnTogglePanel" title="Toggle Right Telemetry Panel (Shortcut: H)">Hide Panel (H)</button>
+    </div>
+  </header>
+
+  <main id="mainGrid">
+    <div class="stage-wrap">
+      <div class="canvas-container" id="stageContainer">
+        <canvas id="cfCanvas"></canvas>
+        <img id="refOverlay" alt="Reference Screenshot Overlay" />
+      </div>
+
+      <div class="transport">
+        <button id="btnLeft">← Prev</button>
+        <button id="btnRight">Next →</button>
+        <button id="btnJumpL">-10</button>
+        <button id="btnJumpR">+10</button>
+        <button id="btnJumpL30">-30</button>
+        <button id="btnJumpR30">+30</button>
+        <input id="albumSlider" type="range" min="0" max="119" value="60" style="flex:1; min-width:140px;" />
+        <span id="albumLabel" style="min-width:92px; text-align:center; font-family:monospace;">CF-060 / 119</span>
+        <button id="btnPause">Pause</button>
+        <button id="btnStep">+1 Frame</button>
+        <label>Speed: <input id="speedSlider" type="range" min="0.05" max="1.0" step="0.05" value="1.0" style="width:68px;" /> <span id="speedVal">1.00x</span></label>
+      </div>
+
+      <div class="timeline-wrap" id="timelineWrap">
+        <canvas id="timelineCanvas"></canvas>
+      </div>
+    </div>
+
+    <aside>
+      <h3>Viewport & Fidelity Mode</h3>
+      <div class="control-row">
+        <label><input type="checkbox" id="chkZBuffer" checked /> D3D9 Z-Buffer (LESS in center zone)</label>
+      </div>
+      <div class="control-row">
+        <label><input type="checkbox" id="chkNormPersp" checked /> Normalized Perspective (Full-Height §5)</label>
+      </div>
+      <div class="control-row">
+        <label><input type="checkbox" id="chkGentleShade" /> Gentle Outer Edge Shading (macOS §5)</label>
+      </div>
+      <div class="control-row">
+        <label><input type="checkbox" id="chkChrome" checked /> Windowed chrome (-76px availH)</label>
+      </div>
+      <div class="control-row">
+        <label><input type="checkbox" id="chkFullscreen" /> Fullscreen ratio (19/30 vs 2/3)</label>
+      </div>
+      <div class="control-row">
+        <label><input type="checkbox" id="chkPortrait" /> Portrait mode (2:3, 3/4 overlap)</label>
+      </div>
+      <div class="control-row">
+        <label><input type="checkbox" id="chkInvertWheel" /> Invert trackpad horizontal swipe</label>
+      </div>
+      <div class="control-row">
+        <label><input type="checkbox" id="chkWireframe" /> Show projected quad wireframes</label>
+      </div>
+      <div class="control-row">
+        <label>Overlay PNG: <input type="file" id="fileOverlay" accept="image/*" style="width:170px; font-size:11px;" /></label>
+      </div>
+      <div class="control-row">
+        <label>Overlay Alpha:</label>
+        <input type="range" id="overlayAlpha" min="0" max="1" step="0.05" value="0.5" style="width:140px;" />
+      </div>
+
+      <h3>Camera & Projection (Directly Extracted)</h3>
+      <div class="kv" id="kvCamera"></div>
+
+      <h3>Layout Metrics</h3>
+      <div class="kv" id="kvLayout"></div>
+
+      <h3>Animation State (Dual-Rate Exp)</h3>
+      <div class="kv" id="kvAnim"></div>
+
+      <h3>Active Draw Order (Outside-In + Z-Func)</h3>
+      <table class="slot-table">
+        <thead>
+          <tr><th>Idx</th><th>Ang°</th><th>X px</th><th>Z</th><th>α</th><th>Z-Fn</th></tr>
+        </thead>
+        <tbody id="slotTbody"></tbody>
+      </table>
+    </aside>
+  </main>
+
+  <script type="module">
+    import {
+      COVERFLOW_CONSTANTS as C,
+      CoverFlowAnimator,
+      computeLayout,
+      coverDepthTestMode,
+      coverOpacity,
+      projectCoverAndReflection,
+    } from '../reference/javascript/coverflow_model.js?v=2';
+
+    const NUM_ALBUMS = 120;
+    const canvas = document.getElementById('cfCanvas');
+    const ctx = canvas.getContext('2d');
+    const tlCanvas = document.getElementById('timelineCanvas');
+    const tlCtx = tlCanvas.getContext('2d');
+    const stageContainer = document.getElementById('stageContainer');
+    const mainGrid = document.getElementById('mainGrid');
+    const timelineWrap = document.getElementById('timelineWrap');
+
+    // Generate procedural synthetic fiducial artwork canvases matching our calibration library
+    const coverCanvases = [];
+    function makeFiducialCover(idx) {
+      const S = 256;
+      const c = document.createElement('canvas');
+      c.width = S; c.height = S;
+      const g = c.getContext('2d');
+      const hue = ((idx * 0.61803398875) % 1.0) * 360;
+      g.fillStyle = `hsl(${hue.toFixed(1)}, 58%, 28%)`;
+      g.fillRect(0, 0, S, S);
+
+      g.strokeStyle = '#fff'; g.lineWidth = 3; g.strokeRect(1.5, 1.5, S - 3, S - 3);
+      g.strokeStyle = '#000'; g.lineWidth = 2; g.strokeRect(4, 4, S - 8, S - 8);
+
+      for (let i = 1; i < 8; i++) {
+        const p = (i * S) / 8;
+        g.strokeStyle = i === 4 ? 'rgba(255,255,255,0.85)' : 'rgba(255,255,255,0.35)';
+        g.lineWidth = i === 4 ? 2 : 1;
+        g.beginPath(); g.moveTo(p, 5); g.lineTo(p, S - 5); g.stroke();
+        g.beginPath(); g.moveTo(5, p); g.lineTo(S - 5, p); g.stroke();
+      }
+
+      g.fillStyle = '#fff'; g.fillRect(36, 8, S - 72, 18);
+      g.fillStyle = '#000'; g.font = 'bold 12px monospace'; g.textAlign = 'center';
+      g.fillText(`TOP CF-${String(idx).padStart(3, '0')}`, S / 2, 21);
+
+      g.fillStyle = '#111'; g.fillRect(36, S - 26, S - 72, 18);
+      g.strokeStyle = '#fff'; g.lineWidth = 1; g.strokeRect(36, S - 26, S - 72, 18);
+      g.fillStyle = '#fff'; g.fillText(`BOTTOM #${String(idx).padStart(3, '0')}`, S / 2, S - 13);
+
+      const corners = [
+        [16, 16, '#ff2828'],
+        [S - 16, 16, '#28eb28'],
+        [16, S - 16, '#2878ff'],
+        [S - 16, S - 16, '#ffe61e'],
+      ];
+      for (const [mx, my, col] of corners) {
+        g.fillStyle = '#000'; g.fillRect(mx - 10, my - 10, 20, 20);
+        g.strokeStyle = '#fff'; g.lineWidth = 1; g.strokeRect(mx - 10, my - 10, 20, 20);
+        g.fillStyle = col; g.beginPath(); g.arc(mx, my, 7, 0, Math.PI * 2); g.fill();
+      }
+
+      g.fillStyle = '#000'; g.fillRect(S / 2 - 58, S / 2 - 36, 116, 72);
+      g.strokeStyle = '#fff'; g.lineWidth = 2; g.strokeRect(S / 2 - 58, S / 2 - 36, 116, 72);
+      g.fillStyle = '#fff'; g.font = 'bold 46px Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText(String(idx).padStart(3, '0'), S / 2, S / 2 + 2);
+      return c;
+    }
+    for (let i = 0; i < NUM_ALBUMS; i++) coverCanvases.push(makeFiducialCover(i));
+
+    // State
+    let viewW = 1129;
+    let viewH = 400;
+    let layout = null;
+    let animator = null;
+    let zBuffer = new Float32Array(viewW);
+    let paused = false;
+    let timeScale = 1.0;
+    let showWireframe = false;
+    let useZBuffer = true;
+    let useGentleShade = false;
+    let frameCount = 0;
+    let lastTs = performance.now();
+    const history = [];
+
+    function updateBadge() {
+      const norm = document.getElementById('chkNormPersp').checked;
+      const modeStr = norm ? 'Normalized Full-Height (§5)' : 'Raw Windows iTunes 10.7 Strip';
+      const zStr = useZBuffer ? 'D3DCMP_LESS Z-Buffer' : 'No Z-Buffer (2D Painter)';
+      document.getElementById('modeBadge').textContent = `${modeStr} · ${zStr}`;
+    }
+
+    function rebuildLayout(keepSelection = true) {
+      const rect = stageContainer.getBoundingClientRect();
+      viewW = Math.max(320, Math.round(rect.width));
+      viewH = Math.max(200, Math.round(rect.height));
+      canvas.width = viewW;
+      canvas.height = viewH;
+      if (zBuffer.length !== viewW) zBuffer = new Float32Array(viewW);
+
+      const useChrome = document.getElementById('chkChrome').checked;
+      const fs = document.getElementById('chkFullscreen').checked;
+      const portrait = document.getElementById('chkPortrait').checked;
+      const normPersp = document.getElementById('chkNormPersp').checked;
+      const availH = useChrome ? Math.max(120, viewH - 76) : viewH;
+      const sel = keepSelection && animator ? animator.selectedIndex : 60;
+
+      layout = computeLayout(viewW, viewH, availH, fs, portrait, normPersp);
+      animator = new CoverFlowAnimator(layout, NUM_ALBUMS, sel);
+      updateBadge();
+    }
+
+    /**
+     * Exact pixel-column 3D hardware Z-buffer test matching iTunes.dll @ 0x105cd6c3..0x105cd7cb.
+     * Because the elevated 0-pitch camera keeps left/right quad edges strictly vertical and D3D9
+     * NDC depth z = cz/cw interpolates linearly in screen x, testing z(px) against zBuffer[px]
+     * is mathematically identical to a full 2D GPU depth buffer for Cover Flow quads.
+     * Returns an array of contiguous passing column spans [[xStart, xEnd], ...].
+     */
+    function computeVisibleZSpans(corners, depthTestMode) {
+      const [tl, tr] = corners;
+      const x0 = tl[0], x1 = tr[0];
+      const wSpan = x1 - x0;
+      if (Math.abs(wSpan) < 0.5) return [];
+
+      const leftPx = Math.max(0, Math.floor(Math.min(x0, x1)));
+      const rightPx = Math.min(viewW - 1, Math.ceil(Math.max(x0, x1)));
+      if (rightPx < leftPx) return [];
+
+      if (!useZBuffer) return [[leftPx, rightPx]];
+
+      const z0 = tl[2];
+      const z1 = tr[2];
+      const isAlways = depthTestMode !== 'LESS';
+      const spans = [];
+      let spanStart = -1;
+
+      for (let px = leftPx; px <= rightPx; px++) {
+        const s = Math.max(0, Math.min(1, (px + 0.5 - x0) / wSpan));
+        const z = z0 + s * (z1 - z0);
+        const passes = isAlways || z < zBuffer[px];
+        if (passes) {
+          zBuffer[px] = z;
+          if (spanStart < 0) spanStart = px;
+        } else if (spanStart >= 0) {
+          spans.push([spanStart, px - 1]);
+          spanStart = -1;
+        }
+      }
+      if (spanStart >= 0) spans.push([spanStart, rightPx]);
+      return spans;
+    }
+
+    // Perspective-correct vertical-strip textured quad rasterizer clipped to passing Z-buffer spans
+    function drawProjectedQuad(img, corners, alphaTop, alphaBot, flipV, zSpans, globalOpacity = 1.0) {
+      const [tl, tr, bl, br] = corners;
+      const x0 = tl[0], x1 = tr[0];
+      const wSpan = x1 - x0;
+      if (Math.abs(wSpan) < 0.5 || zSpans.length === 0 || globalOpacity <= 0.001) return;
+
+      const hL = Math.max(1e-3, bl[1] - tl[1]);
+      const hR = Math.max(1e-3, br[1] - tr[1]);
+      const steps = Math.max(1, Math.min(96, Math.ceil(Math.abs(wSpan) / 2)));
+      const srcW = img.width, srcH = img.height;
+
+      ctx.save();
+      // Apply exact pixel-column hardware Z-buffer clip
+      ctx.beginPath();
+      for (const [sx0, sx1] of zSpans) {
+        ctx.rect(sx0, 0, sx1 - sx0 + 1, viewH);
+      }
+      ctx.clip();
+      if (globalOpacity < 0.999) ctx.globalAlpha = globalOpacity;
+
+      for (let i = 0; i < steps; i++) {
+        const s0 = i / steps;
+        const s1 = (i + 1) / steps;
+        const sm = (s0 + s1) * 0.5;
+
+        const u0 = (s0 * hR) / ((1 - s0) * hL + s0 * hR);
+        const u1 = (s1 * hR) / ((1 - s1) * hL + s1 * hR);
+
+        const dx0 = x0 + s0 * wSpan;
+        const dx1 = x0 + s1 * wSpan;
+        const topY = tl[1] + sm * (tr[1] - tl[1]);
+        const botY = bl[1] + sm * (br[1] - bl[1]);
+        const dh = botY - topY;
+        if (dh <= 0.25) continue;
+
+        const sx = Math.max(0, Math.min(srcW - 1, u0 * srcW));
+        const sw = Math.max(1, (u1 - u0) * srcW);
+
+        ctx.save();
+        if (flipV) {
+          ctx.translate(0, topY + botY);
+          ctx.scale(1, -1);
+          ctx.drawImage(img, sx, 0, sw, srcH, dx0, topY, (dx1 - dx0) + 0.75, dh);
+        } else {
+          ctx.drawImage(img, sx, 0, sw, srcH, dx0, topY, (dx1 - dx0) + 0.75, dh);
+        }
+        ctx.restore();
+      }
+
+      // Apply exact Gouraud brightness / reflection darkening over the quad polygon
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(tl[0], tl[1]);
+      ctx.lineTo(tr[0], tr[1]);
+      ctx.lineTo(br[0], br[1]);
+      ctx.lineTo(bl[0], bl[1]);
+      ctx.closePath();
+      ctx.clip();
+
+      const minY = Math.min(tl[1], tr[1]);
+      const maxY = Math.max(bl[1], br[1]);
+      const grad = ctx.createLinearGradient(0, minY, 0, maxY);
+      grad.addColorStop(0, `rgba(0,0,0,${(1 - Math.max(0, Math.min(1, alphaTop))).toFixed(4)})`);
+      grad.addColorStop(1, `rgba(0,0,0,${(1 - Math.max(0, Math.min(1, alphaBot))).toFixed(4)})`);
+      ctx.fillStyle = grad;
+      ctx.fillRect(Math.min(tl[0], tr[0]) - 1, minY - 1, Math.abs(wSpan) + 2, maxY - minY + 2);
+      ctx.restore();
+
+      if (showWireframe) {
+        ctx.strokeStyle = flipV ? 'rgba(255, 180, 60, 0.7)' : 'rgba(80, 220, 255, 0.85)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(tl[0], tl[1]); ctx.lineTo(tr[0], tr[1]);
+        ctx.lineTo(br[0], br[1]); ctx.lineTo(bl[0], bl[1]);
+        ctx.closePath(); ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    function shadeParams(alpha) {
+      if (!useGentleShade) {
+        return { brightness: alpha, opacity: 1.0 };
+      }
+      const EDGE = 0.30;
+      if (alpha >= EDGE) {
+        const t = (alpha - EDGE) / (1.0 - EDGE);
+        return { brightness: 0.78 + 0.22 * t, opacity: 1.0 };
+      }
+      const t = Math.max(0, alpha / EDGE);
+      const smooth = t * t * (3.0 - 2.0 * t);
+      return { brightness: 0.32 + 0.46 * smooth, opacity: smooth };
+    }
+
+    let lastRenderedCovers = [];
+
+    function renderFrame() {
+      // Clear color + Z-buffer (matching D3DCLEAR_TARGET | D3DCLEAR_ZBUFFER)
+      ctx.fillStyle = '#000000';
+      ctx.fillRect(0, 0, viewW, viewH);
+      zBuffer.fill(Infinity);
+
+      const ordered = animator.visibleCoversDrawOrder();
+      lastRenderedCovers = [];
+
+      for (const cov of ordered) {
+        const proj = projectCoverAndReflection(cov.x, cov.z, cov.angle, layout);
+        const img = coverCanvases[cov.albumIndex];
+        const zSpans = computeVisibleZSpans(proj.coverCornersPx, proj.depthTestMode);
+        if (zSpans.length === 0) continue;
+
+        const { brightness, opacity } = shadeParams(proj.alpha);
+        // 1. Reflection quad (exact mirrored bottom quad: 0.40*alpha -> 0.05*alpha, coplanar in Z)
+        drawProjectedQuad(
+          img,
+          proj.reflectionCornersPx,
+          C.REFLECTION_SEAM_OPACITY * brightness,
+          C.REFLECTION_FAR_OPACITY * brightness,
+          true,
+          zSpans,
+          opacity
+        );
+        // 2. Main cover quad
+        drawProjectedQuad(img, proj.coverCornersPx, brightness, brightness, false, zSpans, opacity);
+        lastRenderedCovers.push({ cov, proj });
+      }
+
+      if (document.getElementById('chkChrome').checked) {
+        ctx.fillStyle = 'rgba(255,255,255,0.85)';
+        ctx.font = '600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+        ctx.textAlign = 'center';
+        const idxStr = String(animator.selectedIndex).padStart(3, '0');
+        ctx.fillText(`CF_Album_${idxStr}  —  CF_Artist_${idxStr}`, viewW / 2, viewH - 42);
+      }
+
+      if (!mainGrid.classList.contains('panel-hidden')) {
+        updateInspector(ordered);
+      } else {
+        document.getElementById('albumSlider').value = String(animator.selectedIndex);
+        document.getElementById('albumLabel').textContent = `CF-${String(animator.selectedIndex).padStart(3, '0')} / ${NUM_ALBUMS - 1}`;
+      }
+      if (!timelineWrap.classList.contains('hidden')) {
+        drawTimeline();
+      }
+    }
+
+    function updateInspector(ordered) {
+      document.getElementById('albumSlider').value = String(animator.selectedIndex);
+      document.getElementById('albumLabel').textContent = `CF-${String(animator.selectedIndex).padStart(3, '0')} / ${NUM_ALBUMS - 1}`;
+
+      const eyeY = viewH * (50 - C.CAMERA_EYE_Y_OFFSET_PCT) / 100;
+      document.getElementById('kvCamera').innerHTML = [
+        ['Viewport', `${viewW} × ${viewH}`],
+        ['FOV Y (LH)', `-50.00° (${C.FOV_Y_RAD.toFixed(4)} rad)`],
+        ['Near / Far', `${C.NEAR_PLANE.toFixed(6)} / ${C.FAR_PLANE.toFixed(1)}`],
+        ['Eye Y (0 pitch)', `${eyeY.toFixed(1)} px (38% H)`],
+        ['Aspect', (viewW / viewH).toFixed(4)],
+      ].map(([k, v]) => `<div class="k">${k}</div><div class="v">${v}</div>`).join('');
+
+      document.getElementById('kvLayout').innerHTML = [
+        ['availH', `${layout.availH.toFixed(0)} px`],
+        ['coverW × coverH', `${layout.coverW.toFixed(2)} × ${layout.coverH.toFixed(0)}`],
+        ['gapInset / sideZ', `${layout.gapInset} px / ${layout.sideZUnits.toFixed(1)}`],
+        ['overlap / step', `${layout.overlap} px / ${layout.sideStep} px`],
+        ['numSide', `${layout.numSide} per side`],
+        ['Visible covers', `${ordered.length} (${ordered.length * 4} tris)`],
+      ].map(([k, v]) => `<div class="k">${k}</div><div class="v">${v}</div>`).join('');
+
+      const selCov = animator.covers[animator.selectedIndex];
+      const dxRem = selCov ? Math.abs(selCov.x - selCov.targetX) : 0;
+      const regime = !animator.animating ? 'SETTLED' : (dxRem > 5.0 ? 'FAR (0.7^15dt)' : 'NEAR (0.4^15dt)');
+      document.getElementById('kvAnim').innerHTML = [
+        ['State', regime],
+        ['dt_smooth', `${(animator.dtSmooth * 1000).toFixed(2)} ms`],
+        ['Center Δx', `${dxRem.toFixed(2)} px`],
+        ['Center Angle', `${selCov ? selCov.angle.toFixed(2) : '0.00'}°`],
+        ['Frame #', `${frameCount}`],
+      ].map(([k, v]) => `<div class="k">${k}</div><div class="v">${v}</div>`).join('');
+
+      document.getElementById('slotTbody').innerHTML = ordered.map((c) => {
+        const cls = c.albumIndex === animator.selectedIndex ? ' class="center-row"' : '';
+        const a = coverOpacity(c.x, layout);
+        const zf = coverDepthTestMode(c.x, layout);
+        const zCls = zf === 'LESS' ? 'z-less' : 'z-alw';
+        return `<tr${cls}><td>${c.albumIndex}</td><td>${c.angle.toFixed(1)}</td><td>${c.x.toFixed(0)}</td><td>${c.z.toFixed(1)}</td><td>${a.toFixed(2)}</td><td class="${zCls}">${zf === 'LESS' ? 'LESS' : 'ALW'}</td></tr>`;
+      }).join('');
+    }
+
+    function drawTimeline() {
+      const w = tlCanvas.clientWidth || 600;
+      const h = tlCanvas.clientHeight || 70;
+      if (tlCanvas.width !== w || tlCanvas.height !== h) {
+        tlCanvas.width = w; tlCanvas.height = h;
+      }
+      tlCtx.fillStyle = '#0e1118';
+      tlCtx.fillRect(0, 0, w, h);
+      tlCtx.strokeStyle = '#242b3b';
+      tlCtx.beginPath(); tlCtx.moveTo(0, h / 2); tlCtx.lineTo(w, h / 2); tlCtx.stroke();
+
+      if (history.length < 2) return;
+      tlCtx.strokeStyle = '#4c9aff';
+      tlCtx.lineWidth = 1.6;
+      tlCtx.beginPath();
+      for (let i = 0; i < history.length; i++) {
+        const x = (i / Math.max(1, history.length - 1)) * w;
+        const y = h / 2 - (history[i].angle / 65) * (h * 0.44);
+        if (i === 0) tlCtx.moveTo(x, y); else tlCtx.lineTo(x, y);
+      }
+      tlCtx.stroke();
+
+      tlCtx.fillStyle = '#8b95aa';
+      tlCtx.font = '11px monospace';
+      tlCtx.fillText('Selected Cover Angle (°) Timeline [-60° .. +60°]', 8, 14);
+    }
+
+    function advanceOneFrame(dtSec) {
+      animator.step(dtSec);
+      frameCount++;
+      const selCov = animator.covers[animator.selectedIndex];
+      history.push({ angle: selCov ? selCov.angle : 0 });
+      if (history.length > 240) history.shift();
+      renderFrame();
+    }
+
+    function loop(now) {
+      const dtRaw = Math.min(0.05, Math.max(0.001, (now - lastTs) / 1000));
+      lastTs = now;
+      if (!paused) {
+        advanceOneFrame(dtRaw * timeScale);
+      }
+      requestAnimationFrame(loop);
+    }
+
+    // Controls
+    const go = (idx) => {
+      animator.setTarget(Math.max(0, Math.min(NUM_ALBUMS - 1, idx)));
+      if (paused) renderFrame();
+    };
+    document.getElementById('btnLeft').onclick = () => go(animator.selectedIndex - 1);
+    document.getElementById('btnRight').onclick = () => go(animator.selectedIndex + 1);
+    document.getElementById('btnJumpL').onclick = () => go(animator.selectedIndex - 10);
+    document.getElementById('btnJumpR').onclick = () => go(animator.selectedIndex + 10);
+    document.getElementById('btnJumpL30').onclick = () => go(animator.selectedIndex - 30);
+    document.getElementById('btnJumpR30').onclick = () => go(animator.selectedIndex + 30);
+    document.getElementById('albumSlider').oninput = (e) => go(Number(e.target.value));
+    document.getElementById('btnPause').onclick = (e) => {
+      paused = !paused;
+      e.target.classList.toggle('active', paused);
+      e.target.textContent = paused ? 'Resume' : 'Pause';
+    };
+    document.getElementById('btnStep').onclick = () => {
+      paused = true;
+      document.getElementById('btnPause').classList.add('active');
+      document.getElementById('btnPause').textContent = 'Resume';
+      advanceOneFrame(C.ANIM_TIMER_INTERVAL_SEC * timeScale);
+    };
+    document.getElementById('speedSlider').oninput = (e) => {
+      timeScale = Number(e.target.value);
+      document.getElementById('speedVal').textContent = `${timeScale.toFixed(2)}x`;
+    };
+
+    const togglePanel = () => {
+      const hidden = mainGrid.classList.toggle('panel-hidden');
+      const btn = document.getElementById('btnTogglePanel');
+      btn.textContent = hidden ? 'Show Panel (H)' : 'Hide Panel (H)';
+      btn.classList.toggle('active', hidden);
+      requestAnimationFrame(() => { rebuildLayout(true); renderFrame(); });
+    };
+    document.getElementById('btnTogglePanel').onclick = togglePanel;
+
+    document.getElementById('btnToggleTimeline').onclick = () => {
+      const hidden = timelineWrap.classList.toggle('hidden');
+      const btn = document.getElementById('btnToggleTimeline');
+      btn.textContent = hidden ? 'Show Timeline' : 'Hide Timeline';
+      btn.classList.toggle('active', hidden);
+      requestAnimationFrame(() => { rebuildLayout(true); renderFrame(); });
+    };
+
+    for (const id of ['chkChrome', 'chkFullscreen', 'chkPortrait', 'chkNormPersp']) {
+      document.getElementById(id).onchange = () => { rebuildLayout(true); renderFrame(); };
+    }
+    document.getElementById('chkZBuffer').onchange = (e) => {
+      useZBuffer = e.target.checked;
+      updateBadge();
+      renderFrame();
+    };
+    document.getElementById('chkGentleShade').onchange = (e) => {
+      useGentleShade = e.target.checked;
+      renderFrame();
+    };
+    document.getElementById('chkWireframe').onchange = (e) => {
+      showWireframe = e.target.checked;
+      renderFrame();
+    };
+    document.getElementById('fileOverlay').onchange = (e) => {
+      const file = e.target.files?.[0];
+      const ov = document.getElementById('refOverlay');
+      if (!file) { ov.style.display = 'none'; return; }
+      ov.src = URL.createObjectURL(file);
+      ov.style.display = 'block';
+      ov.style.opacity = document.getElementById('overlayAlpha').value;
+    };
+    document.getElementById('overlayAlpha').oninput = (e) => {
+      document.getElementById('refOverlay').style.opacity = e.target.value;
+    };
+
+    window.addEventListener('keydown', (e) => {
+      if (e.target && (e.target.tagName === 'INPUT' && e.target.type !== 'range' && e.target.type !== 'checkbox')) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(animator.selectedIndex + 1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); go(animator.selectedIndex - 1); }
+      else if (e.key === 'Home') { e.preventDefault(); go(0); }
+      else if (e.key === 'End') { e.preventDefault(); go(NUM_ALBUMS - 1); }
+      else if (e.key === ' ') { e.preventDefault(); document.getElementById('btnPause').click(); }
+      else if (e.key === '.') { e.preventDefault(); document.getElementById('btnStep').click(); }
+      else if (e.key === 'h' || e.key === 'H') { e.preventDefault(); togglePanel(); }
+    });
+
+    // Bidirectional trackpad (2-finger horizontal/vertical) + notched mouse wheel handler
+    let wheelAccum = 0;
+    let lastWheelTime = 0;
+    canvas.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const now = performance.now();
+      const unitScale = e.deltaMode === 1 ? 40 : (e.deltaMode === 2 ? 240 : 1);
+      const dx = e.deltaX * unitScale;
+      const dy = e.deltaY * unitScale;
+
+      // Pick dominant axis cleanly so horizontal 2-finger swipes work in BOTH left and right directions
+      const isHorizontal = Math.abs(dx) >= Math.abs(dy);
+      let delta = isHorizontal ? dx : dy;
+      if (Math.abs(delta) < 1e-4) return;
+      if (isHorizontal && document.getElementById('chkInvertWheel').checked) {
+        delta = -delta;
+      }
+
+      // Discrete notched mouse wheel detent (pure vertical integer multiple like +-100 / +-120)
+      const isDiscreteNotch = !isHorizontal && e.deltaMode === 0 && Math.abs(e.deltaX) === 0 &&
+        Math.abs(e.deltaY) >= 80 && (Math.abs(e.deltaY) % 50 === 0 || Math.abs(e.deltaY) % 60 === 0);
+      if (isDiscreteNotch) {
+        wheelAccum = 0;
+        go(animator.selectedIndex + (delta > 0 ? 1 : -1));
+        lastWheelTime = now;
+        return;
+      }
+
+      // Continuous trackpad swipe accumulator (smooth fast scrolling in BOTH directions)
+      if (now - lastWheelTime > 160 || (wheelAccum !== 0 && Math.sign(wheelAccum) !== Math.sign(delta))) {
+        wheelAccum = 0;
+      }
+      lastWheelTime = now;
+      wheelAccum += delta;
+
+      const STEP_PX = 36;
+      const steps = Math.trunc(wheelAccum / STEP_PX);
+      if (steps !== 0) {
+        wheelAccum -= steps * STEP_PX;
+        go(animator.selectedIndex + steps);
+      }
+    }, { passive: false });
+
+    canvas.addEventListener('click', (e) => {
+      const rect = canvas.getBoundingClientRect();
+      const mx = e.clientX - rect.left;
+      const my = e.clientY - rect.top;
+      for (let i = lastRenderedCovers.length - 1; i >= 0; i--) {
+        const { cov, proj } = lastRenderedCovers[i];
+        const [tl, tr, bl, br] = proj.coverCornersPx;
+        if (mx >= Math.min(tl[0], tr[0]) && mx <= Math.max(tl[0], tr[0]) &&
+            my >= Math.min(tl[1], tr[1]) && my <= Math.max(bl[1], br[1])) {
+          go(cov.albumIndex);
+          break;
+        }
+      }
+    });
+
+    window.addEventListener('resize', () => { rebuildLayout(true); renderFrame(); });
+    rebuildLayout(false);
+    renderFrame();
+    requestAnimationFrame(loop);
+  </script>
+</body>
+</html>

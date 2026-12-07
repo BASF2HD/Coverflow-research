@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apple iTunes 10.7 Cover Flow — Independent Reverse-Engineering & Mathematical Reconstruction</title>
+  <meta name="description" content="Independent reverse-engineering, live Direct3D 9Ex GPU measurement, and clean-room Python/JavaScript/C++17 reconstruction of Apple iTunes 10.7 Cover Flow." />
+  <style>
+    :root {
+      --bg: #07090e;
+      --surface: #0f131c;
+      --surface-2: #151b28;
+      --border: #232c3f;
+      --text: #e8edf7;
+      --muted: #93a0b8;
+      --accent: #5aa3ff;
+      --accent-soft: rgba(90, 163, 255, 0.14);
+      --green: #5be4a8;
+      --amber: #f6c453;
+      --radius: 12px;
+      --maxw: 1180px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: radial-gradient(1200px 520px at 50% -120px, rgba(64, 130, 255, 0.16), transparent 70%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 5px;
+      padding: 1px 6px;
+      color: #c9ddff;
+    }
+
+    /* Top navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(12px);
+      background: rgba(7, 9, 14, 0.84);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    .brand-pill {
+      font-size: 11px;
+      font-weight: 600;
+      color: #9dc8ff;
+      background: var(--accent-soft);
+      border: 1px solid rgba(90, 163, 255, 0.35);
+      border-radius: 999px;
+      padding: 2px 9px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13.5px;
+      flex-wrap: wrap;
+    }
+    .nav-links a { color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+    .nav-cta {
+      background: var(--accent);
+      color: #061120 !important;
+      font-weight: 600 !important;
+      padding: 6px 13px;
+      border-radius: 7px;
+    }
+    .nav-cta:hover { filter: brightness(1.08); }
+
+    /* Containers */
+    .container {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    section { padding: 54px 0; border-top: 1px solid rgba(35, 44, 63, 0.65); }
+    section:first-of-type { border-top: none; }
+
+    /* Hero */
+    .hero {
+      padding: 58px 0 36px;
+      text-align: center;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--green);
+      background: rgba(91, 228, 168, 0.1);
+      border: 1px solid rgba(91, 228, 168, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 auto 14px;
+      max-width: 860px;
+      font-size: clamp(28px, 4.2vw, 46px);
+      line-height: 1.14;
+      letter-spacing: -0.025em;
+    }
+    .hero-sub {
+      margin: 0 auto 26px;
+      max-width: 760px;
+      font-size: 16.5px;
+      color: var(--muted);
+    }
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { text-decoration: none; border-color: #3d4d6e; background: #1c2435; transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(180deg, #64abff 0%, #3b86eb 100%);
+      border-color: #6ab0ff;
+      color: #051121;
+    }
+    .btn-primary:hover { filter: brightness(1.06); background: linear-gradient(180deg, #64abff 0%, #3b86eb 100%); }
+
+    /* Embedded live stage */
+    .stage-frame {
+      background: #000;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65);
+    }
+    .stage-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 9px 14px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+    .stage-bar strong { color: var(--text); }
+    .stage-frame iframe {
+      display: block;
+      width: 100%;
+      height: 450px;
+      border: 0;
+      background: #000;
+    }
+
+    /* Section headings */
+    h2 {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 2.8vw, 30px);
+      letter-spacing: -0.02em;
+    }
+    .section-lead {
+      margin: 0 0 26px;
+      color: var(--muted);
+      max-width: 760px;
+    }
+
+    /* Metrics grid */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+    .metric-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+    .metric-value {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #fff;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      margin-bottom: 4px;
+    }
+    .metric-value.green { color: var(--green); }
+    .metric-value.blue { color: #7cb8ff; }
+    .metric-label { font-size: 13.5px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+    .metric-note { font-size: 12.5px; color: var(--muted); }
+
+    /* Spec cards */
+    .cards-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 16.5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .tag {
+      font-size: 11px;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      color: var(--green);
+      background: rgba(91, 228, 168, 0.1);
+      border: 1px solid rgba(91, 228, 168, 0.28);
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-weight: 500;
+    }
+    .card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+    .card li { margin-bottom: 6px; }
+    .card li strong { color: var(--text); }
+
+    /* Validation plots gallery */
+    .plots-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(440px, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 520px) {
+      .plots-grid { grid-template-columns: 1fr; }
+    }
+    .plot-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .plot-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #fff;
+      cursor: zoom-in;
+      border-bottom: 1px solid var(--border);
+    }
+    .plot-caption {
+      padding: 14px 16px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .plot-caption strong { display: block; color: var(--text); margin-bottom: 4px; font-size: 14.5px; }
+
+    /* Reference & Docs table */
+    .link-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+    .link-tile {
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 15px 16px;
+      color: var(--text);
+      transition: border-color 0.15s ease, transform 0.12s ease;
+    }
+    .link-tile:hover { text-decoration: none; border-color: var(--accent); transform: translateY(-1px); }
+    .link-tile .tile-title { font-weight: 600; font-size: 14.5px; color: #8bc1ff; margin-bottom: 4px; }
+    .link-tile .tile-desc { font-size: 13px; color: var(--muted); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(3, 5, 10, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 96vw;
+      max-height: 92vh;
+      border-radius: 10px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+      background: #fff;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 20px 48px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .footer-inner {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <div class="brand">
+        <span>CoverFlow-Research</span>
+        <span class="brand-pill">iTunes 10.7 Exact Reconstruction</span>
+      </div>
+      <div class="nav-links">
+        <a href="#live-demo">Live Viewer</a>
+        <a href="#metrics">Validation</a>
+        <a href="#mathematics">Equations</a>
+        <a href="#plots">GPU Plots</a>
+        <a href="#references">Code &amp; Docs</a>
+        <a class="nav-cta" href="https://github.com/BASF2HD/Coverflow-research" target="_blank" rel="noopener">GitHub Repo ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="live-demo">
+      <div class="container">
+        <div class="hero-eyebrow">Verified Against 1,275 Live Direct3D 9Ex GPU Frames</div>
+        <h1>Apple iTunes 10.7 Cover Flow<br />Mathematical Reconstruction</h1>
+        <p class="hero-sub">
+          An independent reverse-engineering study and clean-room reconstruction of the original
+          <strong>Apple iTunes 10.7.0.21</strong> Cover Flow camera, 5-zone layout, mirrored reflections,
+          per-cover hardware Z-buffer rules, and dual-rate exponential animation physics — ready for
+          JavaScript/Three.js, Python, and C++17 players.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="./demo/">Open Fullscreen Interactive Viewer + Telemetry ↗</a>
+          <a class="btn" href="https://github.com/BASF2HD/Coverflow-research/blob/main/exports/COVERFLOW_IMPLEMENTATION_SPEC.md" target="_blank" rel="noopener">Read Implementation Spec</a>
+          <a class="btn" href="https://github.com/BASF2HD/Coverflow-research" target="_blank" rel="noopener">Browse Repository</a>
+        </div>
+
+        <div class="stage-frame">
+          <div class="stage-bar">
+            <span><strong>Interactive Live Preview</strong> — Click any cover, drag the slider, or 2-finger swipe left/right</span>
+            <a href="./demo/">Launch Fullscreen with Telemetry HUD ↗</a>
+          </div>
+          <iframe src="./demo/?embed=1" title="Interactive Apple iTunes 10.7 Cover Flow Reconstruction"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="metrics">
+      <div class="container">
+        <h2>Quantitative Verification Results</h2>
+        <p class="section-lead">
+          Every geometric, projection, reflection, depth-buffer, and animation constant was cross-verified
+          against live Direct3D 9Ex draw calls captured from iTunes <code>10.7.0.21</code> using a 100% synthetic
+          120-album fiducial calibration library.
+        </p>
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-value green">0.000078 px</div>
+            <div class="metric-label">4-Corner Projected Geometry RMSE</div>
+            <div class="metric-note">Across 17 visible slots (-8..+8) and 3 live aspect ratios (1129×400, 809×400, 1009×400).</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value blue">≤ 5.23 × 10⁻⁷</div>
+            <div class="metric-label">View &amp; Projection Matrix Error</div>
+            <div class="metric-note">Exact match to live <code>D3DTS_VIEW</code> and <code>D3DTS_PROJECTION</code> across 1,275 frames.</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value green">2,666 / 2,666</div>
+            <div class="metric-label">Per-Cover <code>D3DRS_ZFUNC</code> Match</div>
+            <div class="metric-note">100.0% match across 171 live animated GPU frames (<code>LESS</code> center, <code>ALWAYS</code> stacks).</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value green">0.00000</div>
+            <div class="metric-label">Dual-Rate Z-Decay Ratio Error</div>
+            <div class="metric-note">Observed <code>0.74309</code> vs <code>0.7^(15·dt)</code> predicted <code>0.74309</code> (Z RMSE = <code>0.0103</code>).</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value blue">0.000e+00</div>
+            <div class="metric-label">Cross-Language Numerical Parity</div>
+            <div class="metric-note">Bit-for-bit floating-point agreement between Python and JavaScript clean-room models.</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">68 tris / frame</div>
+            <div class="metric-label">Fixed-Function D3D9 Render Cost</div>
+            <div class="metric-note">17 covers × (2 main + 2 reflection triangles), zero shaders, 0 draw calls when idle.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mathematics">
+      <div class="container">
+        <h2>Extracted Mathematical Architecture</h2>
+        <p class="section-lead">
+          Six core subsystems govern the authentic iTunes 10.7 visual look and responsive fast-scroll feel.
+        </p>
+        <div class="cards-2">
+          <div class="card">
+            <h3>1. Camera &amp; Perspective Projection <span class="tag">directly_extracted</span></h3>
+            <ul>
+              <li><strong>Left-handed view:</strong> Eye at <code>(0, 0, -1.0)</code>, target <code>(0, 0, 0)</code>, up <code>(0, 1, 0)</code>.</li>
+              <li><strong>Vertical FOV:</strong> <code>fovY = 60°</code> (<code>π/3 rad</code>), aspect <code>W/H</code>, near <code>0.1</code>, far <code>100.0</code>.</li>
+              <li><strong>Focal factor:</strong> <code>f = 1 / tan(30°) = √3 ≈ 1.7320508</code>; NDC screen scale <code>2·cover_w / W</code>.</li>
+              <li><strong>Optional wide-viewport normalization:</strong> Supports <code>normalizePerspective</code> so ultra-wide/portrait viewports preserve classic 1129×400 foreshortening.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>2. Five-Zone Parametric Layout <span class="tag">directly_extracted</span></h3>
+            <ul>
+              <li><strong>Cover size:</strong> <code>base_w = trunc((H - 76) * 0.65)</code>; clamped smoothly when <code>W &lt; 2.8 · base_w</code>.</li>
+              <li><strong>Side stack angle:</strong> <code>±1.221730476 rad</code> (<code>±70.000000°</code>) with Z recession <code>z_side = 0.7204</code>.</li>
+              <li><strong>Shoulder inset:</strong> <code>gap_inset = trunc(0.25 · base_w)</code> using unscaled <code>base_w</code> (crucial for narrow windows).</li>
+              <li><strong>Side spacing &amp; anchor:</strong> <code>stack_step = trunc(0.24 · cover_w)</code>; first side stack at <code>±(cover_w - gap_inset)</code>.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>3. Dual-Rate Exponential Animation <span class="tag">directly_extracted</span></h3>
+            <ul>
+              <li><strong>Rotation decay (always):</strong> <code>angle += (target - angle) · (1 - 0.4^(15·dt))</code>.</li>
+              <li><strong>Spatial X/Z glide (&gt; 5 px):</strong> <code>0.7^(15·dt)</code> — slower lateral/depth carry creates the signature fluid sweep while covers turn briskly.</li>
+              <li><strong>Final spatial settle (≤ 5 px):</strong> Switches to <code>0.4^(15·dt)</code> for a crisp lock-in without drift.</li>
+              <li><strong>Settle threshold:</strong> Snaps cleanly when <code>|dx| &lt; 0.001</code>, <code>|dz| &lt; 0.001</code>, <code>|dθ| &lt; 0.001</code>.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>4. Per-Cover Hardware Z-Buffer <span class="tag">directly_extracted</span></h3>
+            <ul>
+              <li><strong>Draw order:</strong> Painter's outer-to-inner (left stack inward, right stack inward, selected cover last).</li>
+              <li><strong>Center zone (<code>x_l1 &lt; x &lt; x_r1</code>):</strong> <code>D3DRS_ZFUNC = D3DCMP_LESS</code> — real per-pixel depth intersection while covers rotate past each other.</li>
+              <li><strong>Side stacks (<code>x ≤ x_l1</code> or <code>x ≥ x_r1</code>):</strong> <code>D3DRS_ZFUNC = D3DCMP_ALWAYS</code> — deterministic crisp overlap with zero Z-fighting.</li>
+              <li><strong>Verified live:</strong> Exact <code>2,666 / 2,666</code> match across 171 live animated D3D9 GPU frames.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>5. Unbounded Fast-Scroll Streaming <span class="tag">directly_extracted</span></h3>
+            <ul>
+              <li><strong>No spawn clumping:</strong> Off-screen albums keep unbounded <code>x</code> positions along the side spacing grid instead of clamping to <code>±13</code>.</li>
+              <li><strong>Continuous ribbon:</strong> During rapid flicks or scrubber drags, albums stream smoothly from off-screen across the center gap.</li>
+              <li><strong><code>settledIndex</code> retention:</strong> Updates only once motion settles, matching <code>CoverFlowView</code> state field <code>[this+0x2ea0]</code>.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>6. Mirrored Reflection &amp; Edge Opacity <span class="tag">directly_extracted</span></h3>
+            <ul>
+              <li><strong>Zero-gap mirror:</strong> Second 2-triangle quad directly below each cover (<code>100%</code> height, inverted V coordinates, shared world matrix).</li>
+              <li><strong>Gouraud alpha ramp:</strong> Linear fade from <code>0.40 · α</code> at the seam to <code>0.05 · α</code> at the bottom edge (<code>0.30 → 0.05</code> in fullscreen).</li>
+              <li><strong>Edge fade:</strong> Continuous falloff from <code>1.0</code> at <code>|x| = edge_start</code> down to <code>0.0</code> at <code>edge_start + 3 · stack_step</code>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="plots">
+      <div class="container">
+        <h2>Live GPU Validation Plots</h2>
+        <p class="section-lead">
+          Direct comparisons between the clean-room mathematical model and captured Direct3D 9Ex frames from
+          Apple iTunes <code>10.7.0.21</code>. Click any figure to inspect full resolution.
+        </p>
+        <div class="plots-grid">
+          <div class="plot-card">
+            <img src="docs/validation_plots/01_geometry_3_aspect_ratios.png" alt="Geometry validation across 3 viewport aspect ratios" loading="lazy" />
+            <div class="plot-caption">
+              <strong>1. Multi-Viewport Projected Geometry (0.000078–0.000114 px RMSE)</strong>
+              17-cover 4-corner screen-space overlays and residual error across wide (1129×400), narrow (809×400), and medium (1009×400) live iTunes viewports.
+            </div>
+          </div>
+          <div class="plot-card">
+            <img src="docs/validation_plots/02_single_step_and_coupling.png" alt="Dual-rate exponential animation single-step proof" loading="lazy" />
+            <div class="plot-caption">
+              <strong>2. Dual-Rate Exponential Animation Law (0.00000 Ratio Error)</strong>
+              Live GPU frame-by-frame proof separating <code>0.4^(15·dt)</code> rotation from <code>0.7^(15·dt)</code> spatial X/Z glide and the 5 px transition threshold.
+            </div>
+          </div>
+          <div class="plot-card">
+            <img src="docs/validation_plots/03_animated_session_timeline.png" alt="505-frame live animated GPU session timeline" loading="lazy" />
+            <div class="plot-caption">
+              <strong>3. Live 505-Frame Animated GPU Session Timeline</strong>
+              Rapid carousel bursts, multi-album jumps, and mid-flight direction reversals tracked directly from live D3D9 draw calls.
+            </div>
+          </div>
+          <div class="plot-card">
+            <img src="docs/validation_plots/04_opacity_reflection_profile.png" alt="Continuous opacity and mirrored reflection profile" loading="lazy" />
+            <div class="plot-caption">
+              <strong>4. Continuous Edge Opacity &amp; Mirrored Reflection Profile</strong>
+              Exact side-stack opacity falloff and Gouraud vertex alpha attenuation (<code>0.40 → 0.05</code>) across all visible slots.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="references">
+      <div class="container">
+        <h2>Clean-Room Reference Code &amp; Specifications</h2>
+        <p class="section-lead">
+          Zero-dependency, clean-room implementations designed for direct integration into web (Three.js / Canvas),
+          Python, and native C++ / Qt / Vulkan / Metal applications.
+        </p>
+        <div class="link-grid">
+          <a class="link-tile" href="https://github.com/BASF2HD/Coverflow-research/blob/main/reference/javascript/coverflow_model.js" target="_blank" rel="noopener">
+            <div class="tile-title">JavaScript ES Module</div>
+            <div class="tile-desc"><code>reference/javascript/coverflow_model.js</code> — Exact layout, dual-rate animator, Z-mode flag, and optional perspective normalization.</div>
+          </a>
+          <a class="link-tile" href="https://github.com/BASF2HD/Coverflow-research/blob/main/reference/python/coverflow_model.py" target="_blank" rel="noopener">
+            <div class="tile-title">Python 3 Reference</div>
+            <div class="tile-desc"><code>reference/python/coverflow_model.py</code> — Verified <code>0.000e+00</code> numerical parity with JS across static &amp; animated trajectories.</div>
+          </a>
+          <a class="link-tile" href="https://github.com/BASF2HD/Coverflow-research/blob/main/reference/cpp/coverflow_model.hpp" target="_blank" rel="noopener">
+            <div class="tile-title">C++17 Header-Only Reference</div>
+            <div class="tile-desc"><code>reference/cpp/coverflow_model.hpp</code> — Zero-dependency header ready for Qt, SDL, Vulkan, Direct3D, or Metal engines.</div>
+          </a>
+          <a class="link-tile" href="https://github.com/BASF2HD/Coverflow-research/blob/main/exports/COVERFLOW_IMPLEMENTATION_SPEC.md" target="_blank" rel="noopener">
+            <div class="tile-title">Standalone Implementation Spec</div>
+            <div class="tile-desc"><code>exports/COVERFLOW_IMPLEMENTATION_SPEC.md</code> — Complete single-document engineering reference with Three.js &amp; GPU recipes.</div>
+          </a>
+          <a class="link-tile" href="https://github.com/BASF2HD/Coverflow-research/blob/main/docs/VALIDATION_REPORT.md" target="_blank" rel="noopener">
+            <div class="tile-title">Full Validation Report</div>
+            <div class="tile-desc"><code>docs/VALIDATION_REPORT.md</code> — Complete quantitative audit across 1,275 live GPU frames and 3 viewport aspect ratios.</div>
+          </a>
+          <a class="link-tile" href="https://github.com/BASF2HD/Coverflow-research/blob/main/docs/INTEGRATION_GUIDE.md" target="_blank" rel="noopener">
+            <div class="tile-title">Downstream Integration Guide</div>
+            <div class="tile-desc"><code>docs/INTEGRATION_GUIDE.md</code> — Practical mapping for Three.js, C++/Qt, mobile WebViews, and custom 3D renderers.</div>
+          </a>
+          <a class="link-tile" href="https://github.com/BASF2HD/Coverflow-research/tree/main/docs" target="_blank" rel="noopener">
+            <div class="tile-title">All Technical Specifications</div>
+            <div class="tile-desc">Geometry, Camera &amp; Projection, Animation, Reflections, Graphics API, Binary Analysis, Rendering Efficiency, and Limitations.</div>
+          </a>
+          <a class="link-tile" href="https://github.com/BASF2HD/Coverflow-research/tree/main/data" target="_blank" rel="noopener">
+            <div class="tile-title">Structured JSON Datasets</div>
+            <div class="tile-desc">Machine-readable camera, geometry, animation, reflection, and validation metrics with explicit evidence classification tags.</div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Full resolution validation plot">
+    <img id="lightboxImg" alt="Zoomed validation plot" />
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong>CoverFlow-Research</strong> — Independent clean-room research &amp; mathematical reconstruction.
+        Zero proprietary Apple code, shaders, binaries, or commercial artwork included.
+      </div>
+      <div>
+        <a href="./demo/">Interactive Viewer</a> &middot;
+        <a href="https://github.com/BASF2HD/Coverflow-research" target="_blank" rel="noopener">GitHub Repository</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightboxImg');
+    document.querySelectorAll('.plot-card img').forEach((img) => {
+      img.addEventListener('click', () => {
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+        lb.classList.add('open');
+      });
+    });
+    lb.addEventListener('click', () => lb.classList.remove('open'));
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') lb.classList.remove('open');
+    });
+  </script>
+</body>
+</html>

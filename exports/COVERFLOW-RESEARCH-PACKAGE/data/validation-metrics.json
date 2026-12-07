@@ -1,0 +1,102 @@
+{
+  "evidence_classification": "directly_measured",
+  "trace_sources": [
+    "private-research/captures/coverflow_d3d9_carousel120.trace (770 frames, 145-album library, 3 viewports x 17 covers)",
+    "private-research/captures/coverflow_d3d9.trace (505 frames, 130 mid-flight animated frames incl. single-step, multi-step & reversals)"
+  ],
+  "library_album_count": 145,
+  "total_rendered_d3d9_frames_analyzed": 1275,
+  "max_covers_drawn_in_single_frame": 19,
+  "max_3d_draw_calls_in_single_frame": 38,
+  "midflight_animated_frame_count": 126,
+  "projection_and_view_checks": [
+    {
+      "viewport": [
+        1129,
+        400
+      ],
+      "first_frame": 0,
+      "projection_max_abs_err": 5.228100328213969e-07,
+      "view_max_abs_err": 9.999999994736442e-08
+    },
+    {
+      "viewport": [
+        809,
+        400
+      ],
+      "first_frame": 416,
+      "projection_max_abs_err": 5.228100328213969e-07,
+      "view_max_abs_err": 9.999999994736442e-08
+    },
+    {
+      "viewport": [
+        1009,
+        400
+      ],
+      "first_frame": 453,
+      "projection_max_abs_err": 5.228100328213969e-07,
+      "view_max_abs_err": 9.999999994736442e-08
+    }
+  ],
+  "stationary_geometry_checks": [
+    {
+      "viewport": [
+        1129,
+        400
+      ],
+      "frame_index": 415,
+      "avail_h_px": 324,
+      "cover_count": 17,
+      "max_angle_err_deg": 7.105427357601002e-15,
+      "max_tx_err_world": 5.340412485566048e-07,
+      "max_tz_err_world": 6.783609611815677e-07,
+      "corner_rmse_px": 8.288984754797463e-05
+    },
+    {
+      "viewport": [
+        809,
+        400
+      ],
+      "frame_index": 452,
+      "avail_h_px": 324,
+      "cover_count": 17,
+      "max_angle_err_deg": 7.105427357601002e-15,
+      "max_tx_err_world": 4.308477714598524e-07,
+      "max_tz_err_world": 6.27291847798972e-07,
+      "corner_rmse_px": 7.755813100623642e-05
+    },
+    {
+      "viewport": [
+        1009,
+        400
+      ],
+      "frame_index": 769,
+      "avail_h_px": 324,
+      "cover_count": 17,
+      "max_angle_err_deg": 7.105427357601002e-15,
+      "max_tx_err_world": 6.131064549386167e-07,
+      "max_tz_err_world": 7.017356904448491e-07,
+      "corner_rmse_px": 0.000114265054990072
+    }
+  ],
+  "animation_coupling_validation": {
+    "run_frame_start": 328,
+    "run_frame_end": 331,
+    "run_length_frames": 4,
+    "dual_cover_angle_sum_rmse_deg": 0.007479883020477063,
+    "all_dual_cover_angle_sum_rmse_deg": 0.4259621306903683,
+    "live_angle_decay_ratio_0p4": 0.46634274082826105,
+    "live_z_decay_ratio_0p7": 0.7430856413041402,
+    "predicted_z_decay_ratio_0p7": 0.7430881329238402,
+    "dual_rate_ratio_abs_err": 2.4916197000068863e-06,
+    "angle_exponential_fit_rmse_deg": 0.007718930419435504,
+    "z_dual_rate_trajectory_rmse_zunits": 0.010323057663115087,
+    "trace_effective_dt_ms": 55.50162961242106
+  },
+  "plots_generated": [
+    "01_geometry_3_aspect_ratios.png",
+    "02_single_step_and_coupling.png",
+    "03_animated_session_timeline.png",
+    "04_opacity_reflection_profile.png"
+  ]
+}

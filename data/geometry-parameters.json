@@ -1,0 +1,189 @@
+{
+  "metadata": {
+    "target_application": "Apple iTunes 10.7.0.21 (32-bit x86, Windows)",
+    "source_module": "C:\\Program Files (x86)\\iTunes\\iTunes.dll (0x105c7ea0..0x105c8ca7, 0x105cd5d0..0x105ce191)",
+    "runtime_verification_status": "verified_against_live_32bit_apitrace_d3d9ex_max_err_6e-7"
+  },
+  "parameters": [
+    {
+      "name": "cover_height_ratio_windowed",
+      "value": 0.6666666666666666,
+      "unit": "fraction_of_available_height",
+      "description": "Windowed Cover Flow cover height = floor(2 * H_avail / 3).",
+      "evidence_source": "iTunes.dll @ 0x105c80ee..0x105c8104",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Windowed Cover Flow (mode != 2)"
+    },
+    {
+      "name": "cover_height_ratio_fullscreen",
+      "value": 0.6333333333333333,
+      "unit": "fraction_of_available_height",
+      "description": "Fullscreen Cover Flow cover height = floor(19 * H_avail / 30).",
+      "evidence_source": "iTunes.dll @ 0x105c80d6..0x105c8104",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Fullscreen Cover Flow (mode == 2)"
+    },
+    {
+      "name": "visible_side_covers_per_side",
+      "value": 8,
+      "unit": "covers",
+      "description": "Number of primary visible side covers on each side of the center cover (zones 1 and 3).",
+      "evidence_source": "iTunes.dll @ 0x105c828b ([edi+0x6e4] = 8)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "fade_out_covers_per_side",
+      "value": 5,
+      "unit": "covers",
+      "description": "Number of outer fade-out/buffer covers on each side (zones 0 and 4); total active slot window = 2*(8+5) + 1 = 27.",
+      "evidence_source": "iTunes.dll @ 0x105c82ce ([edi+0x6e8] = 5) and 0x105c8310 ([edi+0x6ec] = 0x1b = 27)",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "side_cover_rotation_y_degrees",
+      "value": 60.0,
+      "unit": "degrees",
+      "description": "Y-axis rotation angle magnitude for side covers (+60 deg on left stack, 0 deg at center, -60 deg on right stack; negated in 0x10077f08 when calling D3DXMatrixRotationY).",
+      "evidence_source": "iTunes.dll @ 0x105c82f7..0x105c8302 ([edi+0x700]=0x3c=60, [edi+0x704]=0x3c=60) and 0x105c8420",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "center_cover_z_units",
+      "value": 30,
+      "unit": "coverflow_z_units",
+      "description": "Center cover Z coordinate in Cover Flow units (z_world = 1.0 + 30*19/1000 = 1.57).",
+      "evidence_source": "iTunes.dll @ 0x105c831a ([edi+0x70c]=0x1e=30) and 0x105c84f0",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "side_cover_z_units",
+      "value": 60,
+      "unit": "coverflow_z_units",
+      "description": "Side cover Z coordinate in Cover Flow units (z_world = 1.0 + 60*19/1000 = 2.14; 0.57 world units deeper than center).",
+      "evidence_source": "iTunes.dll @ 0x105c8308 ([edi+0x708]=0x3c=60) and 0x105c84f0",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "side_overlap_fraction_music",
+      "value": 0.8571428571428571,
+      "unit": "fraction_of_cover_width",
+      "description": "Side cover overlap = floor(6 * W_cover / 7) in square music mode, giving inter-cover horizontal step = W_cover - overlap ~= W_cover / 7 (0.14286 * W_cover).",
+      "evidence_source": "iTunes.dll @ 0x105c8259..0x105c8279",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Music / square Cover Flow (flags & 1 == 0)"
+    },
+    {
+      "name": "side_overlap_fraction_portrait",
+      "value": 0.75,
+      "unit": "fraction_of_cover_width",
+      "description": "Side cover overlap = floor(3 * W_cover / 4) in portrait movie/book mode, giving inter-cover step ~= W_cover / 4.",
+      "evidence_source": "iTunes.dll @ 0x105c823d..0x105c8251",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Portrait Cover Flow (flags & 1 == 1)"
+    },
+    {
+      "name": "first_side_gap_inset_fraction",
+      "value": 0.25,
+      "unit": "fraction_of_unscaled_base_width",
+      "description": "Gap inset from cover width to first adjacent side cover = floor(0.25 * W_base), where W_base = H_cover (square) or floor(2*H_cover/3) (portrait) BEFORE multiplying by aspect W/H. Therefore x_center(±1) = center_x ± (floor(W_cover) - floor(0.25 * W_base)). Verified to 0.000000 deg and <= 6e-7 world units against live 32-bit D3D9 apitrace at both 1129x400 and 809x400.",
+      "evidence_source": "iTunes.dll @ 0x105c821b (x87 FPU fxch st(2); fmul 0.25 on base_w) + live D3D9 apitrace frames 0, 100, 450",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "windowed_bottom_chrome_height",
+      "value": 76,
+      "unit": "pixels",
+      "description": "Settled vertical height reserved below covers for caption/scrollbar chrome ('cftx' subview) inside windowed iTunesThreeDWindow (H_avail = H - 76 = 324 at H=400). Initial Frame 0 before chrome layout observed H_avail = H - 65 = 335.",
+      "evidence_source": "Live 32-bit apitrace D3D9 trace frames 100 (1129x400) & 450 (809x400) + iTunes.dll @ 0x105c7f40 ('cftx')",
+      "extraction_method": "directly_measured",
+      "confidence": "high",
+      "uncertainty": 1.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Windowed Cover Flow (400 px viewport height, 100% DPI)"
+    },
+    {
+      "name": "outer_fade_zone_extra_step",
+      "value": 0.25,
+      "unit": "fraction_of_side_overlap",
+      "description": "Extra horizontal spacing added per cover in outer fade zones (zones 0 and 4): extra = floor(overlap / 4).",
+      "evidence_source": "iTunes.dll @ 0x105c82e6..0x105c82f1 ([edi+0x6fc] = overlap / 4) and 0x105c8560",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "Outer fade zones (|slot - center| > 8)"
+    },
+    {
+      "name": "side_stack_max_brightness",
+      "value": 0.800000011920929,
+      "unit": "normalized_scalar_0_to_1",
+      "description": "Brightness/opacity of first side cover (±1) = 0.8f (center cover = 1.0f), linearly interpolated across X to 0.0f at outer fade boundary.",
+      "evidence_source": "iTunes.dll @ 0x105c82c2 (rdata 0x11163d68 = 0.8f) and 0x105c8780",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "rotation_pivot",
+      "value": "vertical_centerline_at_cover_z",
+      "unit": "geometric_rule",
+      "description": "Each cover rotates around its own horizontal center (x_left + W_cover/2) at its own Z plane (pivot_z = z_cover).",
+      "evidence_source": "iTunes.dll @ 0x105cd9a5..0x105cd9fe -> 0x10077d70",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    },
+    {
+      "name": "draw_ordering",
+      "value": "outside_in_by_abs_dx_from_center",
+      "unit": "sorting_rule",
+      "description": "Visible covers are sorted via qsort (0x105cdfd0) in descending order of |x_center - view_center_x| so outer covers draw first and the center cover draws last.",
+      "evidence_source": "iTunes.dll @ 0x105ce030..0x105ce155 and 0x105cdfd0",
+      "extraction_method": "directly_extracted",
+      "confidence": "high",
+      "uncertainty": 0.0,
+      "applicable_version": "10.7.0.21",
+      "test_conditions": "All Cover Flow modes"
+    }
+  ]
+}
