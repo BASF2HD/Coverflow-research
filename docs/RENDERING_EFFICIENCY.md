@@ -12,8 +12,16 @@
 6. **Time-Budgeted Async Artwork Texture Loading (`0x105ce7b0`):** Texture preparation during rendering checks `QueryPerformanceCounter` / `timeGetTime` against a **`0.05 s` (50 ms) frame budget**; once exceeded, remaining off-cache covers defer texture upload to subsequent frames instead of stalling the animation loop!
 7. **Direct3D 9Ex Support (`0x10076b40` / `0x10078778`):** Prefers `Direct3DCreate9Ex` with `D3DUSAGE_DYNAMIC | D3DUSAGE_WRITEONLY` in `D3DPOOL_DEFAULT` (avoiding redundant system-memory managed copies under WDDM/Vista/Win7+), gracefully falling back to `Direct3DCreate9` + `D3DPOOL_MANAGED` on XP.
 
-## Reusable Principles for `PiTunes-Native` (Qt/C++), `NaviGlassPlayer` (Three.js), & `NaviGlass-Mobile` (Android WebView)
+## Reusable Principles for `PiTunes-Native` (Qt/C++), `PiTunes OS`, `NaviGlassPlayer` (Three.js), & `NaviGlass-Mobile` (Android WebView)
 
-- Render on-demand only (stop `requestAnimationFrame` / Qt repaint timer as soon as `CoverFlowAnimator.step()` returns `false`).
-- Render at most 17–21 active quads (outside-in sorted, `|rel| <= 9`), each with 1 cover quad + 1 mirrored reflection quad using vertex-color gradient (`0.40 -> 0.05`) instead of render-to-texture reflections or CSS/WebGL blur filters.
-- Pre-scale cover textures to power-of-two / capped resolution (e.g., `256×256` or `512×512`) and budget texture uploads per frame so rapid scrolling never hitches.
+- **Render on-demand only:** Stop `requestAnimationFrame` / Qt repaint timer as soon as `CoverFlowAnimator.step()` returns `false`.
+- **Minimal geometry & single shared texture:** Render at most 17–21 active quads (outside-in sorted, `|rel| <= 9`), each with 1 cover quad + 1 mirrored reflection quad sharing the **same** GPU texture with flipped V coordinates and vertex-color gradient (`0.40 -> 0.05`) instead of render-to-texture reflections, CSS/WebGL blur filters, or duplicate CPU-rendered reflection bitmaps.
+- **5,000+ album fast-scroll artwork pipeline (why iTunes 10.7 never flashes blank covers):**
+  - Original iTunes 10.7 never opens audio files (`MP3`/`FLAC`/`M4A`) or parses tags during Cover Flow scrolling. On import it extracts and pre-scales artwork **once** into a persistent on-disk binary cache (`Album Artwork\Cache\*.itc2`), then streams textures into GPU memory within the `50 ms` per-frame budget (`0x105ce7b0`).
+  - Downstream apps with 5,000+ albums should pre-generate a **two-tier persistent disk thumbnail cache** during library scan (or server/browser cache):
+    1. **Fast-scroll micro-thumbnails (`64×64` or `96×96` JPEG/WebP):** `5,000 × ~3 KB ≈ 15 MB` total — fits easily in RAM/LRU so real album art is shown instantaneously while scrubbing at maximum speed.
+    2. **Display thumbnails (`320×320` or `400×400`):** Loaded asynchronously from disk/HTTP cache without re-parsing audio tags, upgrading covers cleanly as velocity drops, backed by a **bounded LRU GPU texture pool** (never an unbounded `Map` that grows across 5,000 albums, and never discarding already-decoded bitmaps just because the viewport window moved one slot).
+- **Tilted cover edge & in-cover text sharpness:**
+  - Use **true 3D hardware-transformed geometry** (`D3DFVF_XYZ` + `WORLD`/`VIEW`/`PROJECTION` matrices in D3D9, or standard 3D meshes in OpenGL/WebGL) rather than pre-transformed 2D screen-space quads (`D3DFVF_XYZRHW`), and enable **mipmaps + anisotropic filtering (`4×–8×`)** so 60°–70° foreshortened covers never smear or band small text inside artwork.
+  - Enable **MSAA** (iTunes 10.7 sets `D3DRS_MULTISAMPLEANTIALIAS = TRUE`, `directly_extracted`) or add a 1-px transparent border inside cover textures so slanted top/bottom cover edges remain smooth instead of stair-stepped.
+  - For 1:1 screen-space UI/caption overlays composited on a 3D surface, use **point/nearest sampling (`D3DTEXF_POINT`)** on integer-snapped physical pixels rather than bilinear filtering (`D3DTEXF_LINEAR`).

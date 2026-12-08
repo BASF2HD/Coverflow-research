@@ -164,3 +164,11 @@ const sideZUnits = ((sideZWorld - 1.0) * 1000.0) / 19.0;
 const gapInset   = Math.trunc(coverW * 0.118);
 ```
 This preserves original iTunes wide-strip proportions (`side ±1` visible width `~59.8%` of `S`, outer front edge height `97.0%`, side step `14.0%`) across arbitrary aspect ratios, and automatically expands `numSide` up to `24` per side on ultrawide monitors while keeping the exact fade band at the outer edges. See [docs/INTEGRATION_GUIDE.md](../docs/INTEGRATION_GUIDE.md) for engine-specific notes for **PiTunes**, **PiTunes-Native**, **NaviGlassPlayer**, and **NaviGlass-Mobile**.
+
+---
+
+## 7. Large-Library Artwork Caching (5,000+ Albums), Texture Quality & Native Windows Notes
+
+- **Persistent two-tier thumbnail cache (no blank fast-scroll covers):** Original iTunes 10.7 pre-extracts artwork on import into persistent on-disk cache files (`.itc2`) and budgets GPU uploads to `<= 50 ms/frame` (`0x105ce7b0`, `directly_extracted`), never parsing audio tags during scrolling. Downstream players targeting 5,000+ albums should pre-generate **Tier-1 micro-thumbnails (`64×64`–`96×96`, ~15 MB total for 5,000 albums)** for instant fast-scroll display plus **Tier-2 display thumbnails (`320×320`–`400×400`)** served from disk/HTTP cache into a **bounded LRU GPU texture pool** (sharing one texture between cover and reflection).
+- **Sharp tilted edges & in-cover text:** Generate **mipmaps + `4×–8×` anisotropic filtering** on cover textures (eliminates horizontal text smudging/shimmer on 60°–70° foreshortened covers), prefer true 3D `D3DFVF_XYZ` matrices over screen-space `XYZRHW`, and enable **MSAA** (`D3DRS_MULTISAMPLEANTIALIAS = TRUE` in iTunes 10.7) or 1-px transparent texture borders so slanted edges do not stair-step.
+- **Native Windows Qt/D3D9 checklist:** Enable `Qt::AA_EnableHighDpiScaling`, `Qt::AA_UseHighDpiPixmaps`, `PassThrough` DPI rounding, and a `PerMonitorV2` manifest; use `D3DTEXF_POINT` for 1:1 UI/caption overlay textures; lock Precision Touchpad wheel axis on the first non-zero packet regardless of `|angleDelta| >= 120`; and rebase off-screen cover spawn anchors from `round(visualPosition)` when scrolling beyond 64 albums or reversing mid-flight.

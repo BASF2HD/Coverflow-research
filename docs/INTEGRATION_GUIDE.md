@@ -106,3 +106,28 @@ The reference files under `reference/` reproduce Windows iTunes `10.7.0.21` verb
 3. **Gentle Outer-Edge Shading (No Trailing Black Slabs on Fast Scrolls):**
    - Keep visible side covers (`alpha >= 0.30`, slots `±1..±6`) vivid and fully opaque (`sRGB = 0.78 + 0.22 * (alpha - 0.30) / 0.70`, `opacity = 1.0`), and apply a smoothstep fade (`t = alpha / 0.30`, `smooth = t*t*(3 - 2*t)`) only across the extreme outer fade zone (`alpha < 0.30`, slots `±6..±9`).
    - **Result:** Eliminates opaque dark/black trailing-side shading during rapid left/right scrolling while keeping a soft edge fade at the extreme left and right viewport boundaries.
+
+---
+
+## 6. Large Libraries (5,000+ Albums), Texture Sharpness & Platform Pitfalls
+
+Real-world deployment across large music libraries (5,000+ albums) and Windows HiDPI displays surfaces four practical engineering requirements beyond the core layout equations:
+
+### 6.1 Eliminating Blank Placeholders on 5,000+ Album Fast Scrolls
+- **Never parse audio tags during scrolling:** Original iTunes 10.7 pre-extracts artwork on import into a persistent on-disk binary cache (`Album Artwork\Cache\*.itc2`) and streams GPU uploads within a `50 ms` frame budget (`0x105ce7b0`, `directly_extracted`). Re-reading embedded `ID3v2`/`FLAC`/`MP4` artwork on demand via TagLib/Mutagen guarantees empty placeholders whenever the user scrolls faster than 2–4 covers/sec.
+- **Two-tier persistent thumbnail cache (recommended for `PiTunes-Native`, `PiTunes OS`, `NaviGlassPlayer`, and `NaviGlass-Mobile`):**
+  1. **Tier 1 — Fast-scroll micro-thumbnails (`64×64` or `96×96` JPEG/WebP):** Pre-generated during scan (or server/IndexedDB cache). At `~3 KB` per album, 5,000 albums occupy only `~15 MB` total and can stay warm in RAM/disk so every scrolling cover immediately displays real artwork instead of blank boxes.
+  2. **Tier 2 — Display thumbnails (`320×320` or `400×400`):** Decoded asynchronously from disk/HTTP cache without touching audio files, upgrading covers smoothly as scrolling slows.
+- **Bounded LRU GPU texture pool (all engines):**
+  - Keep a bounded LRU GPU pool (~80–200 textures depending on VRAM) — never an unbounded `Map` (which causes WebGL/WebView memory growth across 5,000 albums), and never discard a completed decode solely because `selectedIndex` shifted while it was in flight.
+  - On GPU backends (D3D9 / OpenGL / WebGL), share **one** texture between the cover quad and its mirrored reflection quad rather than allocating separate CPU-mirrored reflection bitmaps.
+
+### 6.2 Eliminating Pixelated Cover Edges & In-Cover Text Smudging
+- **Mipmaps + Anisotropic Filtering (`4×–8×`):** Tilted side covers (`60°–70°`) minify horizontally by `3×–5×`. Single-level textures (`Levels = 1` in D3D9, or `generateMipmaps = false` in Three.js) with plain bilinear filtering (`D3DTEXF_LINEAR` / `THREE.LinearFilter`) skip texel columns and break fine text inside album art into smudged horizontal bands. Enable full mipmap chains (`D3DUSAGE_AUTOGENMIPMAP` + `D3DSAMP_MIPFILTER = D3DTEXF_LINEAR` + `D3DSAMP_MINFILTER = D3DTEXF_ANISOTROPIC`, `D3DSAMP_MAXANISOTROPY = 4..8`; or `tex.generateMipmaps = true`, `tex.minFilter = THREE.LinearMipmapLinearFilter`, `tex.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy())` in Three.js).
+- **Anti-aliased slanted edges:** Use **true 3D hardware vertices** (`D3DFVF_XYZ` + `WORLD`/`VIEW`/`PROJECTION`, not screen-space `D3DFVF_XYZRHW` approximations) and enable **MSAA** (`D3DRS_MULTISAMPLEANTIALIAS = TRUE`, `directly_extracted` from iTunes 10.7) or add a 1-px transparent feather border around non-padded textures to eliminate stair-stepped top/bottom edges.
+
+### 6.3 Native Windows HiDPI, Sharp Overlays & Fast-Scroll Input
+- **Qt 5 on Windows HiDPI:** Set `Qt::AA_EnableHighDpiScaling`, **`Qt::AA_UseHighDpiPixmaps`**, and `QGuiApplication::setHighDpiScaleFactorRoundingPolicy(Qt::HighDpiScaleFactorRoundingPolicy::PassThrough)` before constructing `QApplication`, and embed a Windows `<dpiAwareness>PerMonitorV2</dpiAwareness>` manifest in `.rc`. Without `AA_UseHighDpiPixmaps` and `PassThrough`, 2× vector icons get downscaled to 1× and fractional (`125%`/`150%`) displays blur text.
+- **D3D9 UI/caption overlay compositing:** Any 1:1 screen-aligned UI/caption texture composited on a D3D9 surface must use **`D3DTEXF_POINT`** (not `D3DTEXF_LINEAR`) with integer-snapped pixel coordinates so glyphs and icons never soften.
+- **Windows Precision Touchpad fast-scroll axis locking:** Lock the scroll gesture axis (`horizontal` vs `vertical`) on the **first non-zero wheel packet regardless of magnitude** (do not gate axis locking on `|angleDelta| < 120`, because fast flicks exceed `120` and interleaved `WM_MOUSEHWHEEL`/`WM_MOUSEWHEEL` messages have opposite signs, causing left-right-left jumps). Avoid forwarding both `WM_MOUSE*WHEEL` and `WM_POINTER*WHEEL`/`WM_GESTURE` simultaneously.
+- **Large-library fast-scroll spawn rebase:** When `|selectedIndex - settledIndex|` exceeds the active streaming cap (e.g. > 64 albums) or scroll direction reverses mid-flight, rebase off-screen spawn anchors from `round(visualPosition)` instead of a stale `settledIndex` so entering covers never spawn on the wrong side of the viewport.
